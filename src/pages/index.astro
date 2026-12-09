@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+import { SITE, CATEGORIES, ARTICLE_TYPES } from '../config';
+
+const articles = (await getCollection('articles')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+---
+<BaseLayout title={SITE.name} description={SITE.description}>
+  <h1>Many reviews. One clear conclusion.</h1>
+  <p class="lede">
+    {SITE.name} reads the published reviews for outdoor gear and sports
+    performance gear — then turns them into one clear, sourced synthesis
+    for your situation. No hands-on testing claimed. No invented total score.
+  </p>
+  <p>
+    <a href="/method/">How we work →</a>
+  </p>
+
+  <div class="filters" role="group" aria-label="Filter by category">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    {CATEGORIES.map((c) => (
+      <button type="button" data-filter={c.slug} aria-pressed="false">{c.label}</button>
+    ))}
+  </div>
+  <p id="filter-note" class="meta" aria-live="polite">
+    Showing all {articles.length} syntheses.
+  </p>
+
+  <div class="grid" id="article-grid">
+    {articles.map((a) => (
+      <ArticleCard
+        slug={a.slug}
+        title={a.data.title}
+        description={a.data.description}
+        category={a.data.category}
+        type={a.data.type}
+        author={a.data.author}
+        date={a.data.date}
+        sourcesCount={a.data.sourcesCount}
+        evidenceThin={a.data.evidenceThin}
+        ownBrand={a.data.ownBrand}
+      />
+    ))}
+  </div>
+
+  <h2>What we cover — and what we don't</h2>
+  <p>
+    <strong>Outdoor, broadly:</strong> apparel, hiking and lightweight gear,
+    shell jackets, tents, backpacks, and merino base layers.
+    <strong>Sport:</strong> performance footwear and apparel, protective gear,
+    compression clothing and socks, muscle tape, and recovery gear.
+    <strong>Hardcore Tech:</strong> sports glasses, bands, watches, bike
+    computers, smart protective gear, exoskeletons and assist devices.
+  </p>
+  <p>
+    One filter decides what gets covered: does it help you exercise better,
+    longer, and less prone to injury? If yes, it is in scope — whatever
+    category it comes from.
+  </p>
+
+  <h2>Six kinds of article</h2>
+  <ul>
+    {ARTICLE_TYPES.map((t) => <li><strong>{t.label}</strong></li>)}
+  </ul>
+  <p>
+    Scenario rankings never give one absolute winner. They group answers by
+    scenario and budget, so you can find the best option <em>for you</em>.
+  </p>
+
+  <script>
+    const buttons = document.querySelectorAll('.filters button');
+    const cards = document.querySelectorAll('#article-grid .card');
+    const note = document.getElementById('filter-note');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        let shown = 0;
+        cards.forEach((card) => {
+          const show = filter === 'all' || card.getAttribute('data-category') === filter;
+          (card as HTMLElement).style.display = show ? '' : 'none';
+          if (show) shown += 1;
+        });
+        if (note) {
+          const label = filter === 'all' ? 'all' : btn.textContent;
+          note.textContent = `Showing ${shown} ${shown === 1 ? 'synthesis' : 'syntheses'}${filter === 'all' ? '' : ` in ${label}`}.`;
+        }
+      });
+    });
+  </script>
+</BaseLayout>
