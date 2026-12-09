@@ -1,0 +1,17 @@
+---
+import { SITE } from '../config';
+interface Props {
+  sourcesCount: number;
+  evidenceThin?: boolean;
+}
+const { sourcesCount, evidenceThin = false } = Astro.props;
+---
+<div class="disclosure" role="note">
+  <strong>Synthesis of {sourcesCount} published reviews · Not hands-on tested · Data as of {SITE.dataAsOf}</strong>
+  {evidenceThin && (
+    <span> — Evidence is thin for this topic, so we do not rank a winner.</span>
+  )}
+  <br />
+  This article summarises and compares what other published reviews already
+  said. It is not a hands-on test, and it does not invent a total score.
+</div>
