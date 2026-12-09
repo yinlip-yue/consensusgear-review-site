@@ -7,19 +7,21 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/
 - Categories: exactly three — Outdoor, Sport, Hardcore Tech. Each article belongs to exactly one.
-- Articles: 36 syntheses, one new synthesis published every day.
+- Articles: 39 syntheses, one new synthesis published every day.
 - Contact: see /contact/
 
 ## Categories
 
-- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (9 articles)
-- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (17 articles)
+- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (11 articles)
+- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (18 articles)
 - Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (10 articles)
 
 ## Articles
 
 ### Outdoor
 
+- [Best 3-Season Tents for Backpacking, by Scenario](/articles/best-3-season-tents-backpacking/): Three-season backpacking tents ranked by trip type — ultralight solo, two-person comfort, or budget — from eight published 2026 reviews.
+- [Best Shell Jackets for Hiking in the Rain, by Scenario](/articles/best-shell-jackets-hiking-rain/): Rain jackets ranked by the situation you will actually hike in — sustained rain, overheating, budget, or ultralight — from eight published 2026 reviews.
 - [Best Hydration Vests for Long Runs](/articles/hydration-vests/): A hydration vest is the one piece of trail kit you should never “size up and grow into”: too big bounces, too small won't carry. Capacity maps strictly…
 - [Best Trail Running Shoes, by Terrain](/articles/trail-shoes/): Trail shoe reviews confuse people because the same shoe can be brilliant on dry dirt and a skating rink in wet mud. The shoe is not the variable — the…
 - [Best Heated Gloves for Skiing and Winter, by Scenario](/articles/heated-gloves/): Cold hands end more ski days than tired legs do. Heated gloves promise to fix that with a battery — which makes them a runtime problem first and a glove…
@@ -32,6 +34,7 @@
 
 ### Sport
 
+- [Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It](/articles/kinesiology-muscle-tape-explainer/): What kinesiology tape is, what the evidence actually shows, and how to choose it — from a 2026 BMJ evidence overview and recent meta-analyses.
 - [Best Ankle Braces for Basketball, by Scenario](/articles/ankle-braces-basketball/): Basketball is a sideways game played at jumping height, which is why the ankle is its most-sprained joint. We read the basketball-specific brace roundups…
 - [Best Performance Running Shoes for Marathon, by Scenario](/articles/marathon-shoes/): On marathon morning, nearly everyone on the start line is wearing carbon plates. But “which shoe is best” has no standard answer in 2026: eight serious…
 - [Best Daily Trainer Running Shoes 2026, by Scenario](/articles/daily-trainer/): If you could keep only one pair of running shoes, most runners would keep the daily trainer. It does not do race-day excitement; it does Tuesday's ten…
