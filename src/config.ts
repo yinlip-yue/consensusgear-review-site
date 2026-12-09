@@ -13,8 +13,12 @@
 export const SITE = {
   name: 'ConsensusGear',
   shortName: 'ConsensusGear',
-  domain: 'consensusgear.com',
-  url: 'https://consensusgear.com',
+  // Live URL (launched 2026-12-09 on the free Cloudflare workers.dev
+  // address). astro.config.mjs prefers the SITE_URL env var when set —
+  // set SITE_URL in Cloudflare to this same address; when a custom domain
+  // is attached later, update this url/domain (and SITE_URL) to it.
+  domain: 'consensusgear-review-site.yinlip.workers.dev',
+  url: 'https://consensusgear-review-site.yinlip.workers.dev',
   tagline: 'Many reviews. One clear conclusion.',
   description:
     'ConsensusGear reads the published reviews for you and turns them into one clear, sourced synthesis — outdoor gear and sports hard tech with protection. No hands-on testing claimed. Every conclusion traces back to its sources.',
