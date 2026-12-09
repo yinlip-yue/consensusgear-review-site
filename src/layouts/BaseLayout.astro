@@ -1,0 +1,89 @@
+---
+import { SITE, CATEGORIES } from '../config';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  type?: 'website' | 'article';
+  datePublished?: string;
+  dateModified?: string;
+  author?: string;
+  // hreflang / i18n placeholder: add alternate locales here when a
+  // second country/language site launches. English is primary today.
+  alternates?: { lang: string; href: string }[];
+}
+const {
+  title = SITE.name,
+  description = SITE.description,
+  type = 'website',
+  datePublished,
+  dateModified,
+  author,
+  alternates = [],
+} = Astro.props;
+const pageTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': type === 'article' ? 'Article' : 'WebSite',
+  headline: title,
+  description,
+  url: canonical,
+  inLanguage: SITE.locale,
+  ...(author ? { author: { '@type': 'Person', name: author } } : {}),
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  ...(datePublished ? { datePublished } : {}),
+  ...(dateModified ? { dateModified } : {}),
+  // NOTE: no "reviewRating" and no claim of hands-on testing.
+  // Source scores, where quoted, are attributed inside the article body.
+};
+---
+<!doctype html>
+<html lang={SITE.locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={type} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta name="twitter:card" content="summary" />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <header class="site">
+      <a class="brand" href="/">{SITE.name}</a>
+      <span class="tagline">{SITE.tagline}</span>
+    </header>
+    <nav class="main" aria-label="Main navigation">
+      <a href="/">Home</a>
+      {CATEGORIES.map((c) => <a href={`/categories/${c.slug}/`}>{c.label}</a>)}
+      <a href="/method/">Method</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <main>
+      <slot />
+    </main>
+    <footer class="site">
+      <p><strong>{SITE.name}</strong> — {SITE.tagline}</p>
+      <p>
+        {SITE.name} publishes syntheses of published reviews. We do not claim
+        hands-on testing. Every article lists its sources and the date the
+        evidence was gathered. See our <a href="/method/">Method</a> page.
+      </p>
+      <p>
+        Contact: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+        &nbsp;·&nbsp; <a href="/contact/">Contact page</a>
+        &nbsp;·&nbsp; <a href="/method/#corrections">Corrections log</a>
+      </p>
+      <p>© 2026 {SITE.name}. Sources are credited with links in each article.</p>
+    </footer>
+  </body>
+</html>
