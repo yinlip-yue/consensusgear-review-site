@@ -1,0 +1,96 @@
+# Decap CMS configuration for ConsensusGear
+# https://decapcms.org/docs/configuration-options/
+# Brand is read from src/config.ts for the site itself; the CMS labels below
+# are the only place the brand name is repeated, so update them together
+# if the brand switches to GearEvidence.
+backend:
+  # GitHub backend: Yin logs in with GitHub and edits content in the repo.
+  # Replace `repo` with the real GitHub repo at deployment time.
+  # No real repo is connected in this skeleton — see README.md.
+  name: github
+  repo: YOUR_GITHUB_USERNAME/consensusgear-review-site
+  branch: main
+  # Editorial workflow gives draft / in review / ready states.
+  editorial_workflow: true
+
+# Media (image uploads) go to public/uploads and are served from /uploads.
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+site_url: https://consensusgear.com
+display_url: https://consensusgear.com
+logo_url: /favicon.svg
+
+collections:
+  # --- Synthesis articles (the daily 2-3 auto/manual syntheses) ---
+  - name: "articles"
+    label: "Synthesis Articles"
+    label_singular: "Synthesis Article"
+    folder: "src/content/articles"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description (SEO + card)", name: "description", widget: "text" }
+      - { label: "Author (fixed pool of 10 editors)", name: "author", widget: "select", options: ["Daniel Brooks", "Sarah Mitchell", "Michael Turner", "Marcus Lee", "Laura Bennett", "David Coleman", "Ryan Cooper", "Emily Carter", "Anna Weber", "Chris Donovan"] }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Outdoor", value: "outdoor" }
+          - { label: "Sport", value: "sport" }
+          - { label: "Hardcore Tech", value: "tech" }
+      - label: "Article Type"
+        name: "type"
+        widget: "select"
+        options:
+          - { label: "Scenario Ranking", value: "scenario-ranking" }
+          - { label: "Comparison", value: "comparison" }
+          - { label: "Single-Product Review", value: "single-product-review" }
+          - { label: "Buying Guide", value: "buying-guide" }
+          - { label: "Explainer / Glossary", value: "explainer" }
+          - { label: "Trend Analysis", value: "trend-analysis" }
+      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm" }
+      - { label: "Sources Count (must match the Method & Sources box)", name: "sourcesCount", widget: "number", value_type: "int", min: 1 }
+      - { label: "Evidence thin — do not rank", name: "evidenceThin", widget: "boolean", default: false }
+      - { label: "Scenario (e.g. Best for cold-weather hiking)", name: "scenario", widget: "string", required: false }
+      - { label: "Featured on homepage", name: "featured", widget: "boolean", default: false }
+      - { label: "Own / related product (labelled, never disguised)", name: "ownBrand", widget: "boolean", default: false }
+      - { label: "Body (Markdown — include an Evidence table and a Method & Sources box)", name: "body", widget: "markdown" }
+
+  # --- Own-product articles (NOT syntheses — separate, free-form flow) ---
+  # Own products are published through this collection so they are never
+  # confused with independent syntheses. They are labelled "Own / related
+  # product" on the site.
+  - name: "own-products"
+    label: "Own-Product Articles"
+    label_singular: "Own-Product Article"
+    folder: "src/content/articles"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description (SEO + card)", name: "description", widget: "text" }
+      - { label: "Author (fixed pool of 10 editors)", name: "author", widget: "select", options: ["Daniel Brooks", "Sarah Mitchell", "Michael Turner", "Marcus Lee", "Laura Bennett", "David Coleman", "Ryan Cooper", "Emily Carter", "Anna Weber", "Chris Donovan"] }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Outdoor", value: "outdoor" }
+          - { label: "Sport", value: "sport" }
+          - { label: "Hardcore Tech", value: "tech" }
+      - label: "Article Type"
+        name: "type"
+        widget: "select"
+        options:
+          - { label: "Single-Product Review", value: "single-product-review" }
+          - { label: "Buying Guide", value: "buying-guide" }
+      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm" }
+      - { label: "Sources Count", name: "sourcesCount", widget: "number", value_type: "int", min: 1 }
+      - { label: "Evidence thin — do not rank", name: "evidenceThin", widget: "boolean", default: false }
+      - { label: "Own / related product", name: "ownBrand", widget: "boolean", default: true }
+      - { label: "Body (Markdown — free-form, no synthesis template required)", name: "body", widget: "markdown" }
