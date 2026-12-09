@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+---
+<BaseLayout title="Contact" description={`Contact ${SITE.name} — general enquiries, business, and brand submissions.`}>
+  <h1>Contact</h1>
+  <p class="lede">You can reach us by email. We read every message.</p>
+  <ul>
+    <li>General: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></li>
+    <li>Business: <a href={`mailto:${SITE.businessEmail}`}>{SITE.businessEmail}</a></li>
+    <li>Brand submissions: <a href={`mailto:${SITE.submissionsEmail}`}>{SITE.submissionsEmail}</a></li>
+  </ul>
+
+  <h2>Brands: submit your own review</h2>
+  <p>
+    In future, other brands will be able to submit and publish their own
+    reviews through this site. Brand submissions will be labelled as such —
+    they are not independent syntheses, and they are not presented as
+    hands-on tests by us.
+  </p>
+  <p>
+    To submit, email <a href={`mailto:${SITE.submissionsEmail}`}>{SITE.submissionsEmail}</a>
+    with your product, links to your published reviews, and what you would
+    like us to consider.
+  </p>
+
+  <h2>Send a message</h2>
+  <p class="meta">
+    This form is a placeholder in the static skeleton. It is wired to a
+    mailto link until a form endpoint (for example Cloudflare Pages Forms or
+    Formspree) is connected at deployment time — see README.md.
+  </p>
+  <form class="contact" action={`mailto:${SITE.contactEmail}`} method="post" enctype="text/plain">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required />
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required />
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</BaseLayout>
