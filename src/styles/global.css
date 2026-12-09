@@ -1,0 +1,97 @@
+:root {
+  --ink: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e3e0da;
+  --bg: #fdfcf9;
+  --card: #ffffff;
+  --accent: #0b5e4b;
+  --accent-soft: #e6f2ee;
+  --warn-bg: #fff7e0;
+  --warn-border: #d9a400;
+  --max: 1080px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.65;
+}
+a { color: var(--accent); }
+header.site, footer.site, main { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+header.site { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; padding-top: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.brand { font-family: system-ui, -apple-system, sans-serif; font-size: 28px; font-weight: 800; letter-spacing: -0.5px; text-decoration: none; color: var(--ink); }
+.tagline { font-family: system-ui, -apple-system, sans-serif; color: var(--muted); font-size: 14px; }
+nav.main { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 12px 0; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+nav.main a { text-decoration: none; color: var(--ink); }
+nav.main a:hover { text-decoration: underline; }
+main { padding-top: 28px; padding-bottom: 48px; }
+h1, h2, h3 { font-family: system-ui, -apple-system, sans-serif; line-height: 1.25; }
+h1 { font-size: 34px; margin: 0 0 12px; }
+h2 { font-size: 24px; margin-top: 36px; }
+.lede { font-size: 19px; color: #333; }
+.disclosure {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  margin: 16px 0;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+.filters button {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  background: var(--card);
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card h3 { margin: 0; font-size: 19px; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.meta, .eyebrow { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.card p { margin: 0; font-size: 15px; }
+.badge {
+  display: inline-block;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.badge.thin { background: #fdecea; color: #8a1f1f; }
+.article-body table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 15px; }
+.article-body th, .article-body td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.article-body th { background: #f4f1ec; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; }
+.method-box {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 16px 18px;
+  margin-top: 36px;
+  background: #f7f6f2;
+}
+.method-box h2 { margin-top: 0; }
+.method-box ul { margin: 8px 0; }
+footer.site { border-top: 2px solid var(--ink); padding-top: 20px; padding-bottom: 40px; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; color: var(--muted); }
+footer.site p { margin: 6px 0; }
+form.contact label { display: block; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; margin: 12px 0 4px; }
+form.contact input, form.contact textarea { width: 100%; max-width: 520px; padding: 10px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+form.contact button { margin-top: 14px; padding: 10px 20px; background: var(--accent); color: #fff; border: 0; border-radius: 6px; cursor: pointer; font-size: 15px; }
+@media (max-width: 640px) { h1 { font-size: 27px; } }
