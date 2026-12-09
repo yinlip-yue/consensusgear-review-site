@@ -1,0 +1,39 @@
+import { defineCollection, z } from 'astro:content';
+
+const articles = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    // Exactly 3 categories (settled 2026-11-20): Outdoor, Sport, Hardcore Tech.
+    // Each article belongs to exactly one category.
+    category: z.enum(['outdoor', 'sport', 'tech']),
+    // Author — one of the fixed pool of 10 English editors (see
+    // src/data/editors.json). Shown as the byline with the publish time.
+    author: z.string(),
+    // One of the 6 article types.
+    type: z.enum([
+      'scenario-ranking',
+      'comparison',
+      'single-product-review',
+      'buying-guide',
+      'explainer',
+      'trend-analysis',
+    ]),
+    date: z.coerce.date(),
+    updated: z.coerce.date().optional(),
+    // Must equal the number of sources listed in the article's
+    // "Method & Sources" box. No invented total scores.
+    sourcesCount: z.number().int().min(1),
+    // True when evidence is too thin to rank this product/article.
+    evidenceThin: z.boolean().default(false),
+    // Optional scenario label, e.g. "Best for hiking in cold weather".
+    scenario: z.string().optional(),
+    featured: z.boolean().default(false),
+    // Own-brand / related-product articles are labelled, never disguised
+    // as independent syntheses.
+    ownBrand: z.boolean().default(false),
+  }),
+});
+
+export const collections = { articles };
