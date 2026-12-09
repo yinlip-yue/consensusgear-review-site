@@ -22,9 +22,9 @@ export const SITE = {
   tagline: 'Many reviews. One clear conclusion.',
   description:
     'ConsensusGear reads the published reviews for you and turns them into one clear, sourced synthesis — outdoor gear and sports hard tech with protection. No hands-on testing claimed. Every conclusion traces back to its sources.',
-  contactEmail: 'hello@consensusgear.com',
-  businessEmail: 'business@consensusgear.com',
-  submissionsEmail: 'submissions@consensusgear.com',
+  contactEmail: 'yinlip@tutamail.com',
+  businessEmail: 'yinlip@tutamail.com',
+  submissionsEmail: 'yinlip@tutamail.com',
   locale: 'en',
   // Data-as-of date shown in every article disclosure tag.
   dataAsOf: 'Nov 2026',
