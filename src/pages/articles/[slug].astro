@@ -32,7 +32,7 @@ const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>
-  <Disclosure sourcesCount={article.data.sourcesCount} evidenceThin={article.data.evidenceThin} />
+  <Disclosure sourcesCount={article.data.sourcesCount} />
   <div class="article-body">
     <Content />
   </div>
