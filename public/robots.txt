@@ -4,9 +4,11 @@
 # by AI search engines. Nothing on this site blocks GPTBot, PerplexityBot,
 # ClaudeBot, CCBot, Google-Extended or other AI crawlers.
 # (Deploy note: the Sitemap line below must point at the live site URL.
-# At launch the site lives on a free *.pages.dev subdomain — update this
-# line and the SITE_URL build variable to that URL. When a custom domain
-# is attached later, update both again. No code change is needed beyond that.)
+# At launch the site lives on the free workers.dev address
+# (https://consensusgear-review-site.yinlip.workers.dev) — update this
+# line and the SITE_URL build variable if the address changes. When a
+# custom domain is attached later, update both again. No code change is
+# needed beyond that.)
 
 User-agent: GPTBot
 Allow: /
@@ -45,4 +47,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://consensusgear.com/sitemap-index.xml
+Sitemap: https://consensusgear-review-site.yinlip.workers.dev/sitemap-index.xml
