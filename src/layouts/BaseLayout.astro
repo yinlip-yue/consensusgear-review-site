@@ -38,6 +38,13 @@ const jsonLd = {
   // NOTE: no "reviewRating" and no claim of hands-on testing.
   // Source scores, where quoted, are attributed inside the article body.
 };
+// Analytics page key for the Abacus hit counter (free, no account,
+// cookieless). Derived from the URL path so each page has its own key;
+// '/' becomes 'home'. Baked into the page at build time.
+const pageKey = (() => {
+  const p = Astro.url.pathname.replace(/^\/|\/$/g, '');
+  return p === '' ? 'home' : p.replace(/\//g, '-');
+})();
 ---
 <!doctype html>
 <html lang={SITE.locale}>
@@ -85,5 +92,26 @@ const jsonLd = {
       </p>
       <p>© 2026 {SITE.name}. Sources are credited with links in each article.</p>
     </footer>
+    <!--
+      Visit counting (Abacus — free, no account, no cookies).
+      Fire-and-forget: counts one pageview in the site total plus one in
+      this page's own counter. Known bots are skipped. If the counter
+      service is down or blocked, the .catch() swallows it and the page
+      is unaffected. No data is shown to visitors; totals are read daily
+      from https://abacus.jasoncameron.dev/get/consensusgear/site-total
+    -->
+    <script define:vars={{ pageKey }}>
+      (function () {
+        try {
+          var ua = navigator.userAgent || '';
+          if (/bot|crawler|spider|crawling|googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|facebookexternalhit|twitterbot|linkedinbot|embedly|quora|pinterestbot/i.test(ua)) return;
+          var b = 'https://abacus.jasoncameron.dev/hit/consensusgear';
+          fetch(b + '/site-total', { mode: 'no-cors', keepalive: true }).catch(function () {});
+          if (pageKey && pageKey !== 'site-total') {
+            fetch(b + '/' + pageKey, { mode: 'no-cors', keepalive: true }).catch(function () {});
+          }
+        } catch (e) {}
+      })();
+    </script>
   </body>
 </html>
