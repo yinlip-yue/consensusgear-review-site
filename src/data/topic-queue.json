@@ -3,7 +3,7 @@
   "startDate": "2026-12-10",
   "days": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "day": 1,
       "topics": [
         {
@@ -11,15 +11,16 @@
           "notes": "Follow-up to the published 'Best Shell Jackets for High-Output Hiking'. Rain-specific slice: 3-layer vs 2.5-layer, breathability vs waterproof ratings; mm ratings are not measured the same way across brands — flag spec conflicts.",
           "slug": "best-shell-jackets-hiking-rain",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Shell Jackets for Hiking in the Rain, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for wet-weather hiking"
+          "scenario": "Best for wet-weather hiking",
+          "publishedDate": "2026-12-09"
         }
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-09",
       "day": 2,
       "topics": [
         {
@@ -27,15 +28,16 @@
           "notes": "Group by scenario: ultralight solo, two-person comfort, budget. Weight and packed size are the usual spec-conflict points.",
           "slug": "best-3-season-tents-backpacking",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best 3-Season Tents for Backpacking, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for two-person backpacking"
+          "scenario": "Best for two-person backpacking",
+          "publishedDate": "2026-12-09"
         }
       ]
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-09",
       "day": 3,
       "topics": [
         {
@@ -43,14 +45,15 @@
           "notes": "Explainer/glossary type. No medical claims beyond what sources state; include the 'not medical advice' note. Minimum 3 sources.",
           "slug": "kinesiology-muscle-tape-explainer",
           "sourcesTarget": 3,
-          "status": "queued",
+          "status": "published",
           "title": "Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It",
-          "type": "explainer"
+          "type": "explainer",
+          "publishedDate": "2026-12-09"
         }
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-10",
       "day": 4,
       "topics": [
         {
@@ -65,7 +68,7 @@
       ]
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "day": 5,
       "topics": [
         {
@@ -80,7 +83,7 @@
       ]
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-12",
       "day": 6,
       "topics": [
         {
@@ -95,7 +98,7 @@
       ]
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-13",
       "day": 7,
       "topics": [
         {
@@ -111,7 +114,7 @@
       ]
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-14",
       "day": 8,
       "topics": [
         {
@@ -126,7 +129,7 @@
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-15",
       "day": 9,
       "topics": [
         {
@@ -142,7 +145,7 @@
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-16",
       "day": 10,
       "topics": [
         {
@@ -158,7 +161,7 @@
       ]
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-17",
       "day": 11,
       "topics": [
         {
@@ -174,7 +177,7 @@
       ]
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-18",
       "day": 12,
       "topics": [
         {
@@ -189,7 +192,7 @@
       ]
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-19",
       "day": 13,
       "topics": [
         {
@@ -205,7 +208,7 @@
       ]
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-20",
       "day": 14,
       "topics": [
         {
@@ -220,5 +223,5 @@
       ]
     }
   ],
-  "note": "Daily rhythm is ONE synthesis per day (changed from 2 per day on 2026-12-09). Each day has exactly 1 queued topic. startDate is a placeholder — set it to the real launch date at deployment time and shift every day's date by the same offset; the daily job picks the next entry with status 'queued'. When the queue runs low, promote topics from src/data/topic-backlog.json (see auto-publish-pipeline.md section 2 for the derivation rules). Scope: single core is sports performance — anything that helps you exercise better, longer, and less prone to injury is in scope; the filter is performance relevance, not category (the earlier shoe / ordinary-apparel exclusion was lifted 2026-11-20). Each entry's sourcesTarget is the minimum number of independent published sources the synthesis must cite. A topic whose sources cannot be found is not skipped silently — it is marked 'blocked' and reported in the daily digest."
+  "note": "Daily rhythm is ONE synthesis per day (changed from 2 per day on 2026-12-09). Each day has exactly 1 queued topic. startDate is a placeholder — set it to the real launch date at deployment time and shift every day's date by the same offset; the daily job picks the next entry with status 'queued'. When the queue runs low, promote topics from src/data/topic-backlog.json (see auto-publish-pipeline.md section 2 for the derivation rules). Scope: single core is sports performance — anything that helps you exercise better, longer, and less prone to injury is in scope; the filter is performance relevance, not category (the earlier shoe / ordinary-apparel exclusion was lifted 2026-11-20). Each entry's sourcesTarget is the minimum number of independent published sources the synthesis must cite. A topic whose sources cannot be found is not skipped silently — it is marked 'blocked' and reported in the daily digest. Launch-day change (2026-12-09): days 1-3 were all published on launch day 2026-12-09 (3 articles), so the remaining queue was shifted 3 days earlier; the daily job resumes from day 4 on 2026-12-10."
 }
