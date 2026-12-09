@@ -89,6 +89,14 @@ h2 { font-size: 24px; margin-top: 36px; }
 }
 .method-box h2 { margin-top: 0; }
 .method-box ul { margin: 8px 0; }
+.related {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 8px;
+}
+.related h2 { margin-top: 16px; }
+.related ul { margin: 8px 0; }
+.related li { margin: 6px 0; }
 footer.site { border-top: 2px solid var(--ink); padding-top: 20px; padding-bottom: 40px; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; color: var(--muted); }
 footer.site p { margin: 6px 0; }
 form.contact label { display: block; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; margin: 12px 0 4px; }
