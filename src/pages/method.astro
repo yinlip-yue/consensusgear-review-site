@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+---
+<BaseLayout title="Method & About" description={`How ${SITE.name} works: synthesis of published reviews, not hands-on testing. Sources, evidence rules, checks and corrections.`}>
+  <h1>Method &amp; About</h1>
+  <p class="lede">
+    {SITE.name} is a synthesis review site. We read published reviews,
+    compare what they agree and disagree on, and write one clear summary for
+    your situation. We do not claim hands-on testing.
+  </p>
+
+  <h2>What a synthesis is — and is not</h2>
+  <p>
+    A synthesis is aggregation and reformatting of information that already
+    exists online. It is not a new test, and it is not a new claim. Our
+    quality checks therefore focus on one thing: does this article faithfully
+    reflect its sources, without inventing a score, a result, or a product
+    that was never tested?
+  </p>
+
+  <h2>Evidence rules</h2>
+  <ul>
+    <li><strong>Lists / rankings:</strong> at least 8 independent sources per product.</li>
+    <li><strong>Single-product reviews:</strong> at least 3 published articles per product.</li>
+    <li><strong>Freshness:</strong> sources should be within 3 years. If the evidence is too old or too thin to support a conclusion, we don't publish the article at all — we never publish a version labelled “not ranked”.</li>
+    <li><strong>No invented total score.</strong> We give scenario-based editorial conclusions plus an evidence table. Where a source has its own score, we quote it with attribution.</li>
+    <li><strong>Simple average first.</strong> When scores are combined, we use a simple average and say “based on X published reviews”. No secret weighting.</li>
+  </ul>
+
+  <h2>The four checks we always do</h2>
+  <ol>
+    <li><strong>Spec-conflict checks:</strong> when sources disagree on a spec, we flag the conflict instead of picking one number silently.</li>
+    <li><strong>Standards / certification checks:</strong> we check claimed standards and certifications against the issuing body where possible.</li>
+    <li><strong>Discontinuation &amp; price tracking:</strong> we note when a product is discontinued and track price changes; prices are bands at the time of writing, not live quotes.</li>
+    <li><strong>Corrections log:</strong> see below. When we get something wrong, we correct the article and log it here.</li>
+  </ol>
+
+  <h2>Disclosure, on every article</h2>
+  <p>
+    Every synthesis carries three layers: a short tag at the top (“Synthesis
+    of N published reviews · Not hands-on tested · Data as of [date]”),
+    source counts in the text, and a “Method &amp; Sources” box at the end
+    with links to the sources used.
+  </p>
+
+  <h2>Conflict of interest</h2>
+  <p>
+    This site exists to build a review platform for our own future products,
+    so the conflict rule is flexible: our own or related products may be
+    featured or prioritised, and they are always labelled “Own / related
+    product”. Affiliate commission, where present, does not affect ranking,
+    and we do not sell “tested” badge licences.
+  </p>
+
+  <h2>Copyright</h2>
+  <p>
+    Text and images are credited to their sources with links. If you are a
+    rights holder and believe we have used your work incorrectly, contact us
+    and we will correct it.
+  </p>
+
+  <h2>Product updates</h2>
+  <p>
+    When a new product comes out, we publish a new synthesis for the new
+    product. Old articles stay as they are — frozen — except for fixing
+    broken links and logged corrections.
+  </p>
+
+  <h2 id="corrections">Corrections log</h2>
+  <table>
+    <thead><tr><th>Date</th><th>Article</th><th>Correction</th></tr></thead>
+    <tbody>
+      <tr><td>—</td><td>—</td><td>No corrections logged yet. This log is kept public by design.</td></tr>
+    </tbody>
+  </table>
+  <p class="meta">The corrections log is also kept as data in src/data/corrections.json, so it can be updated from the CMS.</p>
+
+  <h2>About</h2>
+  <p>
+    {SITE.name} covers outdoor gear broadly — apparel, hiking and lightweight
+    gear, shell jackets, tents, backpacks, merino — sport performance gear
+    including footwear, protective gear, compression clothing and socks,
+    muscle tape and recovery gear, and hardcore tech: sports glasses, bands
+    and watches, bike computers, smart protective gear, exoskeletons and
+    assist devices. The filter is sports performance: if it helps you
+    exercise better, longer, and less prone to injury, it is in scope.
+  </p>
+</BaseLayout>
