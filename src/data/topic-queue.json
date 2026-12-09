@@ -1,0 +1,224 @@
+{
+  "brand": "ConsensusGear",
+  "startDate": "2026-12-10",
+  "days": [
+    {
+      "date": "2026-12-10",
+      "day": 1,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Follow-up to the published 'Best Shell Jackets for High-Output Hiking'. Rain-specific slice: 3-layer vs 2.5-layer, breathability vs waterproof ratings; mm ratings are not measured the same way across brands — flag spec conflicts.",
+          "slug": "best-shell-jackets-hiking-rain",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Shell Jackets for Hiking in the Rain, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for wet-weather hiking"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "day": 2,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Group by scenario: ultralight solo, two-person comfort, budget. Weight and packed size are the usual spec-conflict points.",
+          "slug": "best-3-season-tents-backpacking",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best 3-Season Tents for Backpacking, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for two-person backpacking"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "day": 3,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Explainer/glossary type. No medical claims beyond what sources state; include the 'not medical advice' note. Minimum 3 sources.",
+          "slug": "kinesiology-muscle-tape-explainer",
+          "sourcesTarget": 3,
+          "status": "queued",
+          "title": "Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It",
+          "type": "explainer"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "day": 4,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Sensor/feedback claims must be traced to a review or a paper. Do not repeat a brand's sensor-accuracy claim as a fact.",
+          "slug": "smart-knee-brace-vs-traditional-brace",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Smart Knee Braces vs Traditional Braces: What the Reviews Say",
+          "type": "comparison"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "day": 5,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Buying guide, not a ranking. Covers base weight, the big three (pack/shelter/sleep), and where not to cut weight. No single-product recommendations without sources.",
+          "slug": "how-to-build-lightweight-hiking-kit",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "How to Build a Lightweight Hiking Kit Without Buying Everything Twice",
+          "type": "buying-guide"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day": 6,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Companion to the published 'Best Compression Tights for Running'. Fit/sizing angle: graduated compression (mmHg) must be traced to the brand or a review — do not state a mmHg figure no source gives. Reuse the existing compression-tights sources where they apply; add new ones for fit/sizing.",
+          "slug": "how-to-choose-compression-tights",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "How to Choose Compression Tights: Graduated Compression, Fit, and When They Help",
+          "type": "buying-guide"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day": 7,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Lens categories, fogging, and fit with helmets/hats. UV-protection claims must be traced to a standard (e.g. UV400) or a review.",
+          "slug": "best-sports-glasses-running-cycling",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Sports Glasses for Running and Cycling, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for bright sun and trail running"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "day": 8,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Recovery-score claims (HRV, sleep, strain) must be reported as what the source measured or reported — never as our own finding. No hands-on testing claimed.",
+          "slug": "best-sports-bands-recovery-tracking",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Sports Bands for Recovery Tracking, Compared",
+          "type": "comparison"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day": 9,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Brightness (lumens), beam distance, battery life and weight are the usual spec-conflict points; reactive vs constant output matters for trail running.",
+          "slug": "best-headlamps-trail-running",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Headlamps for Trail Running, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for night trail running"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day": 10,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Pneumatic compression boots (Normatec-style) — a distinct product from the published foam-roller / massage-gun articles, not a repeat. Pressure settings and session length must come from sources, not the brand page alone.",
+          "slug": "best-recovery-boots-compression",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Recovery Boots (Pneumatic Compression) for Runners, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for post-race recovery at home"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day": 11,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Running belts and waist packs for phone, keys and gels — capacity, bounce and chafing are what reviewers actually compare.",
+          "slug": "best-running-belts-waist-packs",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Running Belts and Waist Packs, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for long runs without a vest"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "day": 12,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Electrolyte drinks, tablets and powders for running — sodium content per serving is the number reviewers compare; do not repeat a brand's hydration claim as a fact. No medical advice beyond what sources state.",
+          "slug": "best-electrolyte-drinks-running",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Electrolyte Drinks for Running, Compared",
+          "type": "comparison"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day": 13,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Resistance bands for runners' strength work — band resistance levels are not standardised across brands; report what each source measured. Keep it to strength work for running, not general gym use.",
+          "slug": "best-resistance-bands-strength",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Resistance Bands for Runners' Strength Work, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for runners' strength work at home"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day": 14,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Trend analysis: cold-water immersion / ice baths for recovery — separate what studies show from what brands claim; evidence is mixed, so label evidence-thin if the sources do not support a ranking. No medical advice beyond what sources state.",
+          "slug": "best-ice-baths-recovery",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Ice Baths for Recovery: What the Evidence Actually Shows",
+          "type": "trend-analysis"
+        }
+      ]
+    }
+  ],
+  "note": "Daily rhythm is ONE synthesis per day (changed from 2 per day on 2026-12-09). Each day has exactly 1 queued topic. startDate is a placeholder — set it to the real launch date at deployment time and shift every day's date by the same offset; the daily job picks the next entry with status 'queued'. When the queue runs low, promote topics from src/data/topic-backlog.json (see auto-publish-pipeline.md section 2 for the derivation rules). Scope: single core is sports performance — anything that helps you exercise better, longer, and less prone to injury is in scope; the filter is performance relevance, not category (the earlier shoe / ordinary-apparel exclusion was lifted 2026-11-20). Each entry's sourcesTarget is the minimum number of independent published sources the synthesis must cite. A topic whose sources cannot be found is not skipped silently — it is marked 'blocked' and reported in the daily digest."
+}
