@@ -32,8 +32,8 @@
 //   * every source needs a publisher; a URL, if given, must be http(s) and
 //     must not be a placeholder (example.com, TODO, etc.)
 //   * a source dated more than 3 years before the article date, or flagged
-//     old:true, forces evidenceThin=true and an "evidence insufficient /
-//     not ranked" label
+//     old:true, FAILS validation — the article is blocked and never
+//     published (never a "not ranked" version)
 //   * ranking/comparison articles need >= 2 products, each with a supplied
 //     summary (the generator never writes product claims itself)
 //   * ownBrand articles are refused — own products go through Decap CMS,
@@ -128,6 +128,7 @@ function validateInput(input, articleDate) {
   if (!TYPES.includes(input.type)) errors.push(`type must be one of: ${TYPES.join(', ')}. Got: ${input.type}`);
   if (input.author && !EDITORS.includes(input.author)) errors.push(`author must be one of the fixed pool of 10 editors: ${EDITORS.join(', ')}. Got: ${input.author}`);
   if (input.ownBrand) errors.push('ownBrand articles are NOT syntheses — publish own products through Decap CMS, never through this generator.');
+  if (input.evidenceThin) errors.push('evidenceThin is set — insufficient evidence: this article is BLOCKED. Do not publish a "not ranked" version; mark the topic blocked in the queue and report it in the daily digest.');
   if (!Array.isArray(input.sources) || input.sources.length === 0) errors.push('sources must be a non-empty array of supplied published sources.');
   const min = MIN_SOURCES[input.type] ?? 8;
   if (Array.isArray(input.sources) && input.sources.length < min) {
@@ -148,8 +149,9 @@ function validateInput(input, articleDate) {
       if (!/^https?:\/\//.test(s.url)) errors.push(`source ${n}: url must start with http(s):// — got "${s.url}".`);
       if (PLACEHOLDER_HOSTS.some((h) => s.url.includes(h))) errors.push(`source ${n}: url looks like a placeholder ("${s.url}") — supply a real URL or omit the url field.`);
     }
+    if (s.old === true) errors.push(`source ${n} ("${s.publisher}") is flagged old — remove it or find a fresher source. An article that needs an old source is blocked, never published as "not ranked".`);
     const age = sourceAgeYears(s, articleDate);
-    if (age !== null && age > 3) warn(`source ${n} ("${s.publisher}") is ${age.toFixed(1)} years old — over the 3-year freshness rule; the article will be labelled evidence-thin unless you remove it.`);
+    if (age !== null && age > 3) errors.push(`source ${n} ("${s.publisher}") is ${age.toFixed(1)} years old — over the 3-year freshness rule. Remove it or find a fresher source; an article that needs an old source to reach its minimum, or whose conclusion would rest on an old source, is blocked, never published as "not ranked".`);
   });
   if ((input.type === 'scenario-ranking' || input.type === 'comparison')) {
     if (!Array.isArray(input.products) || input.products.length < 2) {
@@ -174,13 +176,12 @@ function validateInput(input, articleDate) {
   if (errors.length) fail(errors.join('\n  - '));
 }
 
-function evidenceThinFor(input, articleDate) {
-  if (input.evidenceThin) return true;
-  return (input.sources || []).some((s) => s.old === true || (sourceAgeYears(s, articleDate) ?? 0) > 3);
-}
+// NOTE (2026-12-09): there is no evidenceThin path anymore. Insufficient
+// evidence / old sources fail validation in validateInput() above — the
+// article is blocked, never published as a "not ranked" version.
 
 // --- Rendering ---------------------------------------------------------------
-function frontmatter(input, articleDate, thin) {
+function frontmatter(input, articleDate) {
   const lines = [
     '---',
     `title: ${JSON.stringify(input.title)}`,
@@ -192,7 +193,6 @@ function frontmatter(input, articleDate, thin) {
   ];
   if (input.scenario) lines.push(`scenario: ${JSON.stringify(input.scenario)}`);
   lines.push(`sourcesCount: ${input.sources.length}`);
-  if (thin) lines.push('evidenceThin: true');
   if (input.featured) lines.push('featured: true');
   lines.push('---');
   return lines.join('\n');
@@ -213,11 +213,11 @@ function renderSources(sources) {
     .join('\n');
 }
 
-function render(input, articleDate, thin) {
+function render(input, articleDate) {
   const asOf = dataAsOf(articleDate);
   const n = input.sources.length;
   const out = [];
-  out.push(frontmatter(input, articleDate, thin));
+  out.push(frontmatter(input, articleDate));
   out.push('');
   // NOTE: the top disclosure tag is rendered by the article template
   // (src/components/Disclosure.astro) from frontmatter — do not duplicate it
@@ -237,7 +237,7 @@ function render(input, articleDate, thin) {
     out.push('| Product | Scenario | What reviewers agree on | Evidence |');
     out.push('| --- | --- | --- | --- |');
     for (const p of input.products) {
-      const ev = thin && p.evidenceThin !== false ? 'Evidence thin — not ranked' : 'Multiple published reviews';
+      const ev = 'Multiple published reviews';
       out.push(`| ${p.name} | ${p.scenario || '—'} | ${p.summary} | ${ev} |`);
     }
     out.push('');
@@ -259,7 +259,6 @@ function render(input, articleDate, thin) {
   out.push('');
   out.push(`Synthesis of ${n} published reviews. Not hands-on tested. Data as of ${asOf}.`);
   out.push('');
-  if (thin) out.push('Evidence is thin for this topic, so we do not rank a winner.');
   out.push('');
   out.push('Sources consulted:');
   out.push('');
@@ -337,9 +336,7 @@ function main() {
   // Author: explicit --author wins; otherwise rotate the fixed pool by day.
   input.author = args.author || input.author || authorForDate(articleDate);
   validateInput(input, articleDate);
-  const thin = evidenceThinFor(input, articleDate);
-  if (thin && !input.evidenceThin) warn('evidenceThin will be set to true (old source or flagged) — the article will not rank a winner.');
-  const md = render(input, articleDate, thin);
+  const md = render(input, articleDate);
   const outPath = join(ARTICLES_DIR, `${input.slug}.md`);
   if (existsSync(outPath) && !args.force) fail(`Refusing to overwrite existing article: ${outPath}\nUse --force only when you mean to replace it, or pick a different slug.`);
   if (args.dryRun) {
@@ -355,7 +352,7 @@ function main() {
   console.log(`  [ ] sourcesCount = ${input.sources.length} matches the Method box list`);
   console.log(`  [ ] Every source is a real published review; no URL was invented by this script`);
   console.log(`  [ ] Evidence table has ${input.products ? input.products.length : 0} products, each summarised from the sources`);
-  console.log(`  [ ] ${thin ? 'evidenceThin=true — do NOT rank a winner' : 'evidence is sufficient to rank by scenario'}`);
+  console.log('  [ ] evidence is sufficient to rank by scenario (old/thin sources fail validation — blocked, never published)');
   console.log(`  [ ] Run: npm run build   (then: npm run check -- if available)`);
   console.log(`  [ ] Run: node scripts/generate-synthesis.mjs --check ${outPath}`);
 }
