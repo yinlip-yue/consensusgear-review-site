@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { CATEGORIES } from '../../config';
+
+export async function getStaticPaths() {
+  return CATEGORIES.map((c) => ({ params: { category: c.slug }, props: { category: c } }));
+}
+
+const { category } = Astro.props;
+const articles = (await getCollection('articles'))
+  .filter((a) => a.data.category === category.slug)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+<BaseLayout
+  title={`${category.label} syntheses`}
+  description={`Synthesis reviews for ${category.label.toLowerCase()} — many published reviews, one clear conclusion. Not hands-on tested.`}
+>
+  <h1>{category.label}</h1>
+  <p class="lede">
+    Syntheses of published reviews for {category.label.toLowerCase()}. No
+    hands-on testing claimed; every conclusion traces back to its sources.
+  </p>
+  {articles.length === 0 ? (
+    <p>No syntheses in this category yet. New syntheses publish once a day.</p>
+  ) : (
+    <div class="grid">
+      {articles.map((a) => (
+        <ArticleCard
+          slug={a.slug}
+          title={a.data.title}
+          description={a.data.description}
+          category={a.data.category}
+          type={a.data.type}
+          author={a.data.author}
+          date={a.data.date}
+          sourcesCount={a.data.sourcesCount}
+          evidenceThin={a.data.evidenceThin}
+          ownBrand={a.data.ownBrand}
+        />
+      ))}
+    </div>
+  )}
+</BaseLayout>
