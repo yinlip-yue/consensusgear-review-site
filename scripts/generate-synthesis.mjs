@@ -164,7 +164,11 @@ function validateInput(input, articleDate) {
   });
   // Negated statements ("not a hands-on test", "no total score is given")
   // are the honest disclosure, not a claim — strip them before scanning.
-  const text = JSON.stringify(input)
+  // Scan only the words we author. Source titles/URLs are the sources' own
+  // words — a source titled "We Tested ..." describes its own testing, not
+  // ours — so the sources array is excluded from this scan.
+  const { sources: _sources, ...authored } = input;
+  const text = JSON.stringify(authored)
     .replace(/not (a )?hands-on test(ed)?/gi, '')
     .replace(/no hands-on testing/gi, '')
     .replace(/no total score[^."]*/gi, '')
@@ -292,7 +296,11 @@ function checkFile(path) {
   if (!/Synthesis of \d+ published reviews/.test(text)) problems.push('Method box is missing the "Synthesis of N published reviews" line.');
   // Negated disclosure ("No total score is given", "not a hands-on test")
   // is honest, not a claim — strip it before scanning.
-  const scanText = text
+  // The Method & Sources box lists source titles verbatim — a source titled
+  // "We Tested ..." describes its own testing, not ours — so exclude the
+  // box from the forbidden-language scan; the rest is our words.
+  const bodyOnly = text.replace(/<div class="method-box">[\s\S]*?<\/div>/, '');
+  const scanText = bodyOnly
     .replace(/no total score[^.\n]*/gi, '')
     .replace(/does not invent a total score/gi, '')
     .replace(/not (a )?hands-on test(ed)?/gi, '');
