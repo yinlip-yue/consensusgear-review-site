@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^5.13.11"},"devDependencies":{"@astrojs/sitemap":"^3.2.1"},"name":"consensusgear-review-site","private":true,"scripts":{"build":"astro build","check":"astro check","dev":"astro dev","preview":"astro preview"},"type":"module","version":"0.1.0"}
