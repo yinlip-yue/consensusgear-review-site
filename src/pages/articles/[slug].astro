@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import { CATEGORIES, ARTICLE_TYPES } from '../../config';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((a) => ({ params: { slug: a.slug }, props: { article: a } }));
+}
+
+const { article } = Astro.props;
+const { Content } = await render(article);
+const catLabel = CATEGORIES.find((c) => c.slug === article.data.category)?.label ?? article.data.category;
+const typeLabel = ARTICLE_TYPES.find((t) => t.slug === article.data.type)?.label ?? article.data.type;
+const pubDate = article.data.date;
+const pubLabel = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+---
+<BaseLayout
+  title={article.data.title}
+  description={article.data.description}
+  type="article"
+  author={article.data.author}
+  datePublished={article.data.date.toISOString()}
+  dateModified={(article.data.updated ?? article.data.date).toISOString()}
+>
+  <div class="eyebrow">{catLabel} · {typeLabel}</div>
+  <h1>{article.data.title}</h1>
+  <p class="meta">
+    By {article.data.author} · {pubLabel} · {pubTime}
+    {' · '}Based on {article.data.sourcesCount} published reviews
+    {article.data.ownBrand && ' · Own / related product'}
+  </p>
+  <Disclosure sourcesCount={article.data.sourcesCount} evidenceThin={article.data.evidenceThin} />
+  <div class="article-body">
+    <Content />
+  </div>
+  <p><a href="/">← Back to all syntheses</a> · <a href="/method/">Our method</a></p>
+</BaseLayout>
