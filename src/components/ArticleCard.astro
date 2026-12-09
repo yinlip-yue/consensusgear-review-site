@@ -1,0 +1,35 @@
+---
+import { ARTICLE_TYPES, CATEGORIES } from '../config';
+interface Props {
+  slug: string;
+  title: string;
+  description: string;
+  category: string;
+  type: string;
+  author: string;
+  date: Date;
+  sourcesCount: number;
+  evidenceThin?: boolean;
+  ownBrand?: boolean;
+}
+const { slug, title, description, category, type, author, date, sourcesCount, evidenceThin = false, ownBrand = false } = Astro.props;
+const catLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
+const typeLabel = ARTICLE_TYPES.find((t) => t.slug === type)?.label ?? type;
+const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+const timeLabel = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+---
+<article class="card" data-category={category}>
+  <div class="eyebrow">{catLabel} · {typeLabel}</div>
+  <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
+  <p>{description}</p>
+  <div class="meta">
+    By {author} · {dateLabel} · {timeLabel}
+    {' · '}Based on {sourcesCount} published reviews
+  </div>
+  <div>
+    {ownBrand && <span class="badge">Own / related product</span>}
+    {evidenceThin
+      ? <span class="badge thin">Evidence: thin — not ranked</span>
+      : <span class="badge">Synthesis — not hands-on tested</span>}
+  </div>
+</article>
