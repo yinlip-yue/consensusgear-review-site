@@ -16,6 +16,16 @@ const typeLabel = ARTICLE_TYPES.find((t) => t.slug === article.data.type)?.label
 const pubDate = article.data.date;
 const pubLabel = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+// Related syntheses (internal linking for readers + SEO): same category
+// first (newest first), then fill from other categories, always 3.
+const allArticles = await getCollection('articles');
+const sameCat = allArticles
+  .filter((a) => a.slug !== article.slug && a.data.category === article.data.category)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const others = allArticles
+  .filter((a) => a.slug !== article.slug && a.data.category !== article.data.category)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const related = [...sameCat, ...others].slice(0, 3);
 ---
 <BaseLayout
   title={article.data.title}
@@ -36,5 +46,13 @@ const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '
   <div class="article-body">
     <Content />
   </div>
+  <section class="related" aria-label="Related syntheses">
+    <h2>Related syntheses</h2>
+    <ul>
+      {related.map((r) => (
+        <li><a href={`/articles/${r.slug}/`}>{r.data.title}</a></li>
+      ))}
+    </ul>
+  </section>
   <p><a href="/">← Back to all syntheses</a> · <a href="/method/">Our method</a></p>
 </BaseLayout>
