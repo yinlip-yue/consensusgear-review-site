@@ -7,6 +7,8 @@ author: "Sarah Mitchell"
 date: 2026-12-09T09:30
 scenario: "Best for wet-weather hiking"
 sourcesCount: 8
+heroImage: "/images/shell-jacket-rain.jpg"
+heroAlt: "Hiker in a red shell jacket standing on a misty mountain ridge"
 ---
 
 Rain is not one scenario. A jacket that keeps you dry in a short shower can leave you soaked in sweat on a steep climb, and the most waterproof shell can feel like a sauna. This guide groups rain jackets by the situation you will actually hike in, using what eight published review teams found in 2026. It is a synthesis of their testing, not a hands-on test.
