@@ -18,13 +18,19 @@ The starting point is unusually unanimous. Podiatrist Tested's surgeon-written 2
 
 From there, the lists sort by foot and shoe. High arches, or roomy trainers and boots, point to the Superfeet Green — named by both guides as the high-arch, high-volume option, with the warning that it needs a shoe with room for it. Hard overpronators get the firmer Pinnacle Maxx with its medial heel post. And when the pain is too sharp for anything under the arch yet, Podiatrist Tested offers the honest intermediate: a heel-only cup, Tuli's, as a cushioning step rather than a support.
 
+![Woman lacing up a running shoe outdoors](/images/running-insoles-2.jpg)
+
 ## The runner's list is a different list
 
 iRunFar's team tested insoles across pavement and technical trails for months and crowned a different winner for people who are still running: the Currex RunPro, a low-profile, flexible-shell insole that matches a racing shoe's factory liner for thickness while adding real support — the same model both plantar-fasciitis guides name as the pick for shoes where a thicker insole will not fit. iRunFar's budget and cushion slots go to the Powerstep Bridge, and its moldable pick to the Sole Performance Medium. Read together: manage heel pain with the Pinnacle family, run in the RunPro, and do not expect one insole to be best at both jobs.
 
+![Runner's red running shoes mid-stride on pavement](/images/running-insoles-3.jpg)
+
 Knowing when to stop shopping is part of this article's honesty, so here is the trial protocol the clinical guide implies. Give one insole a fair test: two weeks of ordinary training, judged on the pain's behaviour across the whole day rather than during the run alone, because heel pain keeps its own schedule and often reports at the first steps of the morning. Change one variable at a time — an insole swapped the same week as new shoes and doubled mileage teaches you nothing. And keep the factory liner you removed; if the aftermarket insole is worse, the experiment should cost you nothing but the trial.
 
 > Firm shell, deep heel cup, moderate arch — the plantar-fasciitis consensus is a shape, not a brand.
+
+![Comparison table of insoles by foot and job](/images/running-insoles-4.jpg)
 
 Finally, the caveat the clinical source insists on and we will not soften: the current heel-pain guideline advises against using orthoses alone for short-term relief, and frames insoles as one part of a broader plan alongside load management and calf and foot work. An insole that helps is a tool inside that plan. Pain that persists, sharpens, or changes how you walk belongs in front of a clinician, not in a shopping cart.
 
