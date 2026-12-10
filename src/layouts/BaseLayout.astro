@@ -12,6 +12,8 @@ interface Props {
   // hreflang / i18n placeholder: add alternate locales here when a
   // second country/language site launches. English is primary today.
   alternates?: { lang: string; href: string }[];
+  // Hero image for og:image / twitter card (article pages).
+  image?: string;
 }
 const {
   title = SITE.name,
@@ -21,6 +23,7 @@ const {
   dateModified,
   author,
   alternates = [],
+  image,
 } = Astro.props;
 const pageTitle = title === SITE.name ? `${SITE.name} — ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
@@ -59,7 +62,9 @@ const pageKey = (() => {
     <meta property="og:type" content={type} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE.name} />
-    <meta name="twitter:card" content="summary" />
+    {image && <meta property="og:image" content={new URL(image, SITE.url).href} />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    {image && <meta name="twitter:image" content={new URL(image, SITE.url).href} />}
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
