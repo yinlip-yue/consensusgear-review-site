@@ -16,9 +16,13 @@ A BOA dial close-up — this explainer’s most tangible term: push in to engage
 
 Five units appear again and again on sports-gear pages, and all five are misread the same way: as quality scores. They are not scores — each one measures a single physical property.
 
+![Close-up of an athlete's legs in colourful socks and running shoes](/images/gear-words-2.jpg)
+
 ## mmHg: how hard compression squeezes
 
 Millimetres of mercury — a unit of pressure. Compression runs in tiers: mild 8–15, moderate 15–20, firm 20–30, extra-firm 30–40. Most athletes live in the middle two; 30–40 belongs under medical guidance. The tier states pressure at the ankle, not the gradient — and tier systems differ by country. On a product page, compare the number rather than the adjective — two socks both sold as “firm” can squeeze quite differently.
+
+![Hiker tying the laces of a hiking boot on a rocky trail](/images/gear-words-3.jpg)
 
 ## BOA: laces without laces
 
@@ -31,6 +35,8 @@ Grams per square metre — a fabric’s weight for its area, and a rough warmth 
 ## Denier: how coarse the yarn is
 
 The weight in grams of 9,000 metres of yarn. Higher denier means coarser yarn and usually tougher fabric; lower means finer, lighter cloth. Most durability claims on socks, tights and packs are this unit talking. The trade runs both ways: the highest-denier fabric in a kit is usually also the heaviest, so a durability claim is quietly a weight claim.
+
+![Close-up of soft white knitted wool fabric](/images/gear-words-4.jpg)
 
 ## Micron: whether merino itches
 
