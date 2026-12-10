@@ -37,6 +37,8 @@ const articles = (await getCollection('articles'))
           date={a.data.date}
           sourcesCount={a.data.sourcesCount}
           ownBrand={a.data.ownBrand}
+          heroImage={a.data.heroImage}
+          heroAlt={a.data.heroAlt}
         />
       ))}
     </div>
