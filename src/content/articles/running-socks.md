@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Emily Carter"
 date: 2026-11-09T13:24
 sourcesCount: 3
+heroImage: "/images/running-socks.jpg"
+heroAlt: "Runner's feet in technical running socks and shoes, close up"
 ---
 
 When a long run ends in blisters, most people blame the shoes. Read the serious anti-blister sock reviews side by side, though, and their first advice is strikingly consistent: change the socks first. Cotton holds sweat against the skin, and a wet foot grinds with every step. Technical running socks prevent blisters four different ways, each aimed at a different cause — this piece seats you by where your blisters actually appear.
