@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Laura Bennett"
 date: 2026-11-13T08:35
 sourcesCount: 3
+heroImage: "/images/winter-shoes.jpg"
+heroAlt: "Runner training on a snowy winter road at dawn"
 ---
 
 The first cold rain of November retires the summer mesh trainer. Winter shoe shopping goes wrong because everyone asks “is it warm?”, while careful reviewers ask three different questions: does water get in, does the outsole grip, and does it dry afterwards? Lay the winter roundups side by side and the answers sort cleanly by surface.
