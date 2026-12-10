@@ -32,7 +32,7 @@ The reviews disagree less about these two than about what they are for, and the 
 
 Sizing is the trap specific to this category: you are fitting a foot that is temporarily half a size bigger than the one you buy shoes for. The testers' shared advice is to fit recovery footwear to the post-run foot, not the morning foot — room in front of the toes, no heel pinch, and if you are between sizes, take the larger; a recovery shoe that fits "properly" in the shop is often the one that feels tight in the aftermath of mile twenty-six. Closed-toe models like the Kane Revive follow the same logic with a different job: they exist for wet grass, travel days and anywhere a slide is impractical, trading some of the slide's step-in ease for a shoe you can actually go somewhere in. Lifespan is the honest footnote: the foams that make these feel wonderful compress with use, and the reviewers treat a flattened midsole with a permanent crease as the retirement signal — the cushioning is the product, and when it packs down, what remains is a shape, not a recovery shoe.
 
-![Comparison table of recovery shoes by scenario](/images/recovery-shoes-4.jpg)
+<div class="img-scroll"><img src="/images/recovery-shoes-4.jpg" alt="Comparison table of recovery shoes by scenario"></div>
 
 By scenario: at home and straight after the race — OOFOS. Walking out and about — HOKA Ora. Closed toe needed — Kane Revive. Budget or wide feet — Crocs Mellow. Serious runners tend to end up with two pairs: a slide at home and a closed pair by the door, around $135–175 in total per Recover Stack's accounting — among the highest-happiness spending in a runner's kit.
 
