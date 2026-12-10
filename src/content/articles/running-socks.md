@@ -40,7 +40,7 @@ Height is a debris and rubbing decision. Quarter and crew heights keep grit and 
 
 The care guidance across these reviews is consistent: wash inside out, skip fabric softener — it coats the fibres and blunts exactly the wicking and glide you paid for — and air-dry rather than tumble, because heat ages the elastic that keeps the sock snug. Rotation matters as much as washing: a sock worn on consecutive long runs never fully dries or recovers its loft, so two pairs alternated outlast and outperform one pair worn daily. When a sock's cushion feels packed flat or the heel starts to slip, its anti-blister career is over, whatever the calendar says.
 
-![Comparison table of anti-blister socks by blister location](/images/running-socks-4.jpg)
+<div class="img-scroll"><img src="/images/running-socks-4.jpg" alt="Comparison table of anti-blister socks by blister location"></div>
 
 One premise every reviewer shares to close: socks cannot rescue a bad fit. If your heel slips inside the shoe or your toes are crammed, the best sock only delays the blister. Confirm the shoe fits, then choose by blister location — sole: mohair; between toes: toe socks; same spot repeatedly: double layer; heavy sweat, tight shoe: thin. A fifteen-dollar item solving the problem a three-hundred-dollar shoe couldn't.
 
