@@ -25,6 +25,13 @@ const articles = defineCollection({
     // Must equal the number of sources listed in the article's
     // "Method & Sources" box. No invented total scores.
     sourcesCount: z.number().int().min(1),
+    // Hero image (required by Yin's rule 2026-11-20: every article has
+    // a distinct, topic-matched hero image; same image on two articles
+    // is wrong). Optional in the schema so Decap CMS articles created
+    // before the field existed still build; the synthesis generator's
+    // --check enforces it for pipeline articles.
+    heroImage: z.string().optional(),
+    heroAlt: z.string().optional(),
     // True when evidence is too thin to rank this product/article.
     evidenceThin: z.boolean().default(false),
     // Optional scenario label, e.g. "Best for hiking in cold weather".
