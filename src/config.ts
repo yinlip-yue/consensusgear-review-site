@@ -35,6 +35,9 @@ export const CATEGORIES = [
   { slug: 'outdoor', label: 'Outdoor' },
   { slug: 'sport', label: 'Sport' },
   { slug: 'tech', label: 'Hardcore Tech' },
+  // Complaint List — top-level section (Yin, 2026-12-10): on par with
+  // Outdoor/Sport/Hardcore Tech, not a subtype of Sport.
+  { slug: 'complaint-list', label: 'Complaint List' },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
