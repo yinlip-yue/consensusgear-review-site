@@ -18,6 +18,8 @@ For wearing while running, look at CEP. After testing ten pairs, Treeline Review
 
 For recovery, drop a grade. TypeATraining's evidence-first guide lays it out clearly: 15–20 mmHg everyday socks are the workhorses for recovery and long hours on your feet, and OS1st's Wellness line takes Treeline's best-recovery slot. The research consensus is that compression offers small-to-moderate help for post-exercise soreness and perceived recovery, and none for performance itself — a 2016 Sports Medicine review of everything from 400 m to the marathon found no significant effect. Buy with that knowledge and the purchase makes sense.
 
+![Runner pulling up a black athletic sock on his calf](/images/compression-socks-2.jpg)
+
 ## The mmHg ladder, rung by rung
 
 The pressure grades deserve the plain-language treatment, because the number on the packet is the whole product. 8–15 mmHg is the mildest tier — travel and desk comfort, barely a squeeze. 15–20 mmHg is the recovery workhorse named above: enough gradient to matter after a long run or a long shift, gentle enough for daily wear. 20–30 mmHg is the firm, athletic tier — the CEP Core Run's territory — and the point where fit stops being a preference and becomes the product: a 20–30 sock in the wrong size delivers the wrong pressure in the wrong places. 30–40 mmHg is medical territory, sold for diagnosed conditions, not a "more is better" upgrade for runners. One trap the guides repeat: the tier states the pressure at the ankle; what makes a sock graduated is that pressure easing as it rises up the calf, and not every sock wearing a big number is genuinely graduated.
@@ -27,6 +29,8 @@ The pressure grades deserve the plain-language treatment, because the number on 
 Every source in this set gives the same measuring instruction, and it is the single most useful paragraph in the category: measure your calf at its widest point, in the morning before it swells, and buy from the brand's calf chart — not from your shoe size, which most compression brands treat as secondary. Height matters too: the sock should end about two finger-widths below the knee crease; a sock that reaches into the crease bunches there and creates a pressure ridge of its own. The fit should feel like a firm hug you forget about within minutes. Numbness, tingling or a colour change in the foot means the size — or the grade — is wrong, full stop.
 
 > Compression socks won't make you faster. They may make you keener to run again tomorrow — and for most runners, that's worth more.
+
+![Runner stretching a leg on a railing by the water](/images/compression-socks-3.jpg)
 
 ## When to wear them, and how long they live
 
