@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Michael Turner"
 date: 2026-10-21T11:06
 sourcesCount: 8
+heroImage: "/images/shell-jacket.jpg"
+heroAlt: "Hiker in a blue hooded shell jacket facing rainy mountains"
 ---
 
 Shell jacket shopping hides a physics joke: the most waterproof jacket breathes the worst, and the most breathable one cannot stop real rain. Every disagreement in shell reviews traces back to that single trade-off. So this article refuses the single ranking. It asks two questions first — how long will you be in the rain, and how hard will you be working — because once those are answered, the jacket picks itself.
