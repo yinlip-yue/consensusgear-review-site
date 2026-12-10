@@ -6,6 +6,8 @@ type: "trend-analysis"
 author: "Ryan Cooper"
 date: 2026-11-12T15:37
 sourcesCount: 10
+heroImage: "/images/exoskeleton.jpg"
+heroAlt: "Powered lower-body exoskeletons mid-stride"
 ---
 
 “Smart protective gear” got used loosely in 2026: a sensor-stuffed knee brace, a powered exoskeleton, a freshly published patent and a market-forecast pie chart all get written up as “the trend is here”. This article sorts the year's real developments by their distance from your wallet — what you can already buy, what still lives in a lab, and what exists only on paper.
