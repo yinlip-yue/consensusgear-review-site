@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Ryan Cooper"
 date: 2026-10-09T11:26
 sourcesCount: 3
+heroImage: "/images/hiking-boots.jpg"
+heroAlt: "Lightweight hiking boots on a mountain trail"
 ---
 
 “Hiking boots must be stiff and high-cut” is being overturned by the whole category. Today's lightweight boots look like running shoes, feel like running shoes, and weigh half of a traditional boot. Reading RunRepeat's lab tests against the long-distance hikers' field lists, the division is clear: light boots win day hikes and light loads; traditional boots keep only heavy loads and rough country — and most people's trips live in the grey zone between.
