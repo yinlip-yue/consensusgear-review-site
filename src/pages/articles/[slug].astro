@@ -34,6 +34,7 @@ const related = [...sameCat, ...others].slice(0, 3);
   author={article.data.author}
   datePublished={article.data.date.toISOString()}
   dateModified={(article.data.updated ?? article.data.date).toISOString()}
+  image={article.data.heroImage}
 >
   <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h1>{article.data.title}</h1>
@@ -42,6 +43,11 @@ const related = [...sameCat, ...others].slice(0, 3);
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>
+  {article.data.heroImage && (
+    <figure class="hero-img">
+      <img src={article.data.heroImage} alt={article.data.heroAlt ?? article.data.title} loading="eager" />
+    </figure>
+  )}
   <Disclosure sourcesCount={article.data.sourcesCount} />
   <div class="article-body">
     <Content />
