@@ -18,9 +18,13 @@ For soft ground and mud, read lugs and rubber. The Salomon Speedcross 6 is the d
 
 Ultra distance is a different world. Hoka's Speedgoat line appears in nearly every serious roundup: Runner's Lab ranks the Speedgoat 7 first overall for its balance of Vibram grip and cushioning, and Switchback Travel calls it the most comfortable. Over a hundred kilometres your feet swell and tire; forgiveness in cushion and fit matters more than race snap — that is the real split between ultra shoes and short-trail shoes.
 
+![Hiking boots stepping through deep mud on a trail](/images/trail-shoes-2.jpg)
+
 ## Technical terrain and road-to-trail
 
 Technical mountain ground wants ground feel and precision: climbing-heritage brands like La Sportiva and Scarpa hold the technical slots in the Muscle & Fitness and Runner's Lab lists, with low, firm platforms that let your foot read the rock. Wide feet are pointed, again and again, to Altra — zero drop and a wide toe box are the default wide-foot answer across lists, though zero drop needs a transition period; don't take it straight into long runs on unprepared calves.
+
+![A trail runner climbing a steep forest slope](/images/trail-shoes-3.jpg)
 
 ## Grip is a system, not a tread pattern
 
