@@ -16,7 +16,7 @@ The COROS Vertix 4 is the watch COROS has been building toward for five years. A
 
 The Vertix 2S was a small update: a new heart-rate sensor and GPS antenna, and little else. The Vertix 4 is a real redesign, and the changes are almost all in the direction of a brighter, more capable, easier-to-live-with expedition watch. The display switches from a dim memory-in-pixel screen to a 1.47-inch AMOLED at 3,500 nits — the same bright panel that won praise on the COROS Pace 4 Pro — with sapphire glass kept on top (DC Rainmaker; COROS). The case gets thinner and lighter: 49.4 × 13.8 mm, 68 g with the nylon strap, down from 50.3 × 16 mm and 70 g (COROS). A white LED flashlight is built into the right side, the digital crown moves to the upper right to make room for it, and a new customisable action button appears on the lower left (DC Rainmaker). Inside, there is a new fourth-generation optical heart-rate sensor, a faster processor, and storage doubled to 64 GB (COROS; DC Rainmaker). The box now includes two straps — nylon and silicone — instead of one (DC Rainmaker).
 
-![COROS Vertix 4 vs Vertix 2S — what changed](/images/coros-vertix-4-2.jpg)
+<div class="img-scroll"><img src="/images/coros-vertix-4-2.jpg" alt="COROS Vertix 4 vs Vertix 2S — what changed"></div>
 
 ## The three things that actually matter
 
