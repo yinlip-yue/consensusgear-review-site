@@ -1,7 +1,7 @@
 ---
 title: "The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet"
 description: "Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die."
-category: "sport"
+category: "complaint-list"
 type: "complaint-list"
 author: "Michael Turner"
 date: 2026-12-10T16:35
@@ -14,12 +14,16 @@ Every sport has its list of things users have simply learned to live with. A kne
 
 This list is that gap, written down. It serves two purposes. For athletes, it is a place to see your own frustration named — you are not the only one re-hitching your brace mid-run. For founders, it is a map: every complaint below is an unmet need, and an unmet need is a business waiting to happen. Good design starts with a real need, and every complaint taken seriously could be the starting point of the next good product.
 
+![Kinesiology tape applied around a knee](/images/complaint-list-01-2.jpg)
+
 ## 1. "Why does my knee brace slide down every single run?"
 
 The most common complaint in the whole knee-brace category. The sleeve migrates down the calf as thigh muscles contract and sweat breaks friction, so the support ends up below the joint exactly when it is needed. A slipped brace provides no stabilisation and can even aggravate the injury. Users cope with medical tape, a compression sleeve underneath, or Velcro straps — all hacks, not fixes. On the highest-volume knee-brace listing on Amazon US, 375 of 813 customer comments about staying in place were negative — 46%.
 
 **Keywords:** knee brace / staying in place / sizing
 **The opportunity:** Sizing is by crude circumference bands that ignore thigh taper, Velcro creeps and clogs, and most sleeves have no grip surface inside. A brace with circumferential (dial or lace) tension plus silicone grip, sized by thigh taper, is a clear gap — and the fix is mechanical, not electronic.
+
+![Close-up of grey knitted wool fabric](/images/complaint-list-01-3.jpg)
 
 ## 2. "My $100 merino base layer got holes after one season — sometimes one wear"
 
@@ -41,6 +45,8 @@ Women report a forced trade-off: a bra supportive enough for running leaves pres
 
 **Keywords:** sports bra / support / breathing
 **The opportunity:** Support is still delivered mainly by brute compression. A bra engineered for support without rib-cage restriction — structured cups with the band doing the work, instead of squeezing everything — is an open design problem, and one where better fit science is a real differentiator.
+
+![Trail runner checking a GPS watch after a long run](/images/complaint-list-01-4.jpg)
 
 ## 5. "My watch died at mile 80 — the box promised 30 hours"
 
