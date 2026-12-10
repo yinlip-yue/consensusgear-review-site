@@ -18,11 +18,15 @@ The strongest consensus: COROS' PACE line is the default recommendation at this 
 
 The Suunto Run is the disruptor. GearUpToFit's in-depth review pairs its $249 price with dual-band GPS and a 36-gram weight, with measured track accuracy rivalling far pricier flagships. Its sacrifice is ecosystem: the app and training analysis are shallower than Garmin's or COROS', but if you want a light, accurate, inexpensive running watch and nothing more, the value is hard to argue with.
 
+![Runner in a red top checking a GPS watch on the wrist](/images/budget-gps-watches-2.jpg)
+
 ## What "cut" actually means, feature by feature
 
 The comparisons reward reading the cuts precisely, because each one lands on a different runner. COROS cuts ecosystem breadth: the training platform and app do the running job thoroughly, but the smartwatch layer around it — payments, music services, an app store — is thin next to Garmin's. Garmin's entry line cuts hardware: at this price you typically give up something on the spec sheet that COROS includes — the newest GPS chipset, battery hours or screen — in exchange for the deepest coaching ecosystem and the extras (payments, music) that make the watch a daily object rather than just a training tool. Suunto cuts analysis depth: the Run records a run as accurately as anything here, then tells you less about it afterwards. None of these is a defect; each is a bet about what its buyer will never miss.
 
 ## The battery and GPS numbers, translated
+
+![Trail runner on a forest path in dappled sunlight](/images/budget-gps-watches-3.jpg)
 
 Two numbers do most of the selling at this price, and both deserve translating into training life. The PACE 3's 38 hours of GPS is not a spec to admire — it is roughly a month of ordinary training between charges, or a 100-mile ultra with room to spare; battery stops being a weekly chore and becomes a monthly one. Dual-band (multi-band) GPS earns its keep in exactly two places: city centres, where signals bounce off buildings, and steep or forested terrain, where the view of the sky is broken. On open roads and tracks, the reviewers' traces show cheaper single-band setups performing nearly identically — which is why the honest version of the buying question is not "which GPS is best" but "where do I actually run".
 
