@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "David Coleman"
 date: 2026-11-11T16:19
 sourcesCount: 3
+heroImage: "/images/budget-watch.jpg"
+heroAlt: "Affordable GPS running watch on a runner's wrist"
 ---
 
 The under-$300 sports watch market has been turned upside down in two years: COROS stuffed dual-band GPS and huge battery life into the low two-hundreds, Suunto came back at entry prices with a dedicated running watch, and Garmin defends its ecosystem and coaching. Reading the serious budget comparisons side by side, the method turns out to be simple: look at what each brand chose to cut at this price.
