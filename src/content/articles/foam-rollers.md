@@ -14,6 +14,8 @@ A foam roller may be the best-value item in all of recovery gear — tens of dol
 
 A foam roller purchase is three decisions: density decides whether you'll use it, length decides where you can roll, texture decides intensity.
 
+![Woman rolling out her leg on a black foam roller](/images/foam-rollers-2.jpg)
+
 The overall slot has belonged to the TriggerPoint GRID for years: iRunFar makes it runner-up for best foam roller (behind the pricier Roll Recovery R4), and Littleton Physical Therapy's 2026 list puts the GRID 1.0 first — a hollow firm core with a multi-density textured surface, the balance point of “enough intensity, not cruelty”. Its 13-inch length cuts both ways: it travels well, but it is too short for your back.
 
 Back work wants length — a point reviewers repeat: only a 36-inch roller lets you lie across it and roll the whole upper back; short rollers are point tools. Amazon Basics' 36-inch high-density roller is the lists' “cheap and plenty” staple: smooth, firm, long, simple logic. Beginners should go softer: Pro-Tec's long EVA roller is iRunFar's best soft roller, and first-timers finish sessions on a soft roller far more often than on a hard one.
@@ -22,11 +24,15 @@ Back work wants length — a point reviewers repeat: only a 36-inch roller lets 
 
 Post-run legs are the classic use, and the reviews' workhorse advice is unglamorous: quads, hamstrings and calves respond to a medium-density roller worked slowly, and the textured GRID earns its slot here because its bumps let you vary pressure on a tight quad without changing rollers. Calves are the exception most beginners get wrong — full bodyweight through a hard roller on a small muscle is more than the tissue needs; the PT-led lists steer calf work to softer densities, or to propping some of your weight off with your hands. The upper back is the opposite problem: it needs length, not pressure, which is why the 36-inch smooth roller above is the back tool and the 13-inch GRID is not. The IT band deserves its own warning, repeated across the PT sources: it is dense connective tissue, not a muscle belly, and grinding it directly is the most common way beginners turn rolling into a misery — work the muscles around it (glutes, quads, hamstrings) instead.
 
+![Black textured foam roller on a metal stand](/images/foam-rollers-3.jpg)
+
 ## Density, size and texture: the three variables decoded
 
 Density is really two materials. Solid EVA foam rollers — the Pro-Tec soft pick above — compress under load and soften further with age: forgiving for beginners, finite in lifespan. EPP foam and hollow-core designs like the GRID hold their shape and their intensity for years, which is why the firm end of every list is built that way. Size runs 13, 18, 24 and 36 inches: 13 travels and does point work, 18–24 is the home compromise, and 36 is the only length that does backs and both legs at once. Texture is the intensity dial on top of density: smooth surfaces spread pressure evenly and suit daily maintenance; raised grids and knobs concentrate it, which experienced users want for stubborn spots and beginners experience as punishment. RumbleRoller's aggressive knobs sit at the far end of that dial — the reviews that recommend it recommend it to people who already roll.
 
 > The best foam roller is not the hardest one — it is the one you will actually take out tonight.
+
+![Man lying on a foam roller with his eyes closed](/images/foam-rollers-4.jpg)
 
 ## How to use it: time, pressure and the rules that matter
 
