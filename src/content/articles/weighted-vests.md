@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Michael Turner"
 date: 2026-11-04T10:05
 sourcesCount: 3
+heroImage: "/images/weighted-vest.jpg"
+heroAlt: "Man walking a forest trail wearing a plate weighted vest"
 ---
 
 Rucking and weighted walking turned the weighted vest from gym equipment into everyday training gear. We read the vest roundups together, and one rule survives all of them: the vest you can adjust beats the vest you cannot — because the right load this month is the wrong load next season.
