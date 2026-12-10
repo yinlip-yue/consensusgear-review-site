@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Marcus Lee"
 date: 2026-10-29T11:31
 sourcesCount: 3
+heroImage: "/images/foam-roller.jpg"
+heroAlt: "Athlete rolling out a thigh on a foam roller after training"
 ---
 
 A foam roller may be the best-value item in all of recovery gear — tens of dollars, years of use. It is also a quiet returns champion: buy too hard and pain makes you quit; too soft and you roll for nothing. Reading iRunFar's recovery-tools roundup and the dedicated roller reviews side by side, the conclusion compresses into three variables: density, length, texture. Match your use to them first, then order.
