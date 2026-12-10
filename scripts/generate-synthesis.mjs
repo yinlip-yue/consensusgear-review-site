@@ -53,7 +53,7 @@ const QUEUE_PATH = join(ROOT, 'src', 'data', 'topic-queue.json');
 
 const CATEGORIES = ['outdoor', 'sport', 'tech'];
 const EDITORS = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'editors.json'), 'utf8')).editors;
-const TYPES = ['scenario-ranking', 'comparison', 'single-product-review', 'buying-guide', 'explainer', 'trend-analysis'];
+const TYPES = ['scenario-ranking', 'comparison', 'single-product-review', 'buying-guide', 'explainer', 'trend-analysis', 'complaint-list'];
 const MIN_SOURCES = {
   'scenario-ranking': 8,
   comparison: 8,
@@ -61,6 +61,8 @@ const MIN_SOURCES = {
   'trend-analysis': 8,
   'single-product-review': 3,
   explainer: 3,
+  // Complaint List: at least one source per pain point (5 items per edition).
+  'complaint-list': 5,
 };
 const FORBIDDEN = [
   /we tested/i,
