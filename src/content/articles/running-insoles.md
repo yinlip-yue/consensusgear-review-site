@@ -30,7 +30,7 @@ Knowing when to stop shopping is part of this article's honesty, so here is the 
 
 > Firm shell, deep heel cup, moderate arch — the plantar-fasciitis consensus is a shape, not a brand.
 
-![Comparison table of insoles by foot and job](/images/running-insoles-4.jpg)
+<div class="img-scroll"><img src="/images/running-insoles-4.jpg" alt="Comparison table of insoles by foot and job"></div>
 
 Finally, the caveat the clinical source insists on and we will not soften: the current heel-pain guideline advises against using orthoses alone for short-term relief, and frames insoles as one part of a broader plan alongside load management and calf and foot work. An insole that helps is a tool inside that plan. Pain that persists, sharpens, or changes how you walk belongs in front of a clinician, not in a shopping cart.
 
