@@ -32,7 +32,7 @@ The reviewers are unusually candid about what this category cannot do, and the c
 
 The Pro 2's 12 hours translates to roughly a week of ordinary training runs between charges — battery is a solved problem at the top of this ladder, and a live one at the bottom, where cheaper models ask for a charge every few days. The IP numbers repay a second look, because they decide the rain and wet-weather questions: IP55 shrugs off sweat and rain; IP67 — the OpenRun's rating — survives immersion, which is why it, and not the flagship, is the one reviewers reach for in filthy weather. Neither rating makes a Bluetooth headphone work underwater; that remains the OpenSwim's separate, storage-based answer.
 
-![Comparison table of bone-conduction and open-ear headphones by scenario](/images/running-headphones-4.jpg)
+<div class="img-scroll"><img src="/images/running-headphones-4.jpg" alt="Comparison table of bone-conduction and open-ear headphones by scenario"></div>
 
 By scenario: road running and racing — the OpenRun Pro 2 by default, the OpenRun or OpenMove on a budget. Night ultras — look at the LED-equipped Suunto Wing. Swimming — OpenSwim. Mostly indoors — don't buy bone conduction at all. And check your race rules before race day: some events allow only bone conduction, some allow nothing at all.
 
