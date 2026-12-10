@@ -14,6 +14,8 @@ heroAlt: "Trail runner pausing to check a training watch in the mountains"
 
 The hardware gap is closing; the gap has moved into software — the number you read each morning is computed by somebody's philosophy.
 
+![Runner checking a sports watch on her wrist outdoors](/images/garmin-coros-polar-2.jpg)
+
 Garmin's logic is “everything”. Its feature density is the highest of the three — training status, recovery time, morning report, coaching plans, payments, music, maps, safety features. In RunnersPicks' three-way comparison (Forerunner 265 vs PACE 4 vs Polar Pacer Pro), nearly everything Garmin wins is in the software layer. The cost is in the same reviews: deep menus, a range so wide it induces choice paralysis, and the highest prices for equivalent hardware. Garmin suits people who want one watch to do everything and will pay for the ecosystem.
 
 COROS' logic is “focused”. It makes only sports watches, and everything orbits training itself: EvoLab load and status metrics, route planning, and battery life reviewers keep calling absurd. The5KRunner and multiple comparisons agree COROS sets the benchmark for track accuracy and battery at a given price — and agree on the weakness too: no payments, a thin music ecosystem, almost no social layer. If a watch is purely a training tool to you, every cent of a COROS goes into training.
@@ -22,6 +24,8 @@ COROS' logic is “focused”. It makes only sports watches, and everything orbi
 
 Polar started in heart rate, and its centre of gravity is recovery science: sleep staging, orthostatic load, HRV-based readiness — repeatedly judged the most physiologically grounded of the three. Where it loses is presence: slower model cycles, a smaller third-party ecosystem, prices that are not low. Data-driven trainers who obsess over sleep and recovery are Polar's loyal core.
 
+![Runner checking a smartwatch while holding a smartphone](/images/garmin-coros-polar-3.jpg)
+
 ## The hidden costs nobody puts on the box
 
 Three costs recur across the comparisons, and none of them is the sticker price. The first is history. Years of training load, personal records and seasonal comparisons live inside one platform's app, and they do not emigrate: switch camps and your new watch meets you as a stranger, however good its sensors are. Reviewers who test all three for a living can hop freely; a runner with four years of data in one ecosystem should price that archive into any switch. The second cost is the learning curve, paid in the first month — menu logic, metric names and app habits differ enough that every defector spends a few weeks slower with a better watch.
@@ -29,6 +33,8 @@ Three costs recur across the comparisons, and none of them is the sticker price.
 The third cost is accessories and gravity. A camp is not just a watch: it is the chest strap that unlocks its extra metrics, the foot pod, the bike computer that shares its maps, the teammates whose segments and challenges quietly keep you training. The comparisons make the same point from the hardware side — each brand's watch is the front door to a house, and the houses are furnished differently. None of this argues for staying forever. It argues for switching deliberately, at a season boundary, with your old data exported — rather than mid-block, on a sale weekend, because a review made a rival's battery chart look pretty.
 
 There is one more difference the spec sheets hide and the long-term reviewers keep naming: update philosophy. Garmin ships features to older watches until the range blurs; COROS has built its reputation on giving last year's watch this year's software; Polar updates slowly and keeps models in the line for years. Over a five-year ownership, those habits are worth as much as any launch-day feature list — the watch you own in year three is the one the updates made it.
+
+![Close-up of a smartwatch on a wrist in outdoor light](/images/garmin-coros-polar-4.jpg)
 
 Battery claims deserve the same translation exercise. Each brand's headline hours assume its own test recipe — screen brightness, GPS mode, how often the wrist wakes — which is why the same watch can honestly carry two different numbers in two different reviews. The comparisons that age best convert everything into the only unit runners actually spend: how many of your training weeks fit between charges, at your screen settings, in your winter. By that measure the ranking inside this article survives, but the gaps shrink — and a watch that needs charging twice a week but is always ready beats a monthly charger that is dead on the morning of your long run.
 
