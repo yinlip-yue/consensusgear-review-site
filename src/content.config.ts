@@ -23,6 +23,7 @@ const articles = defineCollection({
       'explainer',
       'trend-analysis',
       'complaint-list',
+      'new-product-intro',
     ]),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
