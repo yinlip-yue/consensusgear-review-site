@@ -6,6 +6,8 @@ type: "explainer"
 author: "David Coleman"
 date: 2026-09-03T10:27
 sourcesCount: 11
+heroImage: "/images/boa-dial.jpg"
+heroAlt: "Close-up of two BOA dials on a white cycling shoe"
 ---
 
 Product pages speak a special language: numbers plus units, scientific-looking and reader-repelling. What does 23–25 mmHg actually mean? How do 150 GSM and 250 GSM differ? Why does one “merino” layer feel like cotton and another like sandpaper? This article translates the five units that run sports gear, one by one — starting with a warning: for some of these numbers, even the industry has no single standard.
