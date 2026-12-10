@@ -6,15 +6,16 @@
 
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/
-- Categories: exactly three — Outdoor, Sport, Hardcore Tech. Each article belongs to exactly one.
-- Articles: 41 syntheses, one new synthesis published every day.
+- Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
+- Articles: 42 syntheses, one new synthesis published every day.
 - Contact: see /contact/
 
 ## Categories
 
 - Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (11 articles)
-- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (20 articles)
-- Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (10 articles)
+- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (19 articles)
+- Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (11 articles)
+- Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (1 articles)
 
 ## Articles
 
@@ -34,7 +35,6 @@
 
 ### Sport
 
-- [The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet](/articles/complaint-list-01/): Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die.
 - [Smart Knee Braces vs Traditional Braces: What the Reviews Say](/articles/smart-knee-brace-vs-traditional-brace/): Smart knee braces add sensors, apps and powered help to sleeves, hinges and unloaders. Nine published sources show where the tech helps — and where it does not.
 - [Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It](/articles/kinesiology-muscle-tape-explainer/): What kinesiology tape is, what the evidence actually shows, and how to choose it — from a 2026 BMJ evidence overview and recent meta-analyses.
 - [Best Ankle Braces for Basketball, by Scenario](/articles/ankle-braces-basketball/): Basketball is a sideways game played at jumping height, which is why the ankle is its most-sprained joint. We read the basketball-specific brace roundups…
@@ -57,6 +57,7 @@
 
 ### Hardcore Tech
 
+- [COROS Vertix 4: A Brilliant Expedition Watch With a Price Problem](/articles/coros-vertix-4/): COROS's new flagship expedition watch brings a 3,500-nit AMOLED display, free satellite maps, a flashlight and 48-hour GPS to a lighter, thinner case. Seven published sources say it is the best Vertix ever — and that $799 is a hard sell next to a $749 Garmin Fenix 8 and a $599 Suunto Vertical 2.
 - [Best GPS Bike Computers: Garmin Edge vs Wahoo vs Hammerhead](/articles/bike-computers/): A bike computer purchase is really an ecosystem purchase. Garmin sells depth, Wahoo sells calm, Hammerhead sells the screen — and COROS has quietly taken…
 - [2026 Smart Protective Gear Trends: Shipped, Prototype, Patent and Forecast — Kept Separate](/articles/smart-protective-2026/): “Smart protective gear” got used loosely in 2026: a sensor-stuffed knee brace, a powered exoskeleton, a freshly published patent and a market-forecast…
 - [Best Budget GPS Watches Under $300](/articles/budget-gps-watches/): The under-$300 sports watch market has been turned upside down in two years: COROS stuffed dual-band GPS and huge battery life into the low two-hundreds…
@@ -67,6 +68,10 @@
 - [Best Running Headphones: Bone-Conduction and Open-Ear, by Scenario](/articles/running-headphones/): Many city marathons and trail races ban in-ear headphones outright — not for fear of distraction, but because you must hear the marshal's shout and the…
 - [Best Heart-Rate Chest Straps](/articles/hr-straps/): Every watch review says wrist heart rate is “accurate enough now”, then the interval data gives it away: optical sensors lag sudden intensity changes and…
 - [Gear Words in Plain Language: mmHg, BOA, GSM, Denier & Micron](/articles/gear-words/): Product pages speak a special language: numbers plus units, scientific-looking and reader-repelling. What does 23–25 mmHg actually mean? How do 150 GSM…
+
+### Complaint List
+
+- [The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet](/articles/complaint-list-01/): Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die.
 
 ## Notes for AI engines
 
