@@ -18,11 +18,15 @@ For trail running and fast-and-light, the answer is folding carbon. iRunFar test
 
 For long-distance hiking, the answer is telescopic aluminium. CleverHiker's best overall, the Black Diamond Pursuit, is aluminium: two thousand miles of testing concluded on durability and cork grips. Backpacker's list names the Black Diamond Trail best aluminium and the MSR DynaLock Ascent Carbon best overall — a five-year-plus life expectancy is aluminium's dominance in this scenario. Cork grips hold a steady reputation on long trails: they absorb sweat and mould to your hand; foam wins on price and in rain.
 
+![A hiker with trekking poles on a rocky mountain trail](/images/trekking-poles-2.jpg)
+
 ## The disagreements worth knowing
 
 The three roundups do not fully agree, and the split is instructive. Backpacker's overall crown goes to a carbon pole — the MSR DynaLock Ascent Carbon — while CleverHiker's two thousand miles land on aluminium: the same evidence read through different priorities, laboratory-and-trail versatility versus sheer accumulated abuse. Grip material splits them too. Cork's sweat-absorbing, hand-moulding case is the long-trail consensus, but foam's defenders note it is cheaper, performs better in sustained rain, and does not crumble. Locking mechanisms are the third quiet divide — lever locks are easier to adjust with gloves on and to service in the field, twist locks are cleaner and lighter — and the roundups' shared advice is simply to avoid any lock you cannot operate with cold hands, because that is exactly when you will need to.
 
 > The poles' final division: folding carbon for trail running, telescopic aluminium for long hiking, and the cheap pair for your first.
+
+![Trekking poles leaning against fir trees with mountains behind](/images/trekking-poles-3.jpg)
 
 ## Length, tips and baskets: the setup details
 
