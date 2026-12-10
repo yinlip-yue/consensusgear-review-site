@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Michael Turner"
 date: 2026-11-17T14:08
 sourcesCount: 3
+heroImage: "/images/trail-shoes.jpg"
+heroAlt: "Trail running shoes on a rocky mountain path with peaks behind"
 ---
 
 Trail shoe reviews confuse people because the same shoe can be brilliant on dry dirt and a skating rink in wet mud. The shoe is not the variable — the terrain is. We re-sorted the serious trail roundups by ground type — soft mud, hard rock, ultra distance, road-to-trail — and for each surface, the careful reviewers mostly agree.
