@@ -6,6 +6,8 @@ type: "comparison"
 author: "Sarah Mitchell"
 date: 2026-11-05T09:48
 sourcesCount: 8
+heroImage: "/images/watch.jpg"
+heroAlt: "Runner checking a GPS sports watch on his wrist"
 ---
 
 Training load, readiness, body battery — every morning your sports watch hands you a number and tells you whether to train or rest. But wear a Garmin and a Polar on the same week and you will notice something awkward: on the same morning, the two can advise opposite things. This article compares Garmin, COROS and Polar — what each number actually is, and why they will never line up.
