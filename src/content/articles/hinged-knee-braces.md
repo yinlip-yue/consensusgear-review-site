@@ -14,6 +14,8 @@ A compression sleeve and a hinged brace are answers to different questions. If y
 
 A rigid hinged brace is a medical device first and sports gear second: fit and hinge settings decide whether it protects or just decorates.
 
+![Physiotherapist holding a patient's leg during a knee rehabilitation session](/images/hinged-knee-braces-2.jpg)
+
 Start with the clinical consensus, because it is rare and clear. Healthline’s knee brace guide, built with physical therapist Dr. Greg Minnis, states that after an ACL injury or reconstruction a patient will typically be given a rigid, hinged brace by their doctor — hinges limit the rotation and hyperextension a healing ligament cannot yet control. Healthline’s pick for ACL sprain or tear is the DonJoy Deluxe Hinged Knee Brace: bilateral hinges in a breathable compression wrap, with an opening over the kneecap.
 
 Early rehab is its own scenario. In Ortopedia Online’s eight-week, five-brace ACL test, the Össur Rebound ACL won the swelling phase: its extension stops click in 5-degree steps with a plastic key — no tools — and the liner stayed kind to legs whose size changed week to week. The same test’s warning matters just as much: cheap hinged sleeves whose straps loosened after fifteen minutes of stairs failed the job their paper specs promised.
@@ -23,6 +25,8 @@ Early rehab is its own scenario. In Ortopedia Online’s eight-week, five-brace 
 For the return to cutting and pivoting sports, the test’s top step was custom: the DonJoy A22 Custom, a carbon-fibre frame at 1.1 lb — the lightest in the test, with the least heat build-up — made from a scan of one leg only: yours. TopTenReviewed’s post-reconstruction guide lands on the off-the-shelf middle ground: the DonJoy Playmaker II, whose hinges offer excellent stability and control and prevent hyperextension through rehab exercises, is its most-recommended ready-made option.
 
 And the budget line is better than expected. Ortopedia Online found the Shock Doctor 875 was the only brace under a hundred bucks with bilateral aluminum hinges — real hinges, not plastic stays — while TopTenReviewed names the McDavid 429X its budget hinged pick that still prevents hyperextension. Neither replaces a fitted rehab brace in month one; both beat any sleeve once you are cleared to move.
+
+![Physiotherapist helping a patient stretch a leg in a clinic gym](/images/hinged-knee-braces-3.jpg)
 
 ## Fit and wear: where hinged braces are won and lost
 
