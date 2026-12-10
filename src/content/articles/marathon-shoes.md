@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Daniel Brooks"
 date: 2026-11-19T10:14
 sourcesCount: 8
+heroImage: "/images/compression.webp"
+heroAlt: "Marathon runners racing in carbon-plated shoes"
 ---
 
 On marathon morning, nearly everyone on the start line is wearing carbon plates. But “which shoe is best” has no standard answer in 2026: eight serious review outlets hand the crown to different shoes. This article will not force a champion. It asks you three questions instead — which marathon is this, how do you land, and how wide are your feet — because the right shoe changes with every answer.
