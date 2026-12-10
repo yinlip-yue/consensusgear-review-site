@@ -43,7 +43,7 @@
 //     explicitly says there is no overall winner), "we recommend" without
 //     a source attribution in the same sentence
 // ---------------------------------------------------------------------------
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -286,6 +286,26 @@ function checkFile(path) {
     return m ? m[1].replace(/^["']|["']$/g, '') : null;
   };
   const sourcesCount = parseInt(get('sourcesCount') || '0', 10);
+  // Hero image (Yin's rule 2026-11-20, fatal miss 2026-12-10): every
+  // article must have a distinct, topic-matched hero image, and the
+  // file must exist under public/images/. Same image on two articles
+  // is wrong.
+  const heroImage = get('heroImage');
+  if (!heroImage) problems.push('no heroImage in frontmatter — every article must have a distinct, topic-matched hero image.');
+  else {
+    const imgPath = heroImage.replace(/^\//, '');
+    if (!existsSync(join(ROOT, 'public', imgPath))) problems.push(`heroImage "${heroImage}" does not exist (looked for ${join(ROOT, 'public', imgPath)}).`);
+    const dir = dirname(path);
+    for (const f of readdirSync(dir)) {
+      if (f === basename(path) || !f.endsWith('.md')) continue;
+      const other = readFileSync(join(dir, f), 'utf8');
+      const om = other.match(/^---\n([\s\S]*?)\n---/);
+      if (om && om[1].includes(`heroImage: "${heroImage}"`)) {
+        problems.push(`heroImage "${heroImage}" is already used by ${f} — each article needs a distinct image.`);
+        break;
+      }
+    }
+  }
   const methodBox = text.match(/## Method & Sources([\s\S]*?)<\/div>/);
   if (!methodBox) problems.push('no Method & Sources box found.');
   else {
