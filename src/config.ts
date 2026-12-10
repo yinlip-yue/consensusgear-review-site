@@ -46,6 +46,9 @@ export const ARTICLE_TYPES = [
   { slug: 'buying-guide', label: 'Buying Guide' },
   { slug: 'explainer', label: 'Explainer / Glossary' },
   { slug: 'trend-analysis', label: 'Trend Analysis' },
+  // Complaint List — new section (Yin, 2026-12-10): user pain points /
+  // unmet needs, max 5 per edition, for athletes and founders.
+  { slug: 'complaint-list', label: 'Complaint List' },
 ] as const;
 
 export type ArticleTypeSlug = (typeof ARTICLE_TYPES)[number]['slug'];
