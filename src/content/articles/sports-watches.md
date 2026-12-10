@@ -16,6 +16,8 @@ Load and recovery numbers start at the wrist — but the three platforms’ scor
 
 The most important sentence first: the three brands' scores are not the same kind of score. Garmin's Training Readiness blends heart-rate variability, sleep and recent load. COROS's EvoLab models fatigue and form its own way. Polar splits the job between Cardio Load and the sleep-based Nightly Recharge. Different inputs, different scales, different rhythms — so “Garmin says 85, Polar says 72, which is right?” is a pseudo-question. They are not measuring the same thing. Switching platforms means switching scales, and your accumulated history starts over. Understand that, and the watches themselves become much easier to judge.
 
+![A woman checking a fitness tracker on her wrist outdoors](/images/sports-watches-2.jpg)
+
 ## Garmin Forerunner 265: the most-cited all-rounder
 
 Across the reviews we read, the Forerunner 265 appears more than any other watch, and its position is clear: around $449–450, 47 grams, and the most complete feature set in its class — load, recovery advice, race predictions, dual-band GPS. Its Training Readiness is the most human-readable “should I train today?” system of the three. It even carries a number the reviewers cannot agree on: GPS battery life, listed at 17 hours by one source and 20 by three others. Settings and test conditions presumably explain it; the lesson is to treat battery figures as orders of magnitude, not tie-breakers. For newer hardware, the Forerunner 570 is the5krunner's best overall of 2026 at $549.99, and the 970 flagship at $749.99 adds the latest sensor generation and finer load tools like Running Tolerance.
@@ -26,11 +28,15 @@ COROS plays the value card, hard. The Pace 3 costs $229, weighs 30 grams — lig
 
 > The three scores are not the same score. Switching platforms means switching scales.
 
+![A trail runner on a sunny mountain path](/images/sports-watches-3.jpg)
+
 ## Polar Vantage V3: the recovery devotee's watch
 
 Polar is the laboratory of the three. The Vantage V3, $599 and 57 grams with roughly 53 hours of GPS, puts all its strength on the recovery side: Nightly Recharge fuses sleep and autonomic state into one recovery verdict, and its Leg Recovery Test exists nowhere else. Its heart-rate accuracy is the hardcore detail — one test against Polar's own H10 chest strap put the wrist reading within 1–2 bpm, a rare result for optical sensing. If you fret about sleep and recovery more than pace, Polar's philosophy fits you; the price is a training ecosystem less all-encompassing than Garmin's.
 
 A word for the Suunto Race: $449, about 40 hours of GPS, a genuine contender in a 500-kilometre test group, worth an off-road runner's attention despite a quieter voice than the big three.
+
+![A man stretching as he wakes up in bed in the morning](/images/sports-watches-4.jpg)
 
 ## How to read the morning number without obeying it
 
