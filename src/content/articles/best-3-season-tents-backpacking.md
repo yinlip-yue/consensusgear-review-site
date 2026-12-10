@@ -7,6 +7,8 @@ author: "David Coleman"
 date: 2026-12-09T14:30
 scenario: "Best for two-person backpacking"
 sourcesCount: 8
+heroImage: "/images/hero-outdoor.jpg"
+heroAlt: "Backcountry campsite with a tent, backpack, trekking poles and cooking gear"
 ---
 
 There is no one best backpacking tent. The lightest tent is not the roomiest, the roomiest is not the cheapest, and the cheapest is not the one you want in a storm. This guide groups three-season tents by the trip you will actually take — ultralight solo, two-person comfort, or budget — using what eight published review teams found in 2026. It is a synthesis of their testing, not a hands-on test.
