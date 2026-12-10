@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Sarah Mitchell"
 date: 2026-10-22T15:07
 sourcesCount: 3
+heroImage: "/images/headphones.jpg"
+heroAlt: "Bone-conduction headphones worn by a runner"
 ---
 
 Many city marathons and trail races ban in-ear headphones outright — not for fear of distraction, but because you must hear the marshal's shout and the car behind you. Bone-conduction headphones grew into a category under that rule. Reading the bone-conduction and open-ear tests side by side, they converge faster than expected: the category has a clear king, and clear borders to his kingdom.
