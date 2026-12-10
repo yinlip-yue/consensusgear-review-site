@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Sarah Mitchell"
 date: 2026-11-18T09:26
 sourcesCount: 3
+heroImage: "/images/daily-trainer.jpg"
+heroAlt: "Runner lacing up a cushioned daily trainer on a morning road run"
 ---
 
 If you could keep only one pair of running shoes, most runners would keep the daily trainer. It does not do race-day excitement; it does Tuesday's ten kilometres, the weekend long run and the recovery shuffle on tired legs. We read the most serious daily-trainer roundups side by side, and they disagree far less than you'd think — the real question is only this: which kind of run fills most of your week?
