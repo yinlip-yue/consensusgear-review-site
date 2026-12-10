@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Anna Weber"
 date: 2026-11-08T15:41
 sourcesCount: 3
+heroImage: "/images/compression-socks.jpg"
+heroAlt: "Runner's calves in tall compression socks during a run"
 ---
 
 Compression socks are the category where the evidence most needs reading in two parts: brands say they make you faster, laboratories say essentially no — yet wearers consistently report less heaviness in their legs. Read Treeline Review, CNN Underscored and the research roundups side by side and the contradiction dissolves: this is not performance equipment, it is comfort and recovery equipment. Here it is by scenario, with the pressure grades explained.
