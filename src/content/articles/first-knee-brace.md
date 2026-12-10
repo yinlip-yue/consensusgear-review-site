@@ -16,6 +16,8 @@ Sleeves, straps, hinges and unloaders solve different problems. Tell them apart 
 
 Make it concrete. One person's knee aches on the outside at kilometre three of a run. Another's hurts behind the kneecap on stairs. A third feels the knee “give” sideways on the court, as if it might slip. A fourth, older, has worn the inner side of the joint thin and feels it swell on long walks. Four pains, four different causes, four different kinds of help needed. Brace brands will not make this distinction on a product page, but clinical sources like the Cleveland Clinic do — every buying guide they publish starts with typing the problem, not listing products.
 
+![Athlete holding her knee in pain outdoors](/images/first-knee-brace-2.jpg)
+
 ## Four problems, four braces
 
 The lightest tier is the compression sleeve — the elastic knitted tube, mostly $15 to $50. It suits mild pain, post-activity swelling and everyday ache; its job is warmth, compression and a proprioceptive nudge. Next, pain centred on the kneecap — worst on stairs and after long sitting — points to patella pads, straps or web-structured braces, roughly $75 to $100.
@@ -30,11 +32,15 @@ While we are here, one marketing claim deserves deflating: copper. Copper-infuse
 
 > The evidence supports the right brace for the right problem — not any brace for any pain.
 
+![Injured soccer player lying on the grass holding her knee](/images/first-knee-brace-3.jpg)
+
 ## Sizing: the small print where purchases go wrong
 
 Many “useless” braces are simply the wrong size, and interestingly, even the measuring rules disagree between serious sources. One guide measures knee circumference at about a 30-degree bend, plus thigh and calf six inches above and below, and advises sizing down between sizes for compression, up for comfort. Another advises the opposite tie-break for sleeves worn for hours: size up. The contexts genuinely differ — one chases compression, the other all-day comfort — so we print the conflict rather than merging it. Your wear pattern decides: two hours of sport and a full workday are different briefs.
 
 The universal fit standard is four words: snug, not tight. It should bend with you, stay up, and leave no deep marks. And one rule outranks sizing entirely: redness with heat, sudden swelling, a knee that locks, or pain that stops you bearing weight are red flags the clinical sources list explicitly. See a doctor first. No brace fixes what sits behind those symptoms.
+
+![Athlete doing a knee exercise on a gym machine](/images/first-knee-brace-4.jpg)
 
 ## The first two weeks: wearing it in, honestly
 
