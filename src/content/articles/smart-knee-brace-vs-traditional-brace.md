@@ -6,6 +6,8 @@ type: "comparison"
 author: "Laura Bennett"
 date: 2026-12-10T09:30
 sourcesCount: 9
+heroImage: "/images/smart-knee-brace.webp"
+heroAlt: "Runner mid-stride on a forest trail wearing a black hinged knee brace with a sensor module"
 ---
 
 A traditional knee brace does one of three things: it compresses, it stabilises, or it unloads one side of the joint. A smart knee brace promises a fourth: it watches, measures, and in a few cases actively helps. This comparison gathers what nine published sources actually say about both sides — the sleeves, hinges and unloaders you can buy today, and the sensor and powered braces that mostly live in clinics, trials and announcements. The short version: the smart side adds real information, and in one trial real adherence, but the traditional side still wins on price and on being something you can buy and wear today.
