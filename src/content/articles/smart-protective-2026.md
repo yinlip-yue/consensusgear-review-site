@@ -16,9 +16,13 @@ Powered exoskeletons are the most visible branch of this trend — and the furth
 
 Start with the thing furthest from consumers, because it best shows the direction. In July 2026 a York University team unveiled an intelligent knee brace prototype: sensors plus machine learning, aiming to move joint monitoring out of the clinic and into everyday walking and stair-climbing. The project won Phase 2 funding of up to $50,000 — hold on to both qualifiers, “prototype” and “fifty thousand”, because they mark how early this is. But the direction is real: protective gear's next battlefield is not materials, it is data. The same year, a lab study of a flexible smart patch reported over ninety per cent monitoring accuracy for range of motion and muscle strength in twelve knee-replacement patients. Twelve people. Numbers that pretty prove a road is walkable, not that a product is near.
 
+![A therapist applying kinesio tape to a runner's knee](/images/smart-protective-2026-2.jpg)
+
 ## What has actually landed: rehab first, augmentation later
 
 The bionic gear already in consumers' hands took a completely different route from “run faster”. The milestones industry analysts kept citing this year include an FDA-cleared neurally controlled leg sleeve, a micro-hydraulic ankle brace developed with NBA trainers, smart airbag leg protection, and Nike's powered footwear project announced in late 2025. Line them up and the pattern is plain: consumer bionics arrives first as “help injured people move again” and “help healthy people get hurt less” — not as race-day augmentation. Anyone promising you an exoskeleton marathon record next year is selling something.
+
+![A physiotherapist working on a patient's leg on a treatment table](/images/smart-protective-2026-3.jpg)
 
 ## Exoskeletons: more joints, weight not solved
 
@@ -31,6 +35,8 @@ Powered exoskeletons are the most photogenic branch. At IFA 2026, Hypershell lau
 Two more species of evidence are chronically misread. First, patents. A WIPO patent published in October 2025 describes a knee brace with sensors on femur and tibia that actively stiffens when rotation, abduction or hyperextension crosses a threshold. It proves serious R&D; money is moving toward “sense, then protect” — and nothing more. A patent is not a product; most never become one, and folding patents into “new product roundups” is this industry's favourite inflation trick.
 
 Second, market reports. The numbers are all seductive: exoskeleton sports knee braces forecast to grow nearly tenfold in a decade, smart unloaders sized in billions, e-textiles compounding at 20%. Their common trait: all are forecasts, all computed by companies that sell reports, and all must carry a “vendor estimate” label when quoted. Money genuinely is flowing this way — product and funding density shows it — but treat the multiples as weather vanes, not measurements.
+
+![A scientist at work in a research laboratory](/images/smart-protective-2026-4.jpg)
 
 ## What would change our mind: the signals worth watching
 
