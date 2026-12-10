@@ -18,9 +18,13 @@ Every hiker knows the moment. Halfway up a climb the rain starts, you zip your h
 
 Review disagreements come from the same place. A magazine testing in all-day Scottish rain will crown a hardshell; one testing high-output alpine climbs will crown a wind shell. They are not fighting — they are answering different questions. Read the question before the answer.
 
+![Hiker in a yellow raincoat on a misty mountain trail](/images/shell-jackets-2.jpg)
+
 ## All-day rain, serious weather: hardshell territory
 
 If your hiking meets sustained rain, or weather that turns without asking, you want a full hardshell. The reference point is Arc'teryx's Beta AR: $650, three-layer GORE-TEX Pro, and pit zips — the hardshell's saving grace, two windows you open on climbs. It is the most-cited best overall hardshell, built like a decade-long purchase. The friendlier budget in this group is Patagonia's M10 Storm at $389 and under 311 grams, unusually light for a true shell.
+
+![Hiker in a yellow hooded jacket on a misty mountain peak](/images/shell-jackets-3.jpg)
 
 ## Protection first, budget awake: the rain-jacket tier
 
@@ -41,6 +45,8 @@ Beyond the membrane argument, the long-term reviews keep returning to four ungla
 There is also a care point that quietly separates owners who stay dry for a decade from owners whose jacket "stopped working" in year two. The water-repellent finish on the face fabric wears and gets dirty long before the membrane fails; a jacket that wets out — face fabric saturated, hanging cold and heavy — breathes badly and feels like a leak even when the membrane underneath is intact. The reviewers who keep shells longest describe the same dull routine: wash with a technical cleaner, re-proof the finish when water stops beading, and store the jacket uncompressed. None of that appears in star ratings, and all of it decides whether the rating you bought is the jacket you still own in five years.
 
 Finally, a word about fit across seasons. A shell bought over a t-shirt in September must still close over a fleece in January, and the reviews' fitting advice is consistent: try it wearing the thickest mid-layer you actually hike in, then raise both arms and sit down. Too trim, and the jacket binds exactly when you are working hardest; too loose, and wind works the fabric like a bellows, pumping your warmth out on every ridge. The right size is the one that disappears in both configurations — which is another way of saying the best shell is the one whose compromises you never have to think about on the hill.
+
+![Comparison table of shell jackets by scenario](/images/shell-jackets-4.jpg)
 
 ## Conclusion: if one will not do, let two specialise
 
