@@ -18,9 +18,13 @@ For blisters and hot spots under the ball of the foot, look at the Balega Bliste
 
 For blisters between the toes there is exactly one category: toe socks. Injinji wraps each toe separately, ending skin-on-skin contact — RunningGearLab's pick for toe blisters, with Fountain of Fit rating its Ultra Run version best for long distance. They feel strange for one run; ultrarunners' loyalty to them is the highest of any sock, because toe blisters are among the most common reasons ultras end early.
 
+![Runner pulling on a black athletic sock before a run](/images/running-socks-2.jpg)
+
 ## The other two routes: double layer and thin
 
 The conclusion below names two more routes that the body of these reviews supports. Double-layer socks — two thin layers engineered to slide against each other — move the friction interface inside the sock itself, and they are the repeat-offender answer: if the same spot on your heel or forefoot blisters run after run, a double layer attacks that exact repetition. Thin socks solve the opposite problem: heavy sweaters and tight-fitting race shoes, where a thick sock leaves no room and traps heat. The trade is cushion — a thin sock protects against friction, not against impact — so the reviews steer thin pairs to shorter, faster running and keep cushioned pairs for long, slow miles.
+
+![Runner tying shoe laces while wearing black crew socks](/images/running-socks-3.jpg)
 
 ## Materials: why cotton is out, and what replaces it
 
@@ -35,6 +39,8 @@ Height is a debris and rubbing decision. Quarter and crew heights keep grit and 
 ## Washing and rotation: keeping the anti-blister properties alive
 
 The care guidance across these reviews is consistent: wash inside out, skip fabric softener — it coats the fibres and blunts exactly the wicking and glide you paid for — and air-dry rather than tumble, because heat ages the elastic that keeps the sock snug. Rotation matters as much as washing: a sock worn on consecutive long runs never fully dries or recovers its loft, so two pairs alternated outlast and outperform one pair worn daily. When a sock's cushion feels packed flat or the heel starts to slip, its anti-blister career is over, whatever the calendar says.
+
+![Comparison table of anti-blister socks by blister location](/images/running-socks-4.jpg)
 
 One premise every reviewer shares to close: socks cannot rescue a bad fit. If your heel slips inside the shoe or your toes are crammed, the best sock only delays the blister. Confirm the shoe fits, then choose by blister location — sole: mohair; between toes: toe socks; same spot repeatedly: double layer; heavy sweat, tight shoe: thin. A fifteen-dollar item solving the problem a three-hundred-dollar shoe couldn't.
 
