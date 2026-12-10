@@ -18,11 +18,15 @@ GymScored's 2026 guide makes the structural argument most plainly: buy an adjust
 
 For walking specifically, the picks soften. GymScored's walking choice is the Sportneer adjustable vest — small removable packs, independent shoulder and waist locks, and a load that comes out for washing. CNN Underscored's tested trio gives best-for-walking to the Stakt adjustable vest, praising a soft, clothing-like fit, and its women's pick, GORUCK's Spy Ruck, exists because testers found most vests ignore how a load sits on a chest that is not flat. Two publications, same lesson: for walking, fit and bounce control matter more than maximum load.
 
+![A man wearing a weighted vest training in a gym](/images/weighted-vests-2.jpg)
+
 ## Plates, blocks, and where the weight sits
 
 The deeper split the roundups reveal is distribution. GymScored's synthesis of owner discussion notes that ruckers treat a plate carrier — load high and close to the back — as a genuinely different tool from a torso vest that spreads weight front and back, and that people who own both switch mid-route to move load off tired shoulders. Bodyweight-training users, meanwhile, warn against bulky sand-cylinder vests for exercise work and prefer thin plates or rods that stay put. So: rucking and walking favour plate carriers and soft close vests respectively; pull-ups and gym work favour the slimmest plate vest you can find — GoGrounded's low-profile cardio pick exists for exactly that reason.
 
 One use case the roundups treat as its own discipline is worth separating out: loaded walking for bone and posture, the reason many buyers over fifty arrive in this category at all. For that reader the guides' advice inverts the gym logic — comfort and all-day wearability outrank load ceiling entirely, the vest should disappear under a jacket, and progression is measured in months of daily walks rather than kilograms added. It is also the use case where the soft, clothing-like vests above stop looking like compromises and start looking like the point: a vest worn for an hour a day, every day, returns more than a heavier one worn twice and abandoned.
+
+![A person in a weighted vest lifting a dumbbell](/images/weighted-vests-3.jpg)
 
 > Start near five percent of body weight, add distance before load — the one dosage rule every serious guide repeats.
 
