@@ -6,6 +6,8 @@ type: "explainer"
 author: "Emily Carter"
 date: 2026-12-09T19:30
 sourcesCount: 9
+heroImage: "/images/kinesiology-tape.jpg"
+heroAlt: "Overhead view of a person applying kinesiology tape to a knee"
 ---
 
 Kinesiology tape is the colourful elastic tape you see on athletes' knees, shoulders and backs. It promises pain relief, support and faster recovery — but what does the evidence actually show? This article pulls together the largest evidence overview to date, published in 2026, plus recent meta-analyses and buying guides. It is a synthesis of published sources, not a hands-on test, and it is not medical advice.
