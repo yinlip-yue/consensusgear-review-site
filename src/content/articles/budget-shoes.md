@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Marcus Lee"
 date: 2026-11-14T11:47
 sourcesCount: 3
+heroImage: "/images/budget-shoes.jpg"
+heroAlt: "A pair of affordable everyday running shoes"
 ---
 
 Running shoe prices climb every year, but careful reviewers haven't changed their minds on one point: under $100 still buys a shoe you can genuinely run in. The trick is separating two very different shelves — the entry lines brands price under $100 all year, and last year's mid-to-premium models in the discount rack. On both shelves, reviewers keep naming the same shoes.
