@@ -11,7 +11,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ARTICLES_DIR = join(ROOT, 'src', 'content', 'articles');
 const OUT = join(ROOT, 'public', 'llms.txt');
 
-const LABELS = { outdoor: 'Outdoor', sport: 'Sport', tech: 'Hardcore Tech' };
+const LABELS = { outdoor: 'Outdoor', sport: 'Sport', tech: 'Hardcore Tech', 'complaint-list': 'Complaint List' };
 const CAT_DESC = {
   outdoor:
     'Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles.',
@@ -19,6 +19,8 @@ const CAT_DESC = {
     'Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories.',
   tech:
     'Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear.',
+  'complaint-list':
+    'Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities.',
 };
 
 function parseFrontmatter(text) {
@@ -41,8 +43,12 @@ const articles = readdirSync(ARTICLES_DIR)
   .map((f) => ({ slug: f.replace(/\.md$/, ''), ...parseFrontmatter(readFileSync(join(ARTICLES_DIR, f), 'utf8')) }))
   .sort((a, b) => new Date(b.date) - new Date(a.date));
 
-const byCat = { outdoor: [], sport: [], tech: [] };
-for (const a of articles) byCat[a.category].push(a);
+const byCat = { outdoor: [], sport: [], tech: [], 'complaint-list': [] };
+for (const a of articles) {
+  if (!byCat[a.category]) byCat[a.category] = [];
+  byCat[a.category].push(a);
+}
+const CATS = ['outdoor', 'sport', 'tech', 'complaint-list'];
 
 const out = [];
 out.push('# ConsensusGear');
@@ -55,19 +61,19 @@ out.push('## About');
 out.push('');
 out.push('- Positioning: many reviews, one clear conclusion — only for better sports performance.');
 out.push('- Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/');
-out.push('- Categories: exactly three — Outdoor, Sport, Hardcore Tech. Each article belongs to exactly one.');
+out.push('- Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.');
 out.push(`- Articles: ${articles.length} syntheses, one new synthesis published every day.`);
 out.push('- Contact: see /contact/');
 out.push('');
 out.push('## Categories');
 out.push('');
-for (const c of ['outdoor', 'sport', 'tech']) {
+for (const c of CATS) {
   out.push(`- ${LABELS[c]}: ${CAT_DESC[c]} (${byCat[c].length} articles)`);
 }
 out.push('');
 out.push('## Articles');
 out.push('');
-for (const c of ['outdoor', 'sport', 'tech']) {
+for (const c of CATS) {
   out.push(`### ${LABELS[c]}`);
   out.push('');
   for (const a of byCat[c]) {
