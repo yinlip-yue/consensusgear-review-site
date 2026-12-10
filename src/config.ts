@@ -27,7 +27,8 @@ export const SITE = {
   submissionsEmail: 'yinlip@tutamail.com',
   locale: 'en',
   // Data-as-of date shown in every article disclosure tag.
-  dataAsOf: 'Nov 2026',
+  // Updated 2026-12-10 with the first December synthesis; bump monthly.
+  dataAsOf: 'Dec 2026',
 } as const;
 
 export const CATEGORIES = [
