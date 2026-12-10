@@ -12,6 +12,8 @@ heroAlt: "Runner mid-stride on a forest trail wearing a black hinged knee brace 
 
 A traditional knee brace does one of three things: it compresses, it stabilises, or it unloads one side of the joint. A smart knee brace promises a fourth: it watches, measures, and in a few cases actively helps. This comparison gathers what nine published sources actually say about both sides — the sleeves, hinges and unloaders you can buy today, and the sensor and powered braces that mostly live in clinics, trials and announcements. The short version: the smart side adds real information, and in one trial real adherence, but the traditional side still wins on price and on being something you can buy and wear today.
 
+![Female athlete wearing a knee brace on a soccer court](/images/smart-knee-brace-vs-traditional-brace-2.jpg)
+
 ## What "smart" means here
 
 Reviewers use "smart" for three different layers, and they are not the same product. The first layer is better materials and fitting: lighter frames, breathable fabrics and braces shaped from a scan of the leg (Rinella Prosthetics & Orthotics). The second layer adds electronics: motion and pressure sensors that measure how the knee bends and how much load it takes, with Bluetooth sending the numbers to a phone app that shows steps, wear time and range of motion (Rinella Prosthetics & Orthotics; JoVE). The third layer adds powered help: sensors, control software and pneumatic actuators that assist selected movements such as standing and climbing stairs (iTechGuides, on Roam Robotics' Ascend). The products reviewers describe as actually buyable today sit mostly in the first two layers; powered assistance remains rare and hard to buy.
@@ -19,6 +21,8 @@ Reviewers use "smart" for three different layers, and they are not the same prod
 ## What the smart side can actually do today
 
 The monitoring layer has the clearest published evidence, and it is modest. In a 2024 validation study, the Digital Knee sensor brace measured gait against a laboratory walkway in 34 healthy participants: stride time was moderately valid at a comfortable walking speed, while stride length and gait velocity were poor, and all measures were poor at a fast walking speed. The authors call it a laboratory study and say real-world validation in patients is still needed (JoVE). A 60-person randomised trial of a sensor-equipped off-loader brace for knee osteoarthritis found the sensor group stayed with the study longer (about 89% versus about 73%) and was the only group to pass the established threshold for a meaningful pain improvement, with better six-minute walk results and a small weight reduction at 12 weeks (American Journal of Physical Medicine & Rehabilitation, via PMC). Powered assistance has thinner evidence: Roam reported an average 46% pain reduction and functional improvement in 67% of participants in a company study of Ascend, figures that come from the company's own 2021 announcement rather than an independent publication (iTechGuides).
+
+![Electrotherapy pads on a knee during a physiotherapy session](/images/smart-knee-brace-vs-traditional-brace-3.jpg)
 
 ## What traditional braces do well — and where they fall short
 
@@ -31,6 +35,8 @@ The price bands tell the story. Everyday sleeves run roughly $15 to $100: a basi
 ## Where the sources disagree
 
 Two disagreements are worth stating plainly. First, circulation-boosting fabric: Comparison.co cites a study in the Orthopaedic Journal of Sports Medicine reporting reduced pain in osteoarthritis patients using a germanium sleeve, while HealthSpan40 says it found no independent trials in knee osteoarthritis confirming the circulation claim, and treats the sleeve as a comfortable light layer rather than a proven therapy. The two sources are not measuring the same claim, so neither settles it. Second, unloader braces: the trial evidence is the strongest of any brace type, yet real-world use is the weakest, with only about a quarter of patients still wearing one after a year. A brace that works in a trial and sits in a drawer at home is two different results, and reviewers split on which one should decide the recommendation (Jeffrey Peng MD; HealthSpan40). The "budget" label on powered braces is a third point of confusion: Ascend is only cheap relative to other powered exoskeletons, not relative to any traditional brace (iTechGuides).
+
+![Comparison table of knee brace types with price bands and best uses](/images/smart-knee-brace-vs-traditional-brace-4.jpg)
 
 ## Who should consider which
 
