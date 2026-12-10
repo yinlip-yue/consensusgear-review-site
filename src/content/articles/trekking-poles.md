@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Anna Weber"
 date: 2026-11-03T08:58
 sourcesCount: 3
+heroImage: "/images/trekking-poles.jpg"
+heroAlt: "Hiker using trekking poles on a mountain path"
 ---
 
 Trekking poles top the “can't go back” list in outdoor gear: they take impact off your knees downhill and recruit your upper body uphill. The choosing dilemmas are concrete: carbon or aluminium, folding or telescopic, cork or foam grips. Reading iRunFar, CleverHiker and Backpacker's pole roundups side by side, the division of labour is written by terrain and use.
