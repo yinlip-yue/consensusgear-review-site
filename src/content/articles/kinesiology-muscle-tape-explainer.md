@@ -12,6 +12,8 @@ heroAlt: "Overhead view of a person applying kinesiology tape to a knee"
 
 Kinesiology tape is the colourful elastic tape you see on athletes' knees, shoulders and backs. It promises pain relief, support and faster recovery — but what does the evidence actually show? This article pulls together the largest evidence overview to date, published in 2026, plus recent meta-analyses and buying guides. It is a synthesis of published sources, not a hands-on test, and it is not medical advice.
 
+![Kinesiology tape applied to an athlete's shoulder and upper back](/images/kinesiology-muscle-tape-explainer-2.jpg)
+
 ## What kinesiology tape actually is
 
 Kinesiology tape is a thin elastic strip — cotton or synthetic fibre — with acrylic adhesive on one side, stuck to the skin over a muscle or joint. It was invented in the 1970s by Japanese chiropractor Kenzo Kase, and the original brand, Kinesio Tex, now shares the market with more than 50 brands. It differs from rigid athletic tape, which fixes a joint and restricts movement; kinesiology tape is thin and stretchy, so you can move normally while wearing it. Manufacturers say the tape's recoil gently lifts the skin and sends signals to the brain, but that is a theory about how it might work, not a proven mechanism in the body.
@@ -20,6 +22,8 @@ Kinesiology tape is a thin elastic strip — cotton or synthetic fibre — with 
 
 The largest evidence overview to date was published in BMJ Evidence-Based Medicine in 2026. It pooled 128 systematic reviews covering 310 randomised trials and 15,812 people. Its finding: kinesiology tape may reduce pain in the immediate and short term, by an amount roughly equal to the smallest change patients notice, and may improve function in the immediate term. But the authors state plainly that all of the evidence is of very low certainty. The effect is only slightly better than a sham or placebo tape, and 78 percent of the systematic reviews were rated as very low methodological quality. Side effects were mainly skin irritation and itching, and the overall risk was low.
 
+![Therapist applying kinesiology tape to a woman's knee](/images/kinesiology-muscle-tape-explainer-3.jpg)
+
 ## Where it seems to help a little — and where it doesn't
 
 The evidence is strongest, relatively speaking, for short-term knee pain. A 2026 meta-analysis on patellofemoral pain found a significant drop in acute pain, though the studies varied widely. A 2025 meta-analysis of 16 trials on knee osteoarthritis found it reduced resting and activity pain more than a sham tape and improved knee bending, but it did not help long-term pain. Small short-term benefits were also reported after hip or knee replacement surgery and for pregnancy-related back pain. The picture is weaker elsewhere: a 2025 meta-analysis on rotator cuff injuries found pain relief but warned the studies varied so much that the result needs cautious reading, and experts cited in HealthDay reporting said there is no significant evidence for shoulder conditions or tennis elbow. For plantar fasciitis, a 2026 meta-analysis found tape alone did not reduce pain significantly. The overview found little or no effect on medium-term pain, short- or medium-term function, muscle strength, or range of motion.
@@ -27,6 +31,8 @@ The evidence is strongest, relatively speaking, for short-term knee pain. A 2026
 ## What it does not do
 
 Several popular claims are not supported by the evidence. The BMJ overview found no meaningful effect on muscle strength or range of motion, and Acibadem's review of the studies concludes there is no good evidence that tape reduces swelling, boosts strength, or prevents injury. PocketPhysio notes that studies on lymphatic drainage found no significant reduction in limb volume. Tape cannot replace rehabilitation exercise: experts cited in the BMJ reporting recommend strengthening the muscles around the joint as the main treatment, with tape at most as an aid. Do not let a strip of tape talk you into training through an injury.
+
+![Hands holding rolls of colourful kinesiology tape](/images/kinesiology-muscle-tape-explainer-4.jpg)
 
 ## How to choose a tape
 
