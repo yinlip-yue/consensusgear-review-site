@@ -18,9 +18,13 @@ The overall consensus is unusually strong: the Salomon ADV Skin 12 is GearJunkie
 
 Pocket logic is the second dividing line. NextGait gives best pocket access to the Nathan Pinnacle Pro 12L — everything reachable on the move, a real advantage on self-supported long runs — while Ultimate Direction's Ultra Vest line wins on structure and extended sizing. At the price end, GearJunkie's budget award goes to Decathlon Kiprun's 5L vest: inexpensive, adequate, and the cheapest way to find out whether you actually like trail running.
 
+![Runner drinking from a water bottle during exercise outdoors](/images/hydration-vests-2.jpg)
+
 ## Flasks or reservoir — decide first
 
 The roundups agree on hydration format: front soft flasks are the mainstream answer — drink without stopping, see your remaining water at a glance, easier to clean. Reservoirs suit routes where you must carry 1.5 litres or more with no refill points. Bounce control is about size, not brand: a vest is sized by chest like clothing, and between sizes, try it loaded. Women's-specific models from Nathan and Osprey are not marketing either — the shoulder and chest fit differences are real.
+
+![Trail runner wearing a hydration vest with front flasks](/images/hydration-vests-3.jpg)
 
 Fit deserves more than a passing warning, because a vest is worn longer than almost any other item in this article's world. The roundups' fitting advice converges on three checks: fill both flasks before judging size, because a vest rides differently loaded; run stairs or a short hill in it, because bounce that is invisible on the flat announces itself on descents; and check the phone pocket with gloves on, in the position you will actually reach for it. Women's-specific cuts earn their place in these tests for a mechanical reason — a vest that sits above the chest rather than compressing it changes breathing over five hours — and the reviewers treat that as engineering, not marketing.
 
