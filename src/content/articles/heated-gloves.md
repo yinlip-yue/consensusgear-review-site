@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Laura Bennett"
 date: 2026-11-17T09:31
 sourcesCount: 3
+heroImage: "/images/heated-gloves.jpg"
+heroAlt: "Skier gripping poles wearing black heated gloves, snowy peaks behind"
 ---
 
 Cold hands end more ski days than tired legs do. Heated gloves promise to fix that with a battery — which makes them a runtime problem first and a glove problem second. We read the 2026 heated-glove roundups together: they crown the same overall winner, then split by value, warmth and versatility.
