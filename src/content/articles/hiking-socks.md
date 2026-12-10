@@ -6,6 +6,8 @@ type: "comparison"
 author: "David Coleman"
 date: 2026-11-12T10:03
 sourcesCount: 3
+heroImage: "/images/hiking-socks.jpg"
+heroAlt: "Merino hiking socks laid out with boots before a trek"
 ---
 
 Ask for hiking socks in any outdoor shop and you will likely be handed two names: Darn Tough and Smartwool. One from Vermont, one from Colorado; one prints an unconditional lifetime guarantee on the packet, the other made softness and zoned cushioning its signature. We read the head-to-head long tests side by side, and the two brands were never actually competing at the same thing.
