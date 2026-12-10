@@ -13,6 +13,8 @@ heroAlt: "Hiker in a red shell jacket standing on a misty mountain ridge"
 
 Rain is not one scenario. A jacket that keeps you dry in a short shower can leave you soaked in sweat on a steep climb, and the most waterproof shell can feel like a sauna. This guide groups rain jackets by the situation you will actually hike in, using what eight published review teams found in 2026. It is a synthesis of their testing, not a hands-on test.
 
+![Hiker in a red rain jacket on a misty mountain ridge](/images/best-shell-jackets-hiking-rain-2.jpg)
+
 ## How to read this guide: rain is not one scenario
 
 Reviewers split rainy hiking into three situations: short showers, sustained all-day rain, and high-output climbing where sweat matters as much as rain. A jacket that wins in one situation can lose in another — the most waterproof shell often breathes the worst, and the most breathable one cannot stop real rain. This guide groups jackets by the situation you will actually hike in, and names no single jacket as the winner for every situation.
@@ -27,6 +29,8 @@ When the rain does not stop, reviewers point to the Arc'teryx Beta SL. It is a t
 
 ## Best for hikers who overheat: Outdoor Research Foray / Aspire 3L
 
+![Hiker in a yellow raincoat walking a wet mountain trail](/images/best-shell-jackets-hiking-rain-3.jpg)
+
 For hikers who sweat heavily, the Outdoor Research Foray 3L (men's) and Aspire 3L (women's) win on ventilation. TorsoFlo side zips run from the armpit to the hem, moving far more air than standard pit zips, and Outside reports staying dry through a seven-mile climb in Alaska with a 40-pound pack. For 2026 the jacket moved from a two-layer GORE-TEX Paclite to a three-layer AscentShell Dry, which reviewers say improves waterproofing. It costs about $250 to $260, weighs more than the previous version, and its long-term waterproofing trails a true GORE-TEX hard shell.
 
 ## Best on a budget: REI Co-op Rainier
@@ -38,6 +42,8 @@ All eight sources name the REI Co-op Rainier as the budget pick. It costs about 
 Three-layer shells are more durable, their linings do not stick to skin, and they hold up better in long rain — but they cost and weigh more. Two-and-a-half-layer shells are lighter and cheaper, but their linings can feel clammy and they wet out sooner in sustained rain. Stretch fabrics narrow the comfort gap: the Black Diamond Fineline Stretch and the Mountain Hardwear Stretch Ozonic feel soft and move freely, but their waterproofing still trails the three-layer jackets. The REI Co-op XeroCloud 3L is the quiet exception — a three-layer shell for about $189 that GearJunkie calls a sleeper hit because it is softer and quieter than the Torrentshell at the same price.
 
 ## Best for fast-and-light hiking: Montbell Versalite
+
+![Hiker with a backpack on a mountain trail under a bright sky](/images/best-shell-jackets-hiking-rain-4.jpg)
 
 For hikers counting every ounce, CleverHiker picks the Montbell Versalite as the best ultralight rain shell. It weighs about 5.9 ounces, costs about $275 to $289, and still has pit zips — rare at this weight. The trade-off is a thin fabric that will not survive the abuse a Torrentshell shrugs off. The Outdoor Research Helium UL is lighter still at about 5.7 ounces and packs smaller, but it has no pit zips and the least durability in the group.
 
