@@ -18,11 +18,15 @@ For fuller busts, the consensus is tightly concentrated. Trail & Kale calls Pana
 
 Mid-sized runners who want simplicity look at compression and one-piece designs. RunningGearLab's best overall is lululemon's Run Times: rare band-and-cup sizing, adjustable straps and a hook-and-eye back — proper bra fitting brought to sports bras. Trail & Kale's best overall is Brooks' Limitless Racerback, high support without wires. Both share a reminder: the band does most of the supporting. If the band is loose, no strap tightness will save you.
 
+![A woman in a black sports bra running along a riverside path](/images/sports-bras-2.jpg)
+
 ## Fitting: the measurements that replace guessing
 
 All three sources push the same fitting discipline, and it is the highest-value habit in the category. Buy by bra size, not clothing size: measure snugly around the ribcage just under the bust to set the band, and let the band do the work — the reviewers repeat that a band sitting level, firm enough that only two fingers fit beneath it, provides most of the support, with straps as adjustment rather than structure. In the fitting room the tests are physical: jump, run on the spot, raise your arms. Spillage at the top, a band that rides up at the back, straps that need constant re-tightening — each is a different wrong size announcing itself. Between sizes, the fuller-bust guidance is consistent: the encapsulation route tolerates a fitting session better than compression, because its cups and adjustments give you something to work with.
 
 > The order of operations: measure your band, pick your route, and only then look at brands and colours.
+
+![A woman jogging in a park at sunset](/images/sports-bras-3.jpg)
 
 ## Long runs, chafing and how long a bra lasts
 
