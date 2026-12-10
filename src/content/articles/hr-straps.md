@@ -14,6 +14,8 @@ Every watch review says wrist heart rate is “accurate enough now”, then the 
 
 Chest straps differ in the lab on accuracy — but they differ in your life by which watch you own.
 
+![Close-up of a smartwatch showing fitness data on a wrist](/images/hr-straps-2.jpg)
+
 The accuracy consensus is the Polar H10. TheTestedHub rates it best overall — dual Bluetooth and ANT+, onboard memory, a genuinely comfortable fabric strap, and years of lab validation that have made it the control group other straps are measured against. TruePicked's comparison reaches the same conclusion, citing its closeness to medical-grade ECG. Wareable's 2026 strap list also puts the H10 first. It is not the cheapest; it is the category's reference point — before buying anything else, ask what it gives you beyond an H10.
 
 Garmin owners will find their answer on Garmin's own shelf. Both Wareable and TheTestedHub note that Garmin's HRM straps unlock running dynamics and swim heart-rate storage on Garmin watches — data no third-party strap can provide. Wahoo's TICKR line contests the middle: dual protocols, lower prices, and the TICKR X adds cadence and memory. At the budget end, straps like CooSpo's test surprisingly accurately in comparisons, with strap durability and support as the accepted discounts.
@@ -23,6 +25,8 @@ Garmin owners will find their answer on Garmin's own shelf. Both Wareable and Th
 The dual-protocol specification on the H10 and the TICKR line deserves unpacking, because it decides real training setups. ANT+ and Bluetooth are not duplicates: a strap broadcasting on both can feed a watch and a phone app — or a bike computer and a treadmill — at the same time, which is how one strap ends up serving a whole kit bag. Onboard memory, on the H10 and the TICKR X, covers the sessions where no receiver is present at all: swims, and sports where a watch is impractical — recorded now, synced later. Garmin's swim heart-rate storage works on the same logic inside its own ecosystem. The buying translation: if you only ever run with one watch, protocol lists are trivia; the moment a second device enters your training, they become the product.
 
 > A chest strap is that rare product where the ecosystem voter beats the spec voter: your watch brand decides most of the answer first.
+
+![Cyclist checking a sports watch while riding](/images/hr-straps-3.jpg)
 
 ## Wearing, care and the dropout checklist
 
