@@ -18,11 +18,15 @@ For wet city streets, look at waterproof versions of daily trainers. RunRepeat's
 
 For snow and trails, read lugs and rubber. RunRepeat's winter list puts the adidas Adizero EVO SL ATR on top overall — an all-terrain outsole that stays composed on snow and wet pavement — with the ASICS Trabuco 14 GTX as its waterproof trail pick. BootsGuru gives the mud-and-snow slot to the Salomon Speedcross 6 GTX: deep lugs plus a membrane, for people who genuinely dig through snow.
 
+![Runners jogging on a snow-covered road](/images/winter-shoes-2.jpg)
+
 ## Ice is a separate problem
 
 Every list agrees on one thing: no rubber compound solves sheet ice. BootsGuru's ice answer is a spiked shoe, the Salomon Spikecross 6 GTX; more reviewers suggest removable traction cleats over your existing shoes. And the membrane trade-off deserves stating: what keeps water out also keeps it in — after a deep puddle, a GTX shoe dries far more slowly than a normal one. In rainy-but-mild winters, a water-repellent upper and merino socks often beat a full membrane for comfort.
 
 Socks are the other half of the winter system, and the winter lists treat them as equipment rather than clothing. A thin summer sock inside a waterproof shoe is a cold, damp compromise: the membrane keeps weather out and sweat in, and the foot needs a sock that moves moisture and keeps some loft when damp — which is why merino and merino-blend socks recur in winter roundups regardless of the shoe being tested. The second detail is length. Crew-height socks protect the gap between shoe collar and tight, the exact place slush enters; several testers describe that gap, not the shoe, as the true border of winter comfort.
+
+![A snow-covered road through a winter forest](/images/winter-shoes-3.jpg)
 
 > A winter shoe doesn't need to be warmer. It needs to not slip when wet — and to not put you on the ground when it does.
 
