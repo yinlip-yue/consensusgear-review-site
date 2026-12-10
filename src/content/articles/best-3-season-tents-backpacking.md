@@ -13,6 +13,8 @@ heroAlt: "Backcountry campsite with a tent, backpack, trekking poles and cooking
 
 There is no one best backpacking tent. The lightest tent is not the roomiest, the roomiest is not the cheapest, and the cheapest is not the one you want in a storm. This guide groups three-season tents by the trip you will actually take — ultralight solo, two-person comfort, or budget — using what eight published review teams found in 2026. It is a synthesis of their testing, not a hands-on test.
 
+![Backpacker pitching a tent at a wooded campsite](/images/best-3-season-tents-backpacking-2.jpg)
+
 ## How to pick in 60 seconds: weight, packed size, and what “2-person” really means
 
 A tent labelled “2-person” usually means two people sleeping shoulder to shoulder. Two 25-inch-wide pads overlap in many two-person tents, and reviewers agree you should check the floor shape, not just the label. Weight is quoted three ways — minimum trail weight, trail weight, and packaged weight — and the numbers differ by what is included, so compare the same figure across tents. Packed size matters as much as weight: OutdoorGearLab notes the Copper Spur UL2 packs to about a quarter of the volume of the REI Half Dome. One of the eight sources, REI, is a retailer that sells the tents it reviews; its list is included here alongside seven independent review sites.
@@ -35,11 +37,15 @@ The REI Half Dome 2 Plus is the most livable and beginner-friendly tent here, wi
 
 ## Best for bad weather: SlingFin Portal and MSR Hubba Hubba LT 2
 
+![A blue tent pitched on desert ground under storm clouds](/images/best-3-season-tents-backpacking-3.jpg)
+
 For wind and storms, the SlingFin Portal is the strongest choice in the group, and the MSR Hubba Hubba LT 2 is the most durable-feeling two-person tent with the best ventilation. The Hubba Hubba LT carries a real disagreement: Adventure Junkies rates it the best in heavy rain after a night of sideways rain in New Zealand without a single leak, while Switchback Travel warns the LT version is less wind-resistant than the previous model because it has more mesh and the rainfly sits higher. Both views are reported here because the sources genuinely disagree, and the right choice depends on whether your trips are wetter or windier.
 
 ## What the numbers don't agree on
 
 Tent weights and prices disagree across sources because they measure different things. The Copper Spur UL2 is listed from 2 pounds 12 ounces to 3 pounds 2 ounces depending on whether the figure is minimum trail weight, trail weight, or packaged weight, and whether stakes, stuff sacks and the footprint are included. The Half Dome name is confusing: Half Dome SL 2+, Half Dome 2 and Half Dome 2 Plus are different model years of the same line, and prices range from about $299 to $399 by model and year. Packed size has no standard at all — most sources give only weight, so this guide describes packed size qualitatively. Check the manufacturer's page for the exact model year before buying.
+
+![A tent glowing under the Milky Way at night](/images/best-3-season-tents-backpacking-4.jpg)
 
 ## Evidence table
 
