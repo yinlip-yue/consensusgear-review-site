@@ -58,12 +58,13 @@
       "topics": [
         {
           "category": "sport",
-          "notes": "Sensor/feedback claims must be traced to a review or a paper. Do not repeat a brand's sensor-accuracy claim as a fact.",
+          "notes": "Sensor/feedback claims must be traced to a review or a paper. Do not repeat a brand's sensor-accuracy claim as a fact. Primary keyword: \"smart knee brace vs traditional knee brace\".",
           "slug": "smart-knee-brace-vs-traditional-brace",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Smart Knee Braces vs Traditional Braces: What the Reviews Say",
-          "type": "comparison"
+          "type": "comparison",
+          "publishedDate": "2026-12-10"
         }
       ]
     },
