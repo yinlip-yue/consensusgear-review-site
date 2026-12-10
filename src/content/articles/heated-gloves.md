@@ -18,11 +18,17 @@ The consensus pick is SAVIOR HEAT, and it is not close. ICGI's November 2026 ski
 
 Value hunters get a consistent second answer: WASOTO. Paddle Round The Pier makes it best value — the lowest price in its test with a full-size 7.4V battery and multi-layer construction — and ICGI's tables likewise list WASOTO models among the longest-spec'd budget entries, with battery displays the premium gloves often skip. At the maximum-warmth end, both ICGI and Paddle Round The Pier route coldest-handed skiers to mittens — SNOW DEER's heated mitten takes the budget-warmth slot — because a mitten's shared air space plus heating element beats five separately chilled fingers.
 
+![Skier standing on a snowy slope with mountains behind](/images/heated-gloves-2.jpg)
+
 ## Read the runtime like a skier, not a shopper
 
 Every runtime figure in this category is a low-heat figure. The lists' own spec tables show the pattern: heat levels roughly spanning 40 to 65 degrees Celsius, with the longest hours available only at the bottom of that range. A glove promising ten-plus hours will not give you ten hours on high on a lift in a storm. Size your expectation by your coldest hour, not your average one — and note OutdoorShell's premium tier for those who ski in genuinely harsh alpine weather: Outdoor Research's Lucent and Hestra's Power Heater, at professional prices, with heating targeted at fingers and the back of the hand. ORORO's 3-in-1 system, flagged by Paddle Round The Pier as the most versatile entry, answers a different problem: one heated liner, shells swapped for the weather.
 
+![Skier riding a chairlift through a snowy pine forest](/images/heated-gloves-3.jpg)
+
 One scenario splits the category in a way the spec tables hide: resort skiing versus touring are different sports for a battery. A resort skier rides lifts — long, still, wind-exposed sits between short efforts — which is the heated glove's hardest pattern and its best advertisement. A touring skier generates heat on the climb and mostly needs the battery for the descent and the transitions, so a mid-range glove with a swappable battery can outperform a flagship sealed unit across a full day. Match the glove to where your cold actually happens: on the chair, or at the top.
+
+![Lone skier climbing a snow-covered slope among pine trees](/images/heated-gloves-4.jpg)
 
 > Buy for the coldest hour of your coldest day; the runtime on the box describes the mildest one.
 
