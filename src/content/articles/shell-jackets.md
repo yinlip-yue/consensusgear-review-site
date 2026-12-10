@@ -46,7 +46,7 @@ There is also a care point that quietly separates owners who stay dry for a deca
 
 Finally, a word about fit across seasons. A shell bought over a t-shirt in September must still close over a fleece in January, and the reviews' fitting advice is consistent: try it wearing the thickest mid-layer you actually hike in, then raise both arms and sit down. Too trim, and the jacket binds exactly when you are working hardest; too loose, and wind works the fabric like a bellows, pumping your warmth out on every ridge. The right size is the one that disappears in both configurations — which is another way of saying the best shell is the one whose compromises you never have to think about on the hill.
 
-![Comparison table of shell jackets by scenario](/images/shell-jackets-4.jpg)
+<div class="img-scroll"><img src="/images/shell-jackets-4.jpg" alt="Comparison table of shell jackets by scenario"></div>
 
 ## Conclusion: if one will not do, let two specialise
 
