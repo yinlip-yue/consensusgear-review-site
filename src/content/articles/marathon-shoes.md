@@ -16,6 +16,8 @@ Race-day plated shoes lead this synthesis; non-plated options get their own scen
 
 Why does the crown keep moving? When Outside refreshed its marathon list in October 2026, it replaced the Nike Alphafly 3 with the Adidas Adizero Adios Pro 5 as best overall. Pace & Pavement's scoring, meanwhile, puts the Saucony Endorphin Pro 5 and the Alphafly 3 level at 9.1 out of 10. Neither is wrong — they are standing in different places: one ranks by editorial feel, the other by scored testing. Carbon racers have converged to the point where the review method decides the ranking. So the useful question is not “which is best” but “which fits how you run”.
 
+![Marathon runners' feet and racing shoes mid-race](/images/marathon-shoes-2.jpg)
+
 ## First marathon, or a heel striker: smooth and stable
 
 If this is your debut, or you land heel-first, what you need at kilometre 35 is not bounce — it is steadiness. The Adios Pro 5 at $275 is the safest answer in this scenario: smooth, generously cushioned, and the most forgiving ride in the top tier, which is exactly why it took best overall. If stability worries you specifically, On's Cloudboom Strike 2, rated the most stable of the group at $250, is the shoe whose support you will be grateful for when your ankles start negotiating in the final hour.
@@ -26,11 +28,15 @@ If you have marathons behind you, a personal best in front of you, and a forefoo
 
 > The top tier has converged to the point where the review method decides the ranking.
 
+![Two runners crossing a marathon finish line](/images/marathon-shoes-3.jpg)
+
 ## Wide feet, and the plate-sceptical
 
 Wide-footed runners are this category's forgotten minority — most racers are built on narrow lasts. The Topo Specter Elite is the one explicitly rated best for wide feet, with a toe box that lets toes actually spread; after 30 kilometres of swelling, that difference graduates from comfort to finish-or-not.
 
 And carbon is not compulsory. If plates feel wrong under you, or the budget matters, the non-plated camp has come a long way: the Asics Megablast is rated its best overall, with the Superblast 3 next — less aggression, more forgiveness, longer life, and a saner training-plus-racing double life. A shoe you have trained in for three months will beat a shoe that is 1% faster and unfamiliar, every single marathon.
+
+![Solo marathon runner racing on a city street](/images/marathon-shoes-4.jpg)
 
 ## The two mistakes the reviews keep warning about
 
