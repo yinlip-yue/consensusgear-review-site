@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Daniel Brooks"
 date: 2026-11-20T09:42
 sourcesCount: 3
+heroImage: "/images/ankle-brace.jpg"
+heroAlt: "Basketball player fastening a rigid ankle brace courtside"
 ---
 
 Basketball is a sideways game played at jumping height, which is why the ankle is its most-sprained joint. We read the basketball-specific brace roundups side by side, and they divide the shelf the same way trainers do: by how much lateral support you actually need — which depends on your sprain history, not your position.
