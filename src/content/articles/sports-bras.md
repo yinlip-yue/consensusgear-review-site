@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Laura Bennett"
 date: 2026-10-20T10:38
 sourcesCount: 3
+heroImage: "/images/sports-bra.jpg"
+heroAlt: "Runner training outdoors in a high-support sports bra"
 ---
 
 The running bra is among the highest-return items in all of sports apparel, for a plain reason: most people buy it by clothing size when it should be bought by bra size. Reading Trail & Kale, RunningGearLab and None to Run's community survey side by side, the consensus is to split the support routes first: compression presses the bust to the chest wall; encapsulation gives each side its own cup. The two routes serve entirely different runners.
