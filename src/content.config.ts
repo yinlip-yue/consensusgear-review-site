@@ -5,9 +5,11 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    // Exactly 3 categories (settled 2026-11-20): Outdoor, Sport, Hardcore Tech.
+    // Exactly 3 review categories (settled 2026-11-20): Outdoor, Sport,
+    // Hardcore Tech. Plus Complaint List as a 4th top-level section
+    // (Yin, 2026-12-10): on par with Outdoor, not a subtype of Sport.
     // Each article belongs to exactly one category.
-    category: z.enum(['outdoor', 'sport', 'tech']),
+    category: z.enum(['outdoor', 'sport', 'tech', 'complaint-list']),
     // Author — one of the fixed pool of 10 English editors (see
     // src/data/editors.json). Shown as the byline with the publish time.
     author: z.string(),
