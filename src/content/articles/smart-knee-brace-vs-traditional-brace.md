@@ -36,7 +36,7 @@ The price bands tell the story. Everyday sleeves run roughly $15 to $100: a basi
 
 Two disagreements are worth stating plainly. First, circulation-boosting fabric: Comparison.co cites a study in the Orthopaedic Journal of Sports Medicine reporting reduced pain in osteoarthritis patients using a germanium sleeve, while HealthSpan40 says it found no independent trials in knee osteoarthritis confirming the circulation claim, and treats the sleeve as a comfortable light layer rather than a proven therapy. The two sources are not measuring the same claim, so neither settles it. Second, unloader braces: the trial evidence is the strongest of any brace type, yet real-world use is the weakest, with only about a quarter of patients still wearing one after a year. A brace that works in a trial and sits in a drawer at home is two different results, and reviewers split on which one should decide the recommendation (Jeffrey Peng MD; HealthSpan40). The "budget" label on powered braces is a third point of confusion: Ascend is only cheap relative to other powered exoskeletons, not relative to any traditional brace (iTechGuides).
 
-![Comparison table of knee brace types with price bands and best uses](/images/smart-knee-brace-vs-traditional-brace-4.jpg)
+<div class="img-scroll"><img src="/images/smart-knee-brace-vs-traditional-brace-4.jpg" alt="Comparison table of knee brace types with price bands and best uses"></div>
 
 ## Who should consider which
 
