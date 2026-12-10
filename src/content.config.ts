@@ -11,7 +11,8 @@ const articles = defineCollection({
     // Author — one of the fixed pool of 10 English editors (see
     // src/data/editors.json). Shown as the byline with the publish time.
     author: z.string(),
-    // One of the 6 article types.
+    // One of the 6 synthesis types + the Complaint List type
+    // (added 2026-12-10; Yin's new section, max 5 pain points per edition).
     type: z.enum([
       'scenario-ranking',
       'comparison',
@@ -19,6 +20,7 @@ const articles = defineCollection({
       'buying-guide',
       'explainer',
       'trend-analysis',
+      'complaint-list',
     ]),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
