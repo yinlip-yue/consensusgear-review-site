@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Emily Carter"
 date: 2026-11-15T11:32
 sourcesCount: 3
+heroImage: "/images/knee-brace-rigid.jpg"
+heroAlt: "Athlete wearing a rigid hinged knee brace with a dial fit system"
 ---
 
 A compression sleeve and a hinged brace are answers to different questions. If your knee gives way, twists, or is coming back from ACL surgery, the published guidance is unusually consistent: you need hinges, a frame, and the right brace for the month of recovery you are in — not the most expensive one on the page.
