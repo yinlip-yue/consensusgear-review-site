@@ -18,9 +18,13 @@ The default is not in dispute. Live Science names the Oura Ring 4 its best overa
 
 But read the margins of that same head-to-head and the gaps shrink. RecoveryStack ranks sleep accuracy Oura ahead of Ultrahuman ahead of RingConn, and calls both gaps small. What is not small is the bill: Oura's membership, $5.99 a month on top of the ring, makes it by far the most expensive system to own over four years in RecoveryStack's costing, while the other two charge nothing after purchase. The decision, in other words, has moved from the sensor to the subscription.
 
+![A man asleep in bed in soft morning light](/images/smart-rings-2.jpg)
+
 ## The three ways to say no to Oura
 
 If the subscription is the deal-breaker, Live Science's best subscription-free pick is the Ultrahuman Ring AIR — also TechRadar's comfort pick, the lightest ring in its guide at about 2.4 grams. If battery is your friction point, RingConn's Gen 2 is the outlier both TechRadar and RecoveryStack flag: ten to twelve days per charge against roughly five to seven for Oura, at a lower starting price. And if you live inside Samsung's ecosystem, TechRadar's advice is the simplest on the page: Galaxy phone owners should take the Samsung Galaxy Ring, which skips the monthly fee and folds into Samsung Health, while non-Samsung owners chasing the deepest insights land back at Oura. On a budget, both Live Science and TechRadar point to the Amazfit Helio as the cheaper, compromise-accepting route in.
+
+![A woman asleep in a bright bed in morning light](/images/smart-rings-3.jpg)
 
 ## What a ring can and cannot see
 
