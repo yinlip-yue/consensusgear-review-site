@@ -10,14 +10,21 @@ interface Props {
   date: Date;
   sourcesCount: number;
   ownBrand?: boolean;
+  heroImage?: string;
+  heroAlt?: string;
 }
-const { slug, title, description, category, type, author, date, sourcesCount, ownBrand = false } = Astro.props;
+const { slug, title, description, category, type, author, date, sourcesCount, ownBrand = false, heroImage, heroAlt } = Astro.props;
 const catLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
 const typeLabel = ARTICLE_TYPES.find((t) => t.slug === type)?.label ?? type;
 const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 const timeLabel = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
 ---
 <article class="card" data-category={category}>
+  {heroImage && (
+    <a class="card-thumb" href={`/articles/${slug}/`} tabindex="-1" aria-hidden="true">
+      <img src={heroImage} alt="" loading="lazy" />
+    </a>
+  )}
   <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
   <p>{description}</p>
