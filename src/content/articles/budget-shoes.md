@@ -18,9 +18,13 @@ The consensus name on the always-under-$100 shelf is New Balance's 680 line. Run
 
 But several reviewers add the same warning: check the discount rack before you check out. RunningGearLab's guide says it plainly — if a previous Brooks Ghost or Hoka Clifton in your size drops under $100, it may beat every entry-level shoe here, because the foam and durability are a class above; only the colours and the generation are old. Half of budget shoe shopping is the model; the other half is timing.
 
+![Close-up of a running shoe sole on a red track](/images/budget-shoes-2.jpg)
+
 ## What you give up at this price
 
 You give up the fantasy: no carbon plates, no super foams, and weights run high. In Runner's Picks' comparison, everything at this price uses plain EVA or entry foams — entirely sufficient for beginners and for up to 30–40 km a week, but if you are already at marathon volume, the money you saved will be collected by your knees and Achilles instead. The one line worth holding at this price is fit: the 680 and Cohesion both come in wide versions, which is rarer than it should be among cheap shoes.
+
+![Pair of green running shoes against a red wall](/images/budget-shoes-3.jpg)
 
 There is one more shelf worth knowing about, because the budget guides mention it in passing and beginners rarely look at it: the previous generation of the mid-tier. When a Nimbus, Ghost or Clifton line turns over, the outgoing model often lands within sight of this article's price ceiling while keeping the foam, outsole and width range of a shoe built to cost half again as much. The catch is timing and size — the common sizes go first, and the colour you get is the colour that is left. Set a price alert, be flexible on colour, and the discount calendar will do more for your running than any single model choice at this end of the market.
 
