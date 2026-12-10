@@ -12,15 +12,26 @@ const { category } = Astro.props;
 const articles = (await getCollection('articles'))
   .filter((a) => a.data.category === category.slug)
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+// Complaint List is not a review synthesis: user pain points / unmet
+// needs, max 5 per edition. Give it its own page copy.
+const isComplaintList = category.slug === 'complaint-list';
+const pageTitle = isComplaintList
+  ? 'Complaint List'
+  : `${category.label} syntheses`;
+const pageDescription = isComplaintList
+  ? 'User pain points and unmet needs in sports gear — each one a product waiting to be built. For athletes and founders.'
+  : `Synthesis reviews for ${category.label.toLowerCase()} — many published reviews, one clear conclusion. Not hands-on tested.`;
+const pageLede = isComplaintList
+  ? 'Sports-gear problems nobody has fixed yet. Each complaint is an unmet need — and an unmet need is a business waiting to happen.'
+  : `Syntheses of published reviews for ${category.label.toLowerCase()}. No hands-on testing claimed; every conclusion traces back to its sources.`;
 ---
 <BaseLayout
-  title={`${category.label} syntheses`}
-  description={`Synthesis reviews for ${category.label.toLowerCase()} — many published reviews, one clear conclusion. Not hands-on tested.`}
+  title={pageTitle}
+  description={pageDescription}
 >
   <h1>{category.label}</h1>
   <p class="lede">
-    Syntheses of published reviews for {category.label.toLowerCase()}. No
-    hands-on testing claimed; every conclusion traces back to its sources.
+    {pageLede}
   </p>
   {articles.length === 0 ? (
     <p>No syntheses in this category yet. New syntheses publish once a day.</p>
