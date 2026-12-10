@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Ryan Cooper"
 date: 2026-10-12T15:26
 sourcesCount: 3
+heroImage: "/images/climbing-shoes.jpg"
+heroAlt: "Pair of beginner climbing shoes resting on a gym mat in front of a bouldering wall"
 ---
 
 Rental shoes are designed to survive beginners, not to serve them. Your first owned pair is a real upgrade — if you resist the sport's worst buying advice, which is that climbing shoes are supposed to hurt. We read the instructor-tested beginner lists together: the shortlist is shared, the ranking is an argument about what a first year of climbing actually looks like.
