@@ -14,6 +14,8 @@ The first thing almost everyone does after crossing a finish line is find somewh
 
 Recovery footwear inverts the running-shoe rules: racers return energy, recovery shoes absorb it; racers fit close, recovery shoes leave room for swollen feet.
 
+![Recovery slides on a sandy beach](/images/recovery-shoes-2.jpg)
+
 For maximum softness, OOFOS. Runner's Picks names the OOriginal its best overall recovery sandal — OOfoam is claimed to absorb 37% more impact than standard EVA, a brand figure, but testers' first-step impressions agree unusually well — and RunningGearLab gives the OOahh its best soft-cushion slot. The costs are on the record too: an aggressive arch some feet love and some reject, and a narrowish fit.
 
 For something steadier you can walk in, HOKA's Ora line. RunningGearLab rates the Ora Recovery Slide 3 its best overall: thick but structured cushioning, a rocker that rolls you along, and a broad last that swallows swollen feet. Recover Stack's verdict rhymes — better than OOFOS for actually going somewhere. The division of labour is clear: OOFOS is for the house; HOKA is for out the door.
@@ -24,9 +26,13 @@ The reviews disagree less about these two than about what they are for, and the 
 
 > Recovery shoes don't make you recover faster. They make recovering less miserable — which is already worth the money.
 
+![Feet up in slide sandals by a window at home](/images/recovery-shoes-3.jpg)
+
 ## Sizing for swollen feet, and how long a pair lasts
 
 Sizing is the trap specific to this category: you are fitting a foot that is temporarily half a size bigger than the one you buy shoes for. The testers' shared advice is to fit recovery footwear to the post-run foot, not the morning foot — room in front of the toes, no heel pinch, and if you are between sizes, take the larger; a recovery shoe that fits "properly" in the shop is often the one that feels tight in the aftermath of mile twenty-six. Closed-toe models like the Kane Revive follow the same logic with a different job: they exist for wet grass, travel days and anywhere a slide is impractical, trading some of the slide's step-in ease for a shoe you can actually go somewhere in. Lifespan is the honest footnote: the foams that make these feel wonderful compress with use, and the reviewers treat a flattened midsole with a permanent crease as the retirement signal — the cushioning is the product, and when it packs down, what remains is a shape, not a recovery shoe.
+
+![Comparison table of recovery shoes by scenario](/images/recovery-shoes-4.jpg)
 
 By scenario: at home and straight after the race — OOFOS. Walking out and about — HOKA Ora. Closed toe needed — Kane Revive. Budget or wide feet — Crocs Mellow. Serious runners tend to end up with two pairs: a slide at home and a closed pair by the door, around $135–175 in total per Recover Stack's accounting — among the highest-happiness spending in a runner's kit.
 
