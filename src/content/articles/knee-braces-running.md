@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Anna Weber"
 date: 2026-10-30T14:56
 sourcesCount: 3
+heroImage: "/images/knee-running.jpg"
+heroAlt: "Runner wearing a knee support while training outdoors"
 ---
 
 The moment a runner's knee hurts, the shopping apps offer a wall of braces — from cheap knitted sleeves to four-figure hinged frames, every one promising “pro support”. But running knee braces rest on a premise that gets skipped: running knee problems come in at least four kinds, and matching the brace to the problem matters far more than the price tag. We read the clinical guides and brace reviews side by side and sorted them by problem.
