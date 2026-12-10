@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Chris Donovan"
 date: 2026-11-06T09:17
 sourcesCount: 3
+heroImage: "/images/compression-tights-run.jpg"
+heroAlt: "Runner in full-length compression tights on a track"
 ---
 
 Compression tights are among the most over-marketed and most lab-drenched categories in sport. Yet read the in-depth tests and the evidence roundups side by side and the picture is not bleak: they will not make you faster, but they may keep your legs feeling “present” late in a long run and soften next-day soreness. This piece takes no side — it sorts out, by scenario, who should buy and who should not.
