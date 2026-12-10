@@ -14,9 +14,13 @@ The moment a runner's knee hurts, the shopping apps offer a wall of braces — f
 
 The first rule of running knee braces: the brace follows the problem, not the volume of the pain.
 
+![Close-up of a runner's legs and knees on a running track](/images/knee-braces-running-2.jpg)
+
 The most common problem is an ache and wobble around the kneecap — patella tracking, typically when mileage jumps too fast. The matching tool is a knitted compression sleeve: it does not lock the joint; it uses compression and proprioceptive feedback to keep the surrounding muscles working alertly. Bauerfeind's GenuTrain is the category benchmark — Millennial Hawk's review scores its breathability and stay-put fit highly, with a buyer-rating aggregate of 4.9/5 — and its weaknesses are stated just as plainly: fiddly sizing, latex content, roughly a hundred dollars. Cheaper knitted sleeves follow the same logic with lesser fabric and durability.
 
 The second problem is true runner's knee — the IT-band or patella-tendon stab that arrives late in long runs. The matching tool is smaller: a patella strap pressing on one precise point, the little band many runners keep in a pocket. Cleveland Clinic's knee-brace guidance makes the essential point well: braces treat symptoms, while mileage management and strength work treat causes — buy the right brace, but don't skip the glute and quad training.
+
+![Athlete stretching on a running track](/images/knee-braces-running-3.jpg)
 
 ## Arthritis and post-injury returns are different worlds
 
