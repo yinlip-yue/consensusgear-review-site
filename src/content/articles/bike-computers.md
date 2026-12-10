@@ -14,6 +14,8 @@ A bike computer purchase is really an ecosystem purchase. Garmin sells depth, Wa
 
 The modern bike computer is a training screen first and a speedometer second — which is why the ecosystem behind it matters more than the spec sheet.
 
+![Cyclist checking a bike computer mounted on the handlebars](/images/bike-computers-2.jpg)
+
 The headline verdicts first. Velo’s 2026 buyer’s guide names the Garmin Edge 850 its best overall computer and the Edge 1050 its premium pick, then gives easiest to use to the Wahoo ELEMNT ROAM 3 — which does almost as much as the Garmin, has a screen that is almost as good, and costs less. The same guide hands the large-screen slot to Wahoo’s ELEMNT ACE, the SRAM-bike slot to the Hammerhead Karoo, and its budget pick to the COROS DURA.
 
 Roadman Cycling’s nine-model comparison sharpens the same picture with numbers: the Edge 1050 pairs a 3.5-inch touchscreen with a 20-hour demanding-use battery claim; the ROAM 3 balances routes and training at up to 25 hours; the Karoo’s 3.2-inch, 800×480 display is the sharpest in the class; and the DURA’s 120-hour standard GPS claim makes it the audax and bikepacking outlier — a battery the others do not attempt.
@@ -23,6 +25,8 @@ Roadman Cycling’s nine-model comparison sharpens the same picture with numbers
 The deepest split is controls. the5krunner’s 2026 comparison argues Wahoo’s button-first interface is the one designed from scratch for gloves and wet weather, while Garmin’s menus were designed for touchscreens — so its button-only models inherit an interface that is harder to navigate than it should be. The same review gives Garmin the counter-prize: its Rally power pedals and Varia radar integrate natively in ways third-party devices cannot replicate, and it rates the Karoo’s map rendering among the best of any cycling computer.
 
 ## Navigation is where the camps really separate
+
+![Cyclist climbing a paved mountain road](/images/bike-computers-3.jpg)
 
 Strip the marketing away and a bike computer is a navigation device that also records. On that job the reviews draw real lines. Re-routing speed matters more than map beauty: a computer that recalculates in seconds, on the device, after a missed turn in the rain earns its place; one that thinks for half a minute at every wrong junction teaches you to ignore it. Climb profiles are the second divider — knowing the gradient profile of the climb you are on, and how much of it is left, changes pacing more than any power number for riders who do not race. The third is the unglamorous one: what the screen does at hour six, in low sun, with wet gloves. Touchscreens divide reviewers precisely here, which is why the button-versus-touch argument in the comparisons never settles — it is a climate argument disguised as an interface one.
 
