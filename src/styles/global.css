@@ -64,6 +64,11 @@ h2 { font-size: 24px; margin-top: 36px; }
 .card h3 { margin: 0; font-size: 19px; }
 .card h3 a { color: var(--ink); text-decoration: none; }
 .card h3 a:hover { text-decoration: underline; }
+/* Hero image on article pages, and thumbnails on homepage cards. */
+.hero-img { margin: 4px 0 8px; }
+.hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.card-thumb { display: block; margin: -18px -18px 0; border-radius: 10px 10px 0 0; overflow: hidden; }
+.card-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .meta, .eyebrow { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .card p { margin: 0; font-size: 15px; }
 .badge {
