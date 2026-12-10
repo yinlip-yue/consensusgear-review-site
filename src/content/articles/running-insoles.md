@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "Emily Carter"
 date: 2026-09-28T14:44
 sourcesCount: 3
+heroImage: "/images/insoles.jpg"
+heroAlt: "Runner sliding a blue aftermarket insole into a white running shoe"
 ---
 
 The stock insole in your running shoe is a sock with delusions of grandeur. For runners whose heels hurt most on the first steps of the morning, we read the podiatrist-guided plantar fasciitis lists and the runner-tested insole roundups together — they converge on the same shortlist, and on the same warning about what an insole cannot do.
