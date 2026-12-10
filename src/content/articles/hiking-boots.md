@@ -22,9 +22,13 @@ The stability and long-haul slot is held by the Salomon X Ultra 5 Mid GTX: RunRe
 
 Long-distance testers warn in unison: light boots generally die younger than traditional leather boots — mesh uppers and foam midsoles surrender first at high mileage — and ankle support exists but should not be mythologised; what truly prevents sprains is strength and attention, with the boot cuff as an assistant. Above roughly 15 kg of load, or on routes of scree and off-trail ground, the reviewers' advice collectively swings back to stiffer traditional boots. Light boots own maintained trails and light loads — which is more than eighty percent of hiking.
 
+![Hiker tying boot laces while sitting on a rock in the forest](/images/hiking-boots-2.jpg)
+
 Breaking in is the ritual this category has half-abolished, and the testers are precise about which half. Modern light boots need no weeks of suffering — the synthetic uppers and foam midsoles are ready early — but they do need a shakedown: a short hike that reveals the one seam your foot disagrees with, while there is still time to change socks, lacing or size. The lacing point is underrated in these reviews: a heel-lock loop on the flat can end the toe-bang that descents otherwise guarantee, and several "bad boot" verdicts in owner reports read, on inspection, like bad lacing in a good boot.
 
 > A gram on your feet is worth five on your back — do that maths and the light-boot boom explains itself.
+
+![Hiking boots resting beside a campfire at the end of a day on the trail](/images/hiking-boots-3.jpg)
 
 By scenario: day hikes and light loads — Moab Speed 2. Sensitive soles wanting cushion — Hoka Anacapa 2. Multi-day loads and stability — Salomon X Ultra 5. Wide feet — Altra. And try boots on carrying your trip's real load for ten minutes: a hiking boot's fit is never judged standing still.
 
