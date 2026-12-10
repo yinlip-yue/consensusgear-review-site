@@ -48,7 +48,7 @@ Timing is the second technique variable. The testing consensus puts the gun in t
 
 Battery and attachments, briefly, because they decide ownership more than flagship numbers do. A gun that lives in a gym bag needs a case that keeps the heads together and a battery that survives being forgotten; a gun that lives at home needs a head soft enough for calves and a shape that reaches the shoulder blades without a partner. The attachments included in the box cover nearly everyone's real use — the exotic heads in marketing photos are the ones still in the drawer a year later.
 
-![Comparison table of massage guns by scenario, with amplitude, stall force, price and best use](/images/massage-guns-4.jpg)
+<div class="img-scroll"><img src="/images/massage-guns-4.jpg" alt="Comparison table of massage guns by scenario, with amplitude, stall force, price and best use"></div>
 
 So the conclusion returns to scenario, as it should. Everyday relaxation: Prime. Quiet: Hypervolt 2 Pro. Heavy hands: the Pro line. Tight wallet: Ekrin. Constant travel: the minis. Decide when, where and on which muscle you will actually use it — those three answers point at the right gun more reliably than any spec sheet.
 
