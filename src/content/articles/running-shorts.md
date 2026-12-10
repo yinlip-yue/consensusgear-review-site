@@ -32,7 +32,7 @@ The comparisons treat inseam as a use-case dial rather than a fashion one. Three
 
 Two closing practicalities the comparisons repeat. Care first: the liner's elastic is the product, and heat is its enemy — wash cool, skip the dryer, and treat a liner that has gone baggy as a retired anti-chafe device whatever the outer short still looks like, because a loose liner is just fabric that moves, and moving fabric is the original problem. Second, the honest limit: a 2-in-1 short manages friction at the inner thigh, but the reviews are clear that persistent chafing has other addresses — a waistband seam, a liner leg band that has lost its grip and rides up, skin-on-skin contact above the liner's coverage on very long runs. The diagnostic the testers use is location: chafe inside the liner's map is a fit problem, solved with size or style; chafe outside it is a coverage problem, solved by a longer liner — not by a different brand of the same length.
 
-![Comparison table of running short inseam lengths](/images/running-shorts-4.jpg)
+<div class="img-scroll"><img src="/images/running-shorts-4.jpg" alt="Comparison table of running short inseam lengths"></div>
 
 By scenario: long runs with phone and fuel — Janji or a belt-style short. Everyday value — Brooks Dash. Speed work and racing — a light 5-inch. Budget — BALEAF and start running. Final fitting-room rule: ten high-knees in place; if the liner rides up, it is out.
 
