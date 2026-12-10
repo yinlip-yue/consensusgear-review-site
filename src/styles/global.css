@@ -84,6 +84,16 @@ h2 { font-size: 24px; margin-top: 36px; }
 .article-body table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 15px; }
 .article-body th, .article-body td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .article-body th { background: #f4f1ec; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; }
+/* Body images must never overflow the viewport (mobile fix, 2026-12-10):
+   without this, a wide image (e.g. a 1400px comparison table) forces
+   the whole page wider than the phone screen, cutting the table off
+   and squeezing the text into a narrow column. */
+.article-body img { max-width: 100%; height: auto; }
+/* Wide comparison-table images stay readable on small screens: the
+   wrapper scrolls horizontally instead of shrinking the table text
+   to unreadable size. */
+.article-body .img-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.article-body .img-scroll img { max-width: none; }
 .method-box {
   border: 1px solid var(--line);
   border-left: 4px solid var(--accent);
