@@ -6,6 +6,8 @@ type: "scenario-ranking"
 author: "David Coleman"
 date: 2026-10-19T14:27
 sourcesCount: 3
+heroImage: "/images/hr-strap.jpg"
+heroAlt: "Athlete wearing a heart-rate chest strap during training"
 ---
 
 Every watch review says wrist heart rate is “accurate enough now”, then the interval data gives it away: optical sensors lag sudden intensity changes and drift badly when winter constricts blood vessels. A chest strap reads the heart's electrical signal, which is why watches have not killed it. Reading the strap comparisons side by side, the buying logic is surprisingly simple: accuracy is not the first question — ecosystem is.
