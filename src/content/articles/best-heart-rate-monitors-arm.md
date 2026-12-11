@@ -66,14 +66,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [REI — The 6 Best Heart Rate Monitors of 2026: Tested](https://www.rei.com/learn/expert-advice/best-heart-rate-monitors.html) (www.rei.com), 2025-12-16 — Date is the page's last update per search metadata (360 days before 2026-12-11).
-2. [Wareable — Polar Verity Sense vs COROS HRM: What are the main differences?](https://www.wareable.com/fitness-trackers/polar-verity-sense-vs-coros-hrm) (www.wareable.com), 2026-08-25 — Date is the page's last update per search metadata (108 days before 2026-12-11).
-3. [TechRadar — The best heart rate monitors 2025](https://www.techradar.com/best/best-heart-rate-monitor) (www.techradar.com), 2026-04-17 — Date is the page's last update per search metadata (238 days before 2026-12-11).
-4. [Garage Gym Reviews — Expert-Tested: Best Heart Rate Monitors (2026)](https://www.garagegymreviews.com/best-heart-rate-monitors) (www.garagegymreviews.com), 2026-11-13 — Date is the page's last update per search metadata (28 days before 2026-12-11).
-5. [FitGearHQ — Polar Verity Sense Review (2026): Honest Verdict On This Armband](https://fitgearhq.com/polar-verity-sense-review/) (fitgearhq.com), 2026-11-27 — Date is the page's last update per search metadata (14 days before 2026-12-11).
-6. [MacMyths — Best Arm Heart Rate Monitors 2026: Polar, COROS, Wahoo and More](https://macmyths.com/best-arm-heart-rate-monitors-in-2026-five-armbands-compared/) (macmyths.com), 2026-10-26 — Date is the page's last update per search metadata (46 days before 2026-12-11).
-7. [PCNMobile — Best Arm Heart-Rate Monitors 2026: Polar, COROS, Wahoo and More](https://pcnmobile.com/which-arm-heart-rate-monitor-fits-your-training-and-budget/) (pcnmobile.com), 2026-10-26 — Date is the page's last update per search metadata (46 days before 2026-12-11).
-8. [ProductGist — The Best Heart Rate Monitors](https://productgist.com/g/heart-rate-monitors-sports-outdoors) (productgist.com), 2026-11-27 — Date is the page's last update per search metadata (14 days before 2026-12-11).
+1. [REI — The 6 Best Heart Rate Monitors of 2026: Tested](https://www.rei.com/learn/expert-advice/best-heart-rate-monitors.html) (www.rei.com). Updated 2025-12-16.
+2. [Wareable — Polar Verity Sense vs COROS HRM: What are the main differences?](https://www.wareable.com/fitness-trackers/polar-verity-sense-vs-coros-hrm) (www.wareable.com). Updated 2026-08-25.
+3. [TechRadar — The best heart rate monitors 2025](https://www.techradar.com/best/best-heart-rate-monitor) (www.techradar.com). Updated 2026-04-17.
+4. [Garage Gym Reviews — Expert-Tested: Best Heart Rate Monitors (2026)](https://www.garagegymreviews.com/best-heart-rate-monitors) (www.garagegymreviews.com). Updated 2026-11-13.
+5. [FitGearHQ — Polar Verity Sense Review (2026): Honest Verdict On This Armband](https://fitgearhq.com/polar-verity-sense-review/) (fitgearhq.com). Updated 2026-11-27.
+6. [MacMyths — Best Arm Heart Rate Monitors 2026: Polar, COROS, Wahoo and More](https://macmyths.com/best-arm-heart-rate-monitors-in-2026-five-armbands-compared/) (macmyths.com). Updated 2026-10-26.
+7. [PCNMobile — Best Arm Heart-Rate Monitors 2026: Polar, COROS, Wahoo and More](https://pcnmobile.com/which-arm-heart-rate-monitor-fits-your-training-and-budget/) (pcnmobile.com). Updated 2026-10-26.
+8. [ProductGist — The Best Heart Rate Monitors](https://productgist.com/g/heart-rate-monitors-sports-outdoors) (productgist.com). Updated 2026-11-27.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
