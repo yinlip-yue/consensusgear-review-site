@@ -1,6 +1,6 @@
 ---
 title: "COROS Vertix 4: A Brilliant Expedition Watch With a Price Problem"
-description: "COROS's new flagship expedition watch brings a 3,500-nit AMOLED display, free satellite maps, a flashlight and 48-hour GPS to a lighter, thinner case. Seven published sources say it is the best Vertix ever — and that $799 is a hard sell next to a $749 Garmin Fenix 8 and a $599 Suunto Vertical 2."
+description: "COROS's best Vertix ever packs a 3,500-nit AMOLED display, free satellite maps and 48-hour GPS — but at $799 it faces a $749 Garmin and a $599 Suunto."
 category: "tech"
 type: "new-product-intro"
 author: "David Coleman"
