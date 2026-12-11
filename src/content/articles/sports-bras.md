@@ -1,6 +1,6 @@
 ---
 title: "Best Sports Bras for Running"
-description: "The running bra is among the highest-return items in all of sports apparel, for a plain reason: most people buy it by clothing size when it should be…"
+description: "Most buy a running bra by clothing size when it should be bra size. Split the support routes first — compression or encapsulation — then look at brands."
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
