@@ -1,6 +1,6 @@
 ---
 title: "Best Compression Tights for Running, by Scenario"
-description: "Compression tights are among the most over-marketed and most lab-drenched categories in sport. Yet read the in-depth tests and the evidence roundups side…"
+description: "Over-marketed and lab-tested to death, compression tights won't make you faster — but they may keep your legs feeling present late in a long run."
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"
@@ -24,7 +24,7 @@ The evidence layer needs its own paragraph. The research consensus, as TypeATrai
 
 Long runs and marathon training are where tights stand firmest: MCS-style tights from 2XU wrap the quads and hamstrings with targeted panels, and the long-test praise concentrates there. Race day deserves caution — the lightness and ventilation of racing shorts are things a full tight cannot offer, unless it is cold or you have already validated the tights in training. Recovery is a different use again: wearing them for low-intensity pottering is why many owners buy a second pair. And winter is a bonus: a compression tight is also a thermal layer, and in northern winters it regularly does both jobs.
 
-![Runner resting on the track after a long run](/images/compression-tights-3.jpg)
+![Runner stretching a leg in dark compression tights in the park](/images/compression-tights-stretch.jpg)
 
 Care and rotation deserve a paragraph of their own, because compression fabrics age differently from ordinary tights. The graduated pressure lives in the elastane, and heat is its enemy: the long-term reviewers who report tights "going loose" almost always turn out to be tumble-drying them. Washed cool and dried flat, the pairs in these long tests hold their squeeze for seasons; cooked in a dryer, the same pair becomes an expensive pair of ordinary leggings within months. Owners who train in them several times a week also converge on two pairs in rotation — partly for laundry, partly because a rested fabric, like a rested foam midsole, comes back closer to its first-day self.
 
