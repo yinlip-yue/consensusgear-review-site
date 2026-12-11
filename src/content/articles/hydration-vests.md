@@ -1,6 +1,6 @@
 ---
 title: "Best Hydration Vests for Long Runs"
-description: "A hydration vest is the one piece of trail kit you should never “size up and grow into”: too big bounces, too small won't carry. Capacity maps strictly…"
+description: "Never size up and grow into a hydration vest: too big bounces, too small won't carry. Capacity maps to distance — your longest run decides your vest."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
