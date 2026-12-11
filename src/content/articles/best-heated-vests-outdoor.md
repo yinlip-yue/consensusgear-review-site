@@ -64,14 +64,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Outdoor Life — We Tested the Best Heated Vests of 2025](https://www.outdoorlife.com/gear/best-heated-vests-2025/) (www.outdoorlife.com), 2025-11-27 — Published Nov 27, 2025 per the article page.
-2. [Bob Vila — The Best Heated Vests of 2026, Tested and Reviewed](https://www.bobvila.com/reviews/best-heated-vests/) (www.bobvila.com), 2026-11-20 — Date is the page's last update per search metadata (21 days before 2026-12-11).
-3. [Field & Stream — Best Heated Vests of 2026, Tested](https://fieldandstream.com/outdoor-gear/hunting-gear/hunting-apparel-accessories/best-heated-vests) (fieldandstream.com), 2026-11-20 — Date is the page's last update per search metadata (21 days before 2026-12-11).
-4. [New England Gear Guide — Best Heated Vests](https://newenglandgearguide.com/gear/best-heated-vests/) (newenglandgearguide.com), 2026-09-28 — Date is the page's last update per search metadata (74 days before 2026-12-11).
-5. [VoyageHacks — Best Heated Vests, Jackets and Hand Warmers for Travel](https://voyagehacks.com/en/travel-gear/best-heated-vests-and-hand-warmers-for-travel/) (voyagehacks.com), 2026-10-30 — Date is the page's last update per search metadata (42 days before 2026-12-11).
-6. [Voralist — Best Heated Vests (2026): 7 Picks Owners Actually Recommend](https://voralist.com/best-heated-vest/) (voralist.com), 2026-11-27 — Date is the page's last update per search metadata (14 days before 2026-12-11).
-7. [Spearhead Spade — Best Heated Vest 2026: 7 Picks, Plus the Best Heated Jacket](https://spearheadspade.com/blogs/garden-guides/best-heated-vest) (spearheadspade.com), 2026-12-01 — Date is the page's last update per search metadata (10 days before 2026-12-11).
-8. [Home Office World — These 6 Best Heated Vests That Actually Keep You Warm All Day in Freezing Weather](https://homeofficeworld.com/best-heated-vest/) (homeofficeworld.com), 2026-11-28 — Date is the page's last update per search metadata (13 days before 2026-12-11).
+1. [Outdoor Life — We Tested the Best Heated Vests of 2025](https://www.outdoorlife.com/gear/best-heated-vests-2025/) (www.outdoorlife.com). Published 2025-11-27.
+2. [Bob Vila — The Best Heated Vests of 2026, Tested and Reviewed](https://www.bobvila.com/reviews/best-heated-vests/) (www.bobvila.com). Updated 2026-11-20.
+3. [Field & Stream — Best Heated Vests of 2026, Tested](https://fieldandstream.com/outdoor-gear/hunting-gear/hunting-apparel-accessories/best-heated-vests) (fieldandstream.com). Updated 2026-11-20.
+4. [New England Gear Guide — Best Heated Vests](https://newenglandgearguide.com/gear/best-heated-vests/) (newenglandgearguide.com). Updated 2026-09-28.
+5. [VoyageHacks — Best Heated Vests, Jackets and Hand Warmers for Travel](https://voyagehacks.com/en/travel-gear/best-heated-vests-and-hand-warmers-for-travel/) (voyagehacks.com). Updated 2026-10-30.
+6. [Voralist — Best Heated Vests (2026): 7 Picks Owners Actually Recommend](https://voralist.com/best-heated-vest/) (voralist.com). Updated 2026-11-27.
+7. [Spearhead Spade — Best Heated Vest 2026: 7 Picks, Plus the Best Heated Jacket](https://spearheadspade.com/blogs/garden-guides/best-heated-vest) (spearheadspade.com). Updated 2026-12-01.
+8. [Home Office World — These 6 Best Heated Vests That Actually Keep You Warm All Day in Freezing Weather](https://homeofficeworld.com/best-heated-vest/) (homeofficeworld.com). Updated 2026-11-28.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
