@@ -1,6 +1,6 @@
 ---
 title: "Best Heated Gloves for Skiing and Winter, by Scenario"
-description: "Cold hands end more ski days than tired legs do. Heated gloves promise to fix that with a battery — which makes them a runtime problem first and a glove…"
+description: "Cold hands end more ski days than tired legs. Heated gloves fix that with a battery — which makes them a runtime problem first and a glove problem second."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Laura Bennett"
@@ -24,11 +24,11 @@ Value hunters get a consistent second answer: WASOTO. Paddle Round The Pier make
 
 Every runtime figure in this category is a low-heat figure. The lists' own spec tables show the pattern: heat levels roughly spanning 40 to 65 degrees Celsius, with the longest hours available only at the bottom of that range. A glove promising ten-plus hours will not give you ten hours on high on a lift in a storm. Size your expectation by your coldest hour, not your average one — and note OutdoorShell's premium tier for those who ski in genuinely harsh alpine weather: Outdoor Research's Lucent and Hestra's Power Heater, at professional prices, with heating targeted at fingers and the back of the hand. ORORO's 3-in-1 system, flagged by Paddle Round The Pier as the most versatile entry, answers a different problem: one heated liner, shells swapped for the weather.
 
-![Skier riding a chairlift through a snowy pine forest](/images/heated-gloves-3.jpg)
+![Snowboarder adjusting grey ski gloves in bright winter daylight](/images/heated-gloves-adjusting.jpg)
 
 One scenario splits the category in a way the spec tables hide: resort skiing versus touring are different sports for a battery. A resort skier rides lifts — long, still, wind-exposed sits between short efforts — which is the heated glove's hardest pattern and its best advertisement. A touring skier generates heat on the climb and mostly needs the battery for the descent and the transitions, so a mid-range glove with a swappable battery can outperform a flagship sealed unit across a full day. Match the glove to where your cold actually happens: on the chair, or at the top.
 
-![Lone skier climbing a snow-covered slope among pine trees](/images/heated-gloves-4.jpg)
+![Close-up of a black winter glove dusted with snowflakes](/images/heated-gloves-snowflake.jpg)
 
 > Buy for the coldest hour of your coldest day; the runtime on the box describes the mildest one.
 
