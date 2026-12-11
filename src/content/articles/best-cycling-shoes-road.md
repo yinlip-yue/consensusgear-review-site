@@ -61,14 +61,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [BikeRadar — Best cycling shoes 2026: 20 top-rated road cycling shoes](https://www.bikeradar.com/advice/buyers-guides/best-road-cycling-shoes) (www.bikeradar.com), 2026-11-25 — Date is the page's last update per search metadata (editor's note: list updated 25 November 2026).
-2. [Cycling Weekly — Best cycling shoes 2026: Our experts' top shoes for the road](https://www.cyclingweekly.com/group-tests/cycling-shoes-buyers-guide-151544) (www.cyclingweekly.com), 2026-09-30 — Date is the page's last update per search metadata (72 days before 2026-12-11).
+1. [BikeRadar — Best cycling shoes 2026: 20 top-rated road cycling shoes](https://www.bikeradar.com/advice/buyers-guides/best-road-cycling-shoes) (www.bikeradar.com). Updated 2026-11-25.
+2. [Cycling Weekly — Best cycling shoes 2026: Our experts' top shoes for the road](https://www.cyclingweekly.com/group-tests/cycling-shoes-buyers-guide-151544) (www.cyclingweekly.com). Updated 2026-09-30.
 3. [Cyclingnews — Best cycling shoes 2026: The foundation of every great ride](https://www.cyclingnews.com/features/best-cycling-shoes/) (www.cyclingnews.com), 2026-02-09
 4. [Cycling Archives — Best Cycling Shoes 2026: Top 10 Road Cycling Shoes Tested](https://cyclingarchives.com/best-cycling-shoes-2026-definitive-top-10-road-cycling-shoe-test/) (cyclingarchives.com), 2026-05-10
-5. [ROUVY — Best Cycling Shoes 2026: Road, Gravel & Indoor](https://rouvy.com/blog/best-cycling-shoes) (rouvy.com), 2026-08-12 — Date is the page's last update per search metadata (121 days before 2026-12-11).
-6. [Garage Gym Reviews — 6 Best Cycling Shoes To Improve Your Ride (2026)](https://www.garagegymreviews.com/best-cycling-shoes) (www.garagegymreviews.com), 2026-05-08 — Date is the page's last update per search metadata (217 days before 2026-12-11).
-7. [CyclistStyle — Best Cycling Shoes 2026: Road, MTB & Gravel Picks Compared](https://cycliststyle.com/best-cycling-shoes-2026/) (cycliststyle.com), 2026-11-13 — Date is the page's last update per search metadata (28 days before 2026-12-11).
-8. [Gravel Pursuit — Best Road Bike Shoes of 2026](https://www.gravelpursuit.com/best-road-bike-shoes/) (www.gravelpursuit.com), 2026-10-17 — Date is the page's last update per search metadata (55 days before 2026-12-11).
+5. [ROUVY — Best Cycling Shoes 2026: Road, Gravel & Indoor](https://rouvy.com/blog/best-cycling-shoes) (rouvy.com). Updated 2026-08-12.
+6. [Garage Gym Reviews — 6 Best Cycling Shoes To Improve Your Ride (2026)](https://www.garagegymreviews.com/best-cycling-shoes) (www.garagegymreviews.com). Updated 2026-05-08.
+7. [CyclistStyle — Best Cycling Shoes 2026: Road, MTB & Gravel Picks Compared](https://cycliststyle.com/best-cycling-shoes-2026/) (cycliststyle.com). Updated 2026-11-13.
+8. [Gravel Pursuit — Best Road Bike Shoes of 2026](https://www.gravelpursuit.com/best-road-bike-shoes/) (www.gravelpursuit.com). Updated 2026-10-17.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
