@@ -69,14 +69,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Jotapas — Best Sunscreen for Athletes in 2026 - Sweat-Proof Protection](https://www.jotapas.com/best-sunscreen-for-athletes/) (www.jotapas.com), 2026-04-03 — Date is the page's last update per search metadata (252 days before 2026-12-11).
-2. [The Girl That Runs — 15 Best Athletic Sunscreens for Runners: Stay Protected While You Run](https://thegirlthatruns.com/vetted/best-athletic-sunscreen-for-runners/) (thegirlthatruns.com), 2026-11-08 — Date is the page's last update per search metadata (33 days before 2026-12-11).
-3. [Nature-Passion — 8 Best Sunscreens for Hikers and Outdoor Athletes in 2025: Tested and Reviewed](https://nature-passion.com/article/8-best-sunscreens-for-hikers-and-outdoor-athletes-in-2025-1768188435) (nature-passion.com), 2025-04-17 — Date is the page's last update per search metadata (603 days before 2026-12-11).
-4. [FurAndSilk — Best Waterproof & Sport Sunscreens 2026: 20 Athlete-Approved Picks That Actually Stay Put](https://www.furandsilk.com/beauty/best-waterproof-sport-sunscreens) (www.furandsilk.com), 2026-07-24 — Date is the page's last update per search metadata (140 days before 2026-12-11).
-5. [BodyMuscleMatters — Best Sunscreen for Outdoor Exercise: 10 Picks](https://bodymusclematters.com/what-spf-sunscreen-should-i-use-to-exercise-outside/) (bodymusclematters.com), 2026-11-04 — Date is the page's last update per search metadata (37 days before 2026-12-11).
-6. [Runner's World UK — After the best sunscreen for sport? 15 that passed my meticulous sweat tests](https://read.runnersworld.co.uk/2024/08/07/e078a2455b5852c4daec85810404077cc16bda74/content.html) (read.runnersworld.co.uk), 2026-02-19 — Date is the page's last update per search metadata (295 days before 2026-12-11).
-7. [TrailAndKale — Best Sunscreen For Runners in 2026](https://trailandkale.com/best-sunscreen-for-runners/) (trailandkale.com), 2026-05-01 — Date is the page's last update per search metadata (224 days before 2026-12-11).
-8. [GoodGoshBeauty — 9 Best Sunscreens For Runners in 2026](https://goodgoshbeauty.net/best-sunscreens-for-runners/) (goodgoshbeauty.net), 2026-11-01 — Date is the page's last update per search metadata (40 days before 2026-12-11).
+1. [Jotapas — Best Sunscreen for Athletes in 2026 - Sweat-Proof Protection](https://www.jotapas.com/best-sunscreen-for-athletes/) (www.jotapas.com). Updated 2026-04-03.
+2. [The Girl That Runs — 15 Best Athletic Sunscreens for Runners: Stay Protected While You Run](https://thegirlthatruns.com/vetted/best-athletic-sunscreen-for-runners/) (thegirlthatruns.com). Updated 2026-11-08.
+3. [Nature-Passion — 8 Best Sunscreens for Hikers and Outdoor Athletes in 2025: Tested and Reviewed](https://nature-passion.com/article/8-best-sunscreens-for-hikers-and-outdoor-athletes-in-2025-1768188435) (nature-passion.com). Updated 2025-04-17.
+4. [FurAndSilk — Best Waterproof & Sport Sunscreens 2026: 20 Athlete-Approved Picks That Actually Stay Put](https://www.furandsilk.com/beauty/best-waterproof-sport-sunscreens) (www.furandsilk.com). Updated 2026-07-24.
+5. [BodyMuscleMatters — Best Sunscreen for Outdoor Exercise: 10 Picks](https://bodymusclematters.com/what-spf-sunscreen-should-i-use-to-exercise-outside/) (bodymusclematters.com). Updated 2026-11-04.
+6. [Runner's World UK — After the best sunscreen for sport? 15 that passed my meticulous sweat tests](https://read.runnersworld.co.uk/2024/08/07/e078a2455b5852c4daec85810404077cc16bda74/content.html) (read.runnersworld.co.uk). Updated 2026-02-19.
+7. [TrailAndKale — Best Sunscreen For Runners in 2026](https://trailandkale.com/best-sunscreen-for-runners/) (trailandkale.com). Updated 2026-05-01.
+8. [GoodGoshBeauty — 9 Best Sunscreens For Runners in 2026](https://goodgoshbeauty.net/best-sunscreens-for-runners/) (goodgoshbeauty.net). Updated 2026-11-01.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
