@@ -64,13 +64,13 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 Sources consulted:
 
 1. [Sports Medicine Open (PMC) — Strategic Application of Post-exercise Cold-Water Immersion to Enhance Performance Recovery and Adaptation: An Umbrella Review of 15 Published Systematic Reviews with Meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC13627639/) (pmc.ncbi.nlm.nih.gov), 2026-09-30
-2. [CureMed — Cold Plunge: Does It Work? Benefits and Risks](https://www.curemed.com/articles/cold-plunge) (www.curemed.com), 2026-12-09 — Date is the page's last update per search metadata (2 days before 2026-12-11).
-3. [TEMP Symposium — Cold-water immersion](https://tempsymposium.org/newsletter/cold-water-immersion) (tempsymposium.org), 2026-12-08 — Date is the page's last update per search metadata (3 days before 2026-12-11).
-4. [MedicalXpress — Cold hard facts: When ice baths help... and when they hurt](https://medicalxpress.com/news/2026-11-cold-hard-facts-ice.html) (medicalxpress.com), 2026-11-18 — Date is the page's last update per search metadata (23 days before 2026-12-11).
-5. [Garage Gym Reviews — Best Cold Plunge Tubs (2026): Personally Tested](https://www.garagegymreviews.com/best-cold-plunge-tub) (www.garagegymreviews.com), 2026-12-03 — Date is the page's last update per search metadata (8 days before 2026-12-11).
-6. [BarBend — Best Cold Plunges (2026)](https://barbend.com/best-cold-plunges/) (barbend.com), 2026-11-11 — Date is the page's last update per search metadata (30 days before 2026-12-11).
-7. [Men's Fitness — 10 Best Ice Baths and Cold Plunge Tubs of 2026, Tested](https://www.mensfitness.com/gear/best-cold-plunge-tubs-reviewed) (www.mensfitness.com), 2026-04-23 — Date is the page's last update per search metadata (232 days before 2026-12-11).
-8. [Cold Plunge Lab — Best Cold Plunge Tubs in 2026: Tested at Home](https://coldplungelab.us/best-cold-plunge-tubs/) (coldplungelab.us), 2026-03-12 — Date is the page's last update per search metadata (274 days before 2026-12-11).
+2. [CureMed — Cold Plunge: Does It Work? Benefits and Risks](https://www.curemed.com/articles/cold-plunge) (www.curemed.com). Updated 2026-12-09.
+3. [TEMP Symposium — Cold-water immersion](https://tempsymposium.org/newsletter/cold-water-immersion) (tempsymposium.org). Updated 2026-12-08.
+4. [MedicalXpress — Cold hard facts: When ice baths help... and when they hurt](https://medicalxpress.com/news/2026-11-cold-hard-facts-ice.html) (medicalxpress.com). Updated 2026-11-18.
+5. [Garage Gym Reviews — Best Cold Plunge Tubs (2026): Personally Tested](https://www.garagegymreviews.com/best-cold-plunge-tub) (www.garagegymreviews.com). Updated 2026-12-03.
+6. [BarBend — Best Cold Plunges (2026)](https://barbend.com/best-cold-plunges/) (barbend.com). Updated 2026-11-11.
+7. [Men's Fitness — 10 Best Ice Baths and Cold Plunge Tubs of 2026, Tested](https://www.mensfitness.com/gear/best-cold-plunge-tubs-reviewed) (www.mensfitness.com). Updated 2026-04-23.
+8. [Cold Plunge Lab — Best Cold Plunge Tubs in 2026: Tested at Home](https://coldplungelab.us/best-cold-plunge-tubs/) (coldplungelab.us). Updated 2026-03-12.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
