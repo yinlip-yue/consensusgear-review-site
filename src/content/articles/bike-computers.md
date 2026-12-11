@@ -1,6 +1,6 @@
 ---
 title: "Best GPS Bike Computers: Garmin Edge vs Wahoo vs Hammerhead"
-description: "A bike computer purchase is really an ecosystem purchase. Garmin sells depth, Wahoo sells calm, Hammerhead sells the screen — and COROS has quietly taken…"
+description: "A bike computer is really an ecosystem purchase: Garmin sells depth, Wahoo sells calm, Hammerhead sells the screen — and COROS owns battery life."
 category: "tech"
 type: "comparison"
 author: "Ryan Cooper"
