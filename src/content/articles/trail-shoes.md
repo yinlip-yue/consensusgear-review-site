@@ -1,6 +1,6 @@
 ---
 title: "Best Trail Running Shoes, by Terrain"
-description: "Trail shoe reviews confuse people because the same shoe can be brilliant on dry dirt and a skating rink in wet mud. The shoe is not the variable — the…"
+description: "The same trail shoe can be brilliant on dry dirt and a skating rink in wet mud. The terrain is the variable — so this guide sorts shoes by ground type."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Michael Turner"
