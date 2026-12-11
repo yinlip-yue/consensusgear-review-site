@@ -61,13 +61,13 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [BikeRumor — The Best Road Bike Helmets of 2026](https://bikerumor.com/best-road-bike-helmets/) (bikerumor.com), 2026-05-05 — Date is the page's last update per search metadata (220 days before 2026-12-11).
-2. [Cycling Weekly — Best road bike helmets 2026: 9 expert-rated and tested](https://www.cyclingweekly.com/group-tests/best-road-bike-helmets-buyers-guide-146500) (www.cyclingweekly.com), 2026-10-14 — Date is the page's last update per search metadata (58 days before 2026-12-11).
-3. [BikeRadar — Best road bike helmets 2026, from entry-level to high-end](https://www.bikeradar.com/advice/buyers-guides/best-road-bike-helmets) (www.bikeradar.com), 2026-12-07 — Date is the page's last update per search metadata (editor's note: list updated 7 December 2026).
-4. [Cyclingnews — Best road bike helmets 2026](https://www.cyclingnews.com/features/best-road-bike-helmets/) (www.cyclingnews.com), 2026-08-19 — Date is the page's last update per search metadata (114 days before 2026-12-11).
-5. [220 Triathlon — What are the best road bike helmets in 2026? I tested nine to find out](https://www.220triathlon.com/gear/bike/helmets/best-road-bike-helmets-for-triathlon) (www.220triathlon.com), 2026-09-30 — Date is the page's last update per search metadata (72 days before 2026-12-11).
-6. [Treeline Review — Best Road Bike Helmets](https://www.treelinereview.com/gearreviews/best-road-bike-helmets) (www.treelinereview.com), 2026-10-21 — Date is the page's last update per search metadata (51 days before 2026-12-11).
-7. [CyclistStyle — Best Cycling Helmets 2026: Road, MTB & Budget Picks Compared](https://cycliststyle.com/best-cycling-helmets-2026/) (cycliststyle.com), 2026-11-13 — Date is the page's last update per search metadata (28 days before 2026-12-11).
+1. [BikeRumor — The Best Road Bike Helmets of 2026](https://bikerumor.com/best-road-bike-helmets/) (bikerumor.com). Updated 2026-05-05.
+2. [Cycling Weekly — Best road bike helmets 2026: 9 expert-rated and tested](https://www.cyclingweekly.com/group-tests/best-road-bike-helmets-buyers-guide-146500) (www.cyclingweekly.com). Updated 2026-10-14.
+3. [BikeRadar — Best road bike helmets 2026, from entry-level to high-end](https://www.bikeradar.com/advice/buyers-guides/best-road-bike-helmets) (www.bikeradar.com). Updated 2026-12-07.
+4. [Cyclingnews — Best road bike helmets 2026](https://www.cyclingnews.com/features/best-road-bike-helmets/) (www.cyclingnews.com). Updated 2026-08-19.
+5. [220 Triathlon — What are the best road bike helmets in 2026? I tested nine to find out](https://www.220triathlon.com/gear/bike/helmets/best-road-bike-helmets-for-triathlon) (www.220triathlon.com). Updated 2026-09-30.
+6. [Treeline Review — Best Road Bike Helmets](https://www.treelinereview.com/gearreviews/best-road-bike-helmets) (www.treelinereview.com). Updated 2026-10-21.
+7. [CyclistStyle — Best Cycling Helmets 2026: Road, MTB & Budget Picks Compared](https://cycliststyle.com/best-cycling-helmets-2026/) (cycliststyle.com). Updated 2026-11-13.
 8. [Aquamarine Power — 12 Best Bike Helmets for Road Cycling (October 2026)](https://www.aquamarinepower.com/best-bike-helmets-for-road-cycling/) (www.aquamarinepower.com), 2026-10-01
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
