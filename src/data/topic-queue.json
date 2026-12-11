@@ -61,10 +61,10 @@
           "notes": "Sensor/feedback claims must be traced to a review or a paper. Do not repeat a brand's sensor-accuracy claim as a fact. Primary keyword: \"smart knee brace vs traditional knee brace\".",
           "slug": "smart-knee-brace-vs-traditional-brace",
           "sourcesTarget": 8,
-          "status": "published",
+          "status": "deleted",
           "title": "Smart Knee Braces vs Traditional Braces: What the Reviews Say",
           "type": "comparison",
-          "publishedDate": "2026-12-10"
+          "deletedReason": "Yin 2026-12-11: knee brace / smart protective gear / exoskeleton content removed from the review site; these directions are reserved for his other uses."
         }
       ]
     },
