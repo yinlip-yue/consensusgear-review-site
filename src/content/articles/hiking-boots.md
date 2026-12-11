@@ -1,6 +1,6 @@
 ---
 title: "Best Lightweight Hiking Boots"
-description: "“Hiking boots must be stiff and high-cut” is being overturned by the whole category. Today's lightweight boots look like running shoes, feel like running…"
+description: "Lightweight boots now look and feel like running shoes and weigh half a traditional boot. They win day hikes and light loads; tradition keeps heavy loads."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
