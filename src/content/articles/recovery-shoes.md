@@ -1,6 +1,6 @@
 ---
 title: "Best Recovery Shoes and Slides After a Long Run"
-description: "The first thing almost everyone does after crossing a finish line is find somewhere to sit and take their shoes off. Feet up half a size, arches…"
+description: "Recovery shoes can't speed up physiological recovery — but they can cut the load and discomfort of the hours after a long run. Choose by scenario."
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
