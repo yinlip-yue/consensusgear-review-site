@@ -64,14 +64,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Tom's Guide — Best smart scales 2026: expert tested and rated](https://www.tomsguide.com/wellness/fitness/best-smart-scales) (www.tomsguide.com), 2026-10-20 — Date is the page's last update per search metadata (52 days before 2026-12-11).
-2. [TechRadar — Best smart scales: Top digital body composition scales](https://www.techradar.com/best/best-smart-scales&) (www.techradar.com), 2026-07-15 — Date is the page's last update per search metadata (149 days before 2026-12-11).
-3. [Gold Tested — The Best Smart Scales](https://www.goldtested.com/reviews/best-smart-scales/) (www.goldtested.com), 2026-02-04 — Date is the page's last update per search metadata (310 days before 2026-12-11).
+1. [Tom's Guide — Best smart scales 2026: expert tested and rated](https://www.tomsguide.com/wellness/fitness/best-smart-scales) (www.tomsguide.com). Updated 2026-10-20.
+2. [TechRadar — Best smart scales: Top digital body composition scales](https://www.techradar.com/best/best-smart-scales&) (www.techradar.com). Updated 2026-07-15.
+3. [Gold Tested — The Best Smart Scales](https://www.goldtested.com/reviews/best-smart-scales/) (www.goldtested.com). Updated 2026-02-04.
 4. [Evo.med — Best Smart Scales for Body Composition (2026)](https://evo.med/product-reviews/smart-scales/) (evo.med)
-5. [Health-Tech-Reviews — Best Smart Scales 2026: We Tested 12 Models](https://health-tech-reviews.com/best-smart-scales-2026/) (health-tech-reviews.com), 2026-12-03 — Date is the page's last update per search metadata (8 days before 2026-12-11).
-6. [HearSmart — 10 Best Smart Scales of 2026](https://hearsmart.org/best/best-smart-scales) (hearsmart.org), 2026-11-22 — Date is the page's last update per search metadata (19 days before 2026-12-11).
-7. [PCNMobile — Best Smart Scales for 2026: Withings, Garmin and Budget Picks](https://pcnmobile.com/the-best-smart-scales-for-2026/) (pcnmobile.com), 2026-10-01 — Date is the page's last update per search metadata (71 days before 2026-12-11).
-8. [Slopsheets — Best Smart Scales 2026: 18 Body-Composition Scales Compared](https://slopsheets.com/comparisons/smart-scales-compared) (slopsheets.com), 2026-10-14 — Date is the page's last update per search metadata (58 days before 2026-12-11).
+5. [Health-Tech-Reviews — Best Smart Scales 2026: We Tested 12 Models](https://health-tech-reviews.com/best-smart-scales-2026/) (health-tech-reviews.com). Updated 2026-12-03.
+6. [HearSmart — 10 Best Smart Scales of 2026](https://hearsmart.org/best/best-smart-scales) (hearsmart.org). Updated 2026-11-22.
+7. [PCNMobile — Best Smart Scales for 2026: Withings, Garmin and Budget Picks](https://pcnmobile.com/the-best-smart-scales-for-2026/) (pcnmobile.com). Updated 2026-10-01.
+8. [Slopsheets — Best Smart Scales 2026: 18 Body-Composition Scales Compared](https://slopsheets.com/comparisons/smart-scales-compared) (slopsheets.com). Updated 2026-10-14.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
