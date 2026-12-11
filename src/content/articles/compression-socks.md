@@ -1,6 +1,6 @@
 ---
 title: "Best Compression Socks for Running and Recovery"
-description: "Compression socks are the category where the evidence most needs reading in two parts: brands say they make you faster, laboratories say essentially no —…"
+description: "Brands say compression socks make you faster; labs say essentially no. Yet wearers report lighter legs. Verdict: comfort and recovery gear, not speed gear."
 category: "sport"
 type: "scenario-ranking"
 author: "Anna Weber"
@@ -18,7 +18,7 @@ For wearing while running, look at CEP. After testing ten pairs, Treeline Review
 
 For recovery, drop a grade. TypeATraining's evidence-first guide lays it out clearly: 15–20 mmHg everyday socks are the workhorses for recovery and long hours on your feet, and OS1st's Wellness line takes Treeline's best-recovery slot. The research consensus is that compression offers small-to-moderate help for post-exercise soreness and perceived recovery, and none for performance itself — a 2016 Sports Medicine review of everything from 400 m to the marathon found no significant effect. Buy with that knowledge and the purchase makes sense.
 
-![Runner pulling up a black athletic sock on his calf](/images/compression-socks-2.jpg)
+![Athlete pulling a tall athletic sock up over the calf](/images/compression-socks-tall.jpg)
 
 ## The mmHg ladder, rung by rung
 
