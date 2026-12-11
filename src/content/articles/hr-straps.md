@@ -1,6 +1,6 @@
 ---
 title: "Best Heart-Rate Chest Straps"
-description: "Every watch review says wrist heart rate is “accurate enough now”, then the interval data gives it away: optical sensors lag sudden intensity changes and…"
+description: "Wrist heart rate is “accurate enough now” — until interval data gives it away. A chest strap reads the heart's electrical signal; ecosystem decides first."
 category: "tech"
 type: "scenario-ranking"
 author: "David Coleman"
