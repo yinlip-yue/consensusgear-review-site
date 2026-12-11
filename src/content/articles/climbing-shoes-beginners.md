@@ -1,6 +1,6 @@
 ---
 title: "Best Beginner Climbing Shoes, by Scenario"
-description: "Rental shoes are designed to survive beginners, not to serve them. Your first owned pair is a real upgrade — if you resist the sport's worst buying…"
+description: "Rental shoes survive beginners; they don't serve them. Your first owned pair is a real upgrade — if you ignore the advice that climbing shoes should hurt."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
