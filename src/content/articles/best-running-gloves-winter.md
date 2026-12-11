@@ -72,13 +72,13 @@ Sources consulted:
 
 1. [Outside — The Best Winter Running Gloves for Cold Hands, Tested by Running Editors](https://outsideonline.com/outdoor-gear/run/best-winter-running-gloves) (outsideonline.com), 2026-11-24
 2. [LifeAndSpade — 13 Best Running Gloves for 2025: Warm, Waterproof & Touchscreen Picks](https://www.lifeandspade.com/fitness/13-best-running-gloves-for-2025-warm-waterproof-touchscreen-picks/) (www.lifeandspade.com), 2026-09-24
-3. [GearUpToFit — Top 5 Best Running Gloves for Comfortable Workout in 2025](https://gearuptofit.com/running/best-running-gloves/) (gearuptofit.com), 2026-12-04 — Date is the page's last update per search metadata (7 days before 2026-12-11).
+3. [GearUpToFit — Top 5 Best Running Gloves for Comfortable Workout in 2025](https://gearuptofit.com/running/best-running-gloves/) (gearuptofit.com). Updated 2026-12-04.
 4. [Ultra Running Magazine — REVIEW: Winter Running Gloves](https://ultrarunning.com/featured/review-winter-running-gloves/) (ultrarunning.com), 2025-01-29
-5. [SlowWeather — Best Gloves for Running in the Winter - 2026 Reviews](https://www.sloweather.com/best-gloves-for-running-in-the-winter/) (www.sloweather.com), 2026-01-02 — Date is the page's last update per search metadata (343 days before 2026-12-11).
-6. [Runner's World UK — The best running gloves and mits for winter 2025](https://read.runnersworld.co.uk/2024/01/22/the-best-running-gloves-and-mits-for-winter-2024/content.html) (read.runnersworld.co.uk), 2025-01-07 — Date is the page's last update per search metadata (703 days before 2026-12-11); the article was first published 2024-01-22.
+5. [SlowWeather — Best Gloves for Running in the Winter - 2026 Reviews](https://www.sloweather.com/best-gloves-for-running-in-the-winter/) (www.sloweather.com). Updated 2026-01-02.
+6. [Runner's World UK — The best running gloves and mits for winter 2025](https://read.runnersworld.co.uk/2024/01/22/the-best-running-gloves-and-mits-for-winter-2024/content.html) (read.runnersworld.co.uk). Updated 2025-01-07. First published 2024-01-22.
 7. [iRunFar — Best Running Gloves of 2026](https://www.irunfar.com/best-running-gloves) (www.irunfar.com), 2026-11-08 — Fully updated November 8, 2026 for Winter 2026 to 2027, per the editor's note.
-8. [TrailRunTemple — Best Trail Running Gloves 2026: Comparison & Buying Guide](https://trailruntemple.com/en/guides/best-trail-running-gloves/) (trailruntemple.com), 2026-09-17 — Date is the page's last update per search metadata (85 days before 2026-12-11).
-9. [TrailAndKale — The Best Running Gloves In 2026](https://trailandkale.com/best-running-gloves/) (trailandkale.com), 2026-02-19 — Date is the page's last update per search metadata (295 days before 2026-12-11).
+8. [TrailRunTemple — Best Trail Running Gloves 2026: Comparison & Buying Guide](https://trailruntemple.com/en/guides/best-trail-running-gloves/) (trailruntemple.com). Updated 2026-09-17.
+9. [TrailAndKale — The Best Running Gloves In 2026](https://trailandkale.com/best-running-gloves/) (trailandkale.com). Updated 2026-02-19.
 10. [Outside — Best Men's Winter Running Hats and Gloves (2025-26)](https://www.outsideonline.com/outdoor-gear/run/mens-winter-running-hats-gloves-mittens/) (outsideonline.com), 2025-11-17 — Updated November 17, 2025; the 2025-26 guide behind the Venta best all-around, Deploy most versatile, Janji $48 and REI Flash milder-temps picks.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
