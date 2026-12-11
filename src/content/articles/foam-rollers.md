@@ -1,6 +1,6 @@
 ---
 title: "Best Foam Rollers for Recovery"
-description: "A foam roller may be the best-value item in all of recovery gear — tens of dollars, years of use. It is also a quiet returns champion: buy too hard and…"
+description: "A foam roller is the best-value recovery item there is: tens of dollars, years of use. The choice comes down to three variables: density, length, texture."
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
