@@ -7,12 +7,12 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 42 syntheses, one new synthesis published every day.
+- Articles: 43 syntheses, one new synthesis published every day.
 - Contact: see /contact/
 
 ## Categories
 
-- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (11 articles)
+- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (12 articles)
 - Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (19 articles)
 - Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (11 articles)
 - Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (1 articles)
@@ -21,6 +21,7 @@
 
 ### Outdoor
 
+- [How to Build a Lightweight Hiking Kit Without Buying Everything Twice](/articles/how-to-build-lightweight-hiking-kit/): Nine published guides agree on the order: weigh what you own, fix the Big Three first, and buy the pack last. The weight targets, compared.
 - [Best 3-Season Tents for Backpacking, by Scenario](/articles/best-3-season-tents-backpacking/): Three-season backpacking tents ranked by trip type — ultralight solo, two-person comfort, or budget — from eight published 2026 reviews.
 - [Best Shell Jackets for Hiking in the Rain, by Scenario](/articles/best-shell-jackets-hiking-rain/): Rain jackets ranked by the situation you will actually hike in — sustained rain, overheating, budget, or ultralight — from eight published 2026 reviews.
 - [Best Hydration Vests for Long Runs](/articles/hydration-vests/): A hydration vest is the one piece of trail kit you should never “size up and grow into”: too big bounces, too small won't carry. Capacity maps strictly…
