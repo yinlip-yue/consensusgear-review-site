@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+import { SITE, CATEGORIES, ARTICLE_TYPES } from '../config';
+
+export async function getStaticPaths({ paginate }) {
+  const articles = (await getCollection('articles')).sort(
+    (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+  );
+  return paginate(articles, { pageSize: 30 });
+}
+
+const { page } = Astro.props;
+const isFirstPage = page.currentPage === 1;
+---
+<BaseLayout title={SITE.name} description={SITE.description}>
+  <h1>Many reviews. One clear conclusion.</h1>
+  <p class="lede">
+    {SITE.name} reads the published reviews for outdoor gear and sports
+    performance gear — then turns them into one clear, sourced synthesis
+    for your situation. No hands-on testing claimed. No invented total score.
+  </p>
+  <p>
+    <a href="/method/">How we work →</a>
+  </p>
+
+  <div class="filters" role="group" aria-label="Filter by category">
+    <a class="filter-link" href="/" aria-current={isFirstPage ? 'page' : undefined}>All</a>
+    {CATEGORIES.map((c) => (
+      <a class="filter-link" href={`/categories/${c.slug}/`}>{c.label}</a>
+    ))}
+  </div>
+  <p class="meta" aria-live="polite">
+    Page {page.currentPage} of {page.lastPage} · Showing {page.data.length} of {page.total} syntheses.
+  </p>
+
+  <div class="grid" id="article-grid">
+    {page.data.map((a) => (
+      <ArticleCard
+        slug={a.slug}
+        title={a.data.title}
+        description={a.data.description}
+        category={a.data.category}
+        type={a.data.type}
+        author={a.data.author}
+        date={a.data.date}
+        sourcesCount={a.data.sourcesCount}
+        ownBrand={a.data.ownBrand}
+        heroImage={a.data.heroImage}
+        heroAlt={a.data.heroAlt}
+      />
+    ))}
+  </div>
+
+  <nav class="pagination" aria-label="Pages">
+    {page.url.prev && <a href={page.url.prev}>← Prev</a>}
+    {Array.from({ length: page.lastPage }, (_, i) => i + 1).map((n) => (
+      n === page.currentPage
+        ? <span class="page-current" aria-current="page">{n}</span>
+        : <a href={n === 1 ? '/' : `/${n}/`}>{n}</a>
+    ))}
+    {page.url.next && <a href={page.url.next}>Next →</a>}
+  </nav>
+
+  {isFirstPage && (
+    <>
+      <h2>What we cover — and what we don't</h2>
+      <p>
+        <strong>Outdoor, broadly:</strong> apparel, hiking and lightweight gear,
+        shell jackets, tents, backpacks, and merino base layers.
+        <strong>Sport:</strong> performance footwear and apparel,
+        compression clothing and socks, muscle tape, and recovery gear.
+        <strong>Hardcore Tech:</strong> sports glasses, bands, watches, and bike
+        computers.
+      </p>
+      <p>
+        One filter decides what gets covered: does it help you exercise better,
+        longer, and less prone to injury? If yes, it is in scope — whatever
+        category it comes from.
+      </p>
+
+      <h2>Six kinds of article</h2>
+      <ul>
+        {ARTICLE_TYPES.map((t) => <li><strong>{t.label}</strong></li>)}
+      </ul>
+      <p>
+        Scenario rankings never give one absolute winner. They group answers by
+        scenario and budget, so you can find the best option <em>for you</em>.
+      </p>
+    </>
+  )}
+</BaseLayout>
