@@ -73,13 +73,13 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Switchback Travel — Best Approach Shoes of 2026](https://www.switchbacktravel.com/climbing/best-approach-shoes) (www.switchbacktravel.com), 2026-10-30 — Date is the page's last update per search metadata (42 days before 2026-12-11).
-2. [OutdoorGearLab — The Best Approach Shoes of 2026](https://www.outdoorgearlab.com/topics/climbing/best-approach-shoes) (www.outdoorgearlab.com), 2026-01-12 — Date is the page's last update per search metadata (333 days before 2026-12-11).
-3. [Chalk and Crag — Best Approach Shoes (2026): How to Choose + Top Picks](https://chalkandcrag.com/gear/best-approach-shoes/) (chalkandcrag.com), 2026-11-02 — Date is the page's last update per search metadata (39 days before 2026-12-11).
-4. [Treeline Review — Best Approach Shoes of 2026](https://www.treelinereview.com/gearreviews/best-approach-shoes) (www.treelinereview.com), 2025-09-25 — Updated September 25, 2025 per the article page.
-5. [GearJunkie — The 6 Best Approach Shoes of 2026](https://gearjunkie.com/climbing/best-approach-shoes) (gearjunkie.com), 2026-11-10 — Date is the page's last update per search metadata (31 days before 2026-12-11).
+1. [Switchback Travel — Best Approach Shoes of 2026](https://www.switchbacktravel.com/climbing/best-approach-shoes) (www.switchbacktravel.com). Updated 2026-10-30.
+2. [OutdoorGearLab — The Best Approach Shoes of 2026](https://www.outdoorgearlab.com/topics/climbing/best-approach-shoes) (www.outdoorgearlab.com). Updated 2026-01-12.
+3. [Chalk and Crag — Best Approach Shoes (2026): How to Choose + Top Picks](https://chalkandcrag.com/gear/best-approach-shoes/) (chalkandcrag.com). Updated 2026-11-02.
+4. [Treeline Review — Best Approach Shoes of 2026](https://www.treelinereview.com/gearreviews/best-approach-shoes) (www.treelinereview.com). Updated 2025-09-25.
+5. [GearJunkie — The 6 Best Approach Shoes of 2026](https://gearjunkie.com/climbing/best-approach-shoes) (gearjunkie.com). Updated 2026-11-10.
 6. [REI — The 5 Best Approach Shoes of 2026: Tested](https://www.rei.com/learn/expert-advice/best-approach-shoes.html?cm_mmc=sm_pin-_-share) (www.rei.com), 2026-09-22 — Updated September 22, 2026 per the article's editor's note.
-7. [The Adventure Junkies — The Best Approach Shoes of 2026](https://www.theadventurejunkies.com/best-approach-shoes/) (www.theadventurejunkies.com), 2026-07-30 — Updated July 30, 2026 per the article page.
+7. [The Adventure Junkies — The Best Approach Shoes of 2026](https://www.theadventurejunkies.com/best-approach-shoes/) (www.theadventurejunkies.com). Updated 2026-07-30.
 8. [Climbing — The 6 Best Approach Shoes of 2026, Tested and Reviewed](https://www.climbing.com/gear/best-approach-shoes/) (www.climbing.com), 2026-10-29 — Feed item dated October 29, 2026; the guide's top pick is the Arc'teryx Vertex Alpine.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
