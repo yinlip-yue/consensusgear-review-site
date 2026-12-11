@@ -61,14 +61,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Garage Gym Reviews — The Best Massage Ball: Expert-Tested for Mobility and Pain Relief (2026)](https://www.garagegymreviews.com/best-massage-ball) (www.garagegymreviews.com), 2026-11-13 — Date is the page's last update per search metadata (28 days before 2026-12-11).
+1. [Garage Gym Reviews — The Best Massage Ball: Expert-Tested for Mobility and Pain Relief (2026)](https://www.garagegymreviews.com/best-massage-ball) (www.garagegymreviews.com). Updated 2026-11-13.
 2. [Ezvid Wiki — The 10 Best Massage Balls of 2026](https://wiki.ezvid.com/best-massage-balls) (wiki.ezvid.com), 2026-11-01
-3. [Rebooted Body — 10 Best Massage Balls for Runners in 2026 for Foot, Calf, and Trigger-Point Relief](https://rebootedbody.com/best-massage-balls-for-runners/) (rebootedbody.com), 2026-10-13 — Date is the page's last update per search metadata (59 days before 2026-12-11).
-4. [Walking With Nora — 10 Best Massage Balls for Runners in 2026: Targeted Recovery and Foot Relief](https://walkingwithnora.com/best-massage-balls-for-runners/) (walkingwithnora.com), 2026-11-10 — Date is the page's last update per search metadata (31 days before 2026-12-11).
-5. [CardioCanine — 10 Best Massage Balls for Runners in 2026 for Faster, Smarter Recovery](https://cardiocanine.com/best-massage-balls-for-runners/) (cardiocanine.com), 2026-11-04 — Date is the page's last update per search metadata (37 days before 2026-12-11).
-6. [Well Natural Health — The 8 Best Massage Balls For Muscle Recovery Of 2026](https://wellnaturalhealth.com/the-8-best-massage-balls-for-muscle-recovery-of-2026/) (wellnaturalhealth.com), 2026-11-21 — Date is the page's last update per search metadata (20 days before 2026-12-11).
-7. [Upbeat Run — 10 Best Massage Balls for Myofascial Release and Muscle Relief in 2026](https://upbeatrun.com/best-massage-balls/) (upbeatrun.com), 2026-10-31 — Date is the page's last update per search metadata (41 days before 2026-12-11).
-8. [Utah Hospice — 10 Best Massage Balls for Deep-Tissue Relief and Mobility in 2026](https://utahhospice.org/buying-guides/best-massage-balls/) (utahhospice.org), 2026-11-14 — Date is the page's last update per search metadata (27 days before 2026-12-11).
+3. [Rebooted Body — 10 Best Massage Balls for Runners in 2026 for Foot, Calf, and Trigger-Point Relief](https://rebootedbody.com/best-massage-balls-for-runners/) (rebootedbody.com). Updated 2026-10-13.
+4. [Walking With Nora — 10 Best Massage Balls for Runners in 2026: Targeted Recovery and Foot Relief](https://walkingwithnora.com/best-massage-balls-for-runners/) (walkingwithnora.com). Updated 2026-11-10.
+5. [CardioCanine — 10 Best Massage Balls for Runners in 2026 for Faster, Smarter Recovery](https://cardiocanine.com/best-massage-balls-for-runners/) (cardiocanine.com). Updated 2026-11-04.
+6. [Well Natural Health — The 8 Best Massage Balls For Muscle Recovery Of 2026](https://wellnaturalhealth.com/the-8-best-massage-balls-for-muscle-recovery-of-2026/) (wellnaturalhealth.com). Updated 2026-11-21.
+7. [Upbeat Run — 10 Best Massage Balls for Myofascial Release and Muscle Relief in 2026](https://upbeatrun.com/best-massage-balls/) (upbeatrun.com). Updated 2026-10-31.
+8. [Utah Hospice — 10 Best Massage Balls for Deep-Tissue Relief and Mobility in 2026](https://utahhospice.org/buying-guides/best-massage-balls/) (utahhospice.org). Updated 2026-11-14.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
