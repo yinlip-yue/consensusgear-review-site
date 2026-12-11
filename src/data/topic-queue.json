@@ -74,12 +74,13 @@
       "topics": [
         {
           "category": "outdoor",
-          "notes": "Buying guide, not a ranking. Covers base weight, the big three (pack/shelter/sleep), and where not to cut weight. No single-product recommendations without sources.",
+          "notes": "Buying guide, not a ranking. Covers base weight, the big three (pack/shelter/sleep), and where not to cut weight. No single-product recommendations without sources. Primary keyword: \"how to build a lightweight hiking kit\".",
           "slug": "how-to-build-lightweight-hiking-kit",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "How to Build a Lightweight Hiking Kit Without Buying Everything Twice",
-          "type": "buying-guide"
+          "type": "buying-guide",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
