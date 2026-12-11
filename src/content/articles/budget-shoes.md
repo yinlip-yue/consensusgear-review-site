@@ -1,6 +1,6 @@
 ---
 title: "Best Budget Running Shoes Under $100"
-description: "Running shoe prices climb every year, but careful reviewers haven't changed their minds on one point: under $100 still buys a shoe you can genuinely run…"
+description: "Under $100 still buys a shoe you can run in — if you know the two shelves: entry lines priced low all year, and last year's premium models discounted."
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
