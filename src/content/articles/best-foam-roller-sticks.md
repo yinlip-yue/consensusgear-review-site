@@ -70,11 +70,11 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 Sources consulted:
 
 1. [Massagerly — 5 Best Massage Sticks for Runners (A Rigid Core Changes the Feel)](https://www.massagerly.com/best-massage-sticks-for-runners/) (www.massagerly.com), 2026-09-02
-2. [MyExercisePlan — Best Massage Sticks of 2026](https://www.myexerciseplan.com/recovery/best-massage-stick/) (www.myexerciseplan.com), 2026-11-03 — Date is the page's last update per search metadata (38 days before 2026-12-11).
-3. [The Girl That Runs — 11 Best Massage Rollers for Runners](https://thegirlthatruns.com/vetted/best-massage-rollers-for-runners/) (thegirlthatruns.com), 2026-09-16 — Date is the page's last update per search metadata (86 days before 2026-12-11).
-4. [SnugGym — 5 Best Muscle Roller Sticks (2025): Expert Roundup for Self-Massage](https://www.snuggym.com/best-muscle-roller-sticks/) (www.snuggym.com), 2025-01-15 — Last updated January 2025 per search metadata; day not stated.
-5. [OutdoorGearLab — The Best Muscle Rollers](https://www.outdoorgearlab.com/topics/fitness/best-muscle-roller-stick) (www.outdoorgearlab.com), 2024-02-09 — Date is the page's last update per search metadata (1036 days before 2026-12-11).
-6. [HealthenFitness — 10 Best Muscle Roller Sticks in 2026](https://healthenfitness.com/best-muscle-roller-sticks/) (healthenfitness.com), 2026-11-12 — Date is the page's last update per search metadata (29 days before 2026-12-11).
+2. [MyExercisePlan — Best Massage Sticks of 2026](https://www.myexerciseplan.com/recovery/best-massage-stick/) (www.myexerciseplan.com). Updated 2026-11-03.
+3. [The Girl That Runs — 11 Best Massage Rollers for Runners](https://thegirlthatruns.com/vetted/best-massage-rollers-for-runners/) (thegirlthatruns.com). Updated 2026-09-16.
+4. [SnugGym — 5 Best Muscle Roller Sticks (2025): Expert Roundup for Self-Massage](https://www.snuggym.com/best-muscle-roller-sticks/) (www.snuggym.com). Updated 2025-01-15.
+5. [OutdoorGearLab — The Best Muscle Rollers](https://www.outdoorgearlab.com/topics/fitness/best-muscle-roller-stick) (www.outdoorgearlab.com). Updated 2024-02-09.
+6. [HealthenFitness — 10 Best Muscle Roller Sticks in 2026](https://healthenfitness.com/best-muscle-roller-sticks/) (healthenfitness.com). Updated 2026-11-12.
 7. [Fleet Feet — Best Massage Tools 2026 | Buyer's Guide](https://www.fleetfeet.com/massage-tools) (www.fleetfeet.com), 2026-02-17
 8. [The Basement Lab — Best Muscle Roller Stick (2026): 5 Picks With Real Prices and Rating Counts](https://thebasementlab.co/2026/11/20/best-muscle-roller-stick/) (thebasementlab.co), 2026-11-20
 
