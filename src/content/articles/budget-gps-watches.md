@@ -1,6 +1,6 @@
 ---
 title: "Best Budget GPS Watches Under $300"
-description: "The under-$300 sports watch market has been turned upside down in two years: COROS stuffed dual-band GPS and huge battery life into the low two-hundreds…"
+description: "Under $300, the watch market flipped: COROS packs dual-band GPS and huge battery into the low $200s, Suunto is back, and Garmin defends its ecosystem."
 category: "tech"
 type: "scenario-ranking"
 author: "David Coleman"
