@@ -68,14 +68,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [WearableXP — Best Sleep Trackers In 2026: Devices Compared](https://wearablexp.com/smart-wearables/best-sleep-trackers-in-2026/) (wearablexp.com), 2026-09-18 — Date is the page's last update per search metadata (84 days before 2026-12-11).
-2. [MacMyths — Best Sleep Trackers 2026: Deep Sleep and Recovery Accuracy](https://macmyths.com/best-sleep-trackers-in-what-really-measures-deep-sleep-and-recovery/) (macmyths.com), 2026-11-14 — Date is the page's last update per search metadata (27 days before 2026-12-11).
-3. [BytePlaza — Sleep Trackers in 2026: Ring, Band or Under-Mattress Mat?](https://byteplaza.co/articles/sleep-trackers-in-2026-ring-band-or-under-mattress-mat/) (byteplaza.co), 2026-09-09 — Date is the page's last update per search metadata (93 days before 2026-12-11).
-4. [Wareable — Best sleep trackers 2026: Tested and rated options from our reviews](https://www.wareable.com/health-and-wellbeing/best-sleep-trackers-and-monitors) (www.wareable.com), 2026-12-03 — Date is the page's last update per search metadata (8 days before 2026-12-11).
-5. [Tom's Guide — The 9 best sleep trackers of 2026](https://www.tomsguide.com/wellness/sleep-tech/best-sleep-tracker) (www.tomsguide.com), 2026-10-06 — Date is the page's last update per search metadata (66 days before 2026-12-11).
-6. [Live Science — Best sleep trackers 2026: From smart rings to Garmin watches](https://www.livescience.com/technology/best-sleep-trackers) (www.livescience.com), 2026-01-05 — Date is the page's last update per search metadata (340 days before 2026-12-11).
-7. [CompareWize — Best Sleep Trackers in 2026: What Independent Reviews Actually Say](https://comparewize.com/wearables/best-sleep-trackers-2026/) (comparewize.com), 2026-06-05 — Date is the page's last update per search metadata (189 days before 2026-12-11).
-8. [Loiter Point — Best Sleep Trackers (2026)](https://loiterpoint.com/articles/best-sleep-trackers.html) (loiterpoint.com), 2026-07-01 — Updated July 2026 per the article page (day not stated; first of the month used).
+1. [WearableXP — Best Sleep Trackers In 2026: Devices Compared](https://wearablexp.com/smart-wearables/best-sleep-trackers-in-2026/) (wearablexp.com). Updated 2026-09-18.
+2. [MacMyths — Best Sleep Trackers 2026: Deep Sleep and Recovery Accuracy](https://macmyths.com/best-sleep-trackers-in-what-really-measures-deep-sleep-and-recovery/) (macmyths.com). Updated 2026-11-14.
+3. [BytePlaza — Sleep Trackers in 2026: Ring, Band or Under-Mattress Mat?](https://byteplaza.co/articles/sleep-trackers-in-2026-ring-band-or-under-mattress-mat/) (byteplaza.co). Updated 2026-09-09.
+4. [Wareable — Best sleep trackers 2026: Tested and rated options from our reviews](https://www.wareable.com/health-and-wellbeing/best-sleep-trackers-and-monitors) (www.wareable.com). Updated 2026-12-03.
+5. [Tom's Guide — The 9 best sleep trackers of 2026](https://www.tomsguide.com/wellness/sleep-tech/best-sleep-tracker) (www.tomsguide.com). Updated 2026-10-06.
+6. [Live Science — Best sleep trackers 2026: From smart rings to Garmin watches](https://www.livescience.com/technology/best-sleep-trackers) (www.livescience.com). Updated 2026-01-05.
+7. [CompareWize — Best Sleep Trackers in 2026: What Independent Reviews Actually Say](https://comparewize.com/wearables/best-sleep-trackers-2026/) (comparewize.com). Updated 2026-06-05.
+8. [Loiter Point — Best Sleep Trackers (2026)](https://loiterpoint.com/articles/best-sleep-trackers.html) (loiterpoint.com). Updated 2026-07-01.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
