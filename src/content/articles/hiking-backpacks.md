@@ -1,6 +1,6 @@
 ---
 title: "Best Lightweight Hiking Backpacks"
-description: "Backpacking wisdom says buy the pack last, because its volume and suspension are dictated by everything else you carry. Reading Treeline Review…"
+description: "Buy the pack last: its volume and suspension are dictated by everything else you carry. Sort by total load first, then compare details within the tier."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Michael Turner"
