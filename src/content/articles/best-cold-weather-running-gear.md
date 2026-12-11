@@ -66,12 +66,12 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 Sources consulted:
 
 1. [iRunFar — Best Winter Running Gear of 2026 for Cold Weather Runs](https://www.irunfar.com/best-cold-weather-running-gear) (www.irunfar.com), 2026-11-08
-2. [Run to the Finish — Best Winter Running Gear: We Tested 100+ Items in All the Weather](https://runtothefinish.com/best-winter-running-gear/) (runtothefinish.com), 2026-10-13 — Date is the page's last update per search metadata (59 days before 2026-12-11).
-3. [The Quality Edit — The Best Cold-Weather Running Gear, Tested & Reviewed (2026)](https://www.thequalityedit.com/articles/cold-weather-running-gear) (www.thequalityedit.com), 2026-11-04 — Date is the page's last update per search metadata (37 days before 2026-12-11).
-4. [Pace & Pavement — Best Winter Running Gear](https://paceandpavement.com/running-gear/best-winter-running-gear) (paceandpavement.com), 2026-10-12 — Date is the page's last update per search metadata (60 days before 2026-12-11).
+2. [Run to the Finish — Best Winter Running Gear: We Tested 100+ Items in All the Weather](https://runtothefinish.com/best-winter-running-gear/) (runtothefinish.com). Updated 2026-10-13.
+3. [The Quality Edit — The Best Cold-Weather Running Gear, Tested & Reviewed (2026)](https://www.thequalityedit.com/articles/cold-weather-running-gear) (www.thequalityedit.com). Updated 2026-11-04.
+4. [Pace & Pavement — Best Winter Running Gear](https://paceandpavement.com/running-gear/best-winter-running-gear) (paceandpavement.com). Updated 2026-10-12.
 5. [Outside — Best Men's Winter Running Hats and Gloves (2025-26)](https://www.outsideonline.com/outdoor-gear/run/mens-winter-running-hats-gloves-mittens/) (www.outsideonline.com), 2025-11-17
 6. [Believe in the Run — Winter Trail Running Gear That's Saving Me Right Now (2026)](https://believeintherun.com/gear-reviews/winter-trail-running-gear-2026/) (believeintherun.com), 2026-02-19
-7. [Mile Twenty Labs — Winter Running Gear: What to Wear at Every Temperature](https://www.miletwentylabs.com/the-lab/winter-running-gear) (www.miletwentylabs.com), 2026-11-17 — Date is the page's last update per search metadata (24 days before 2026-12-11).
+7. [Mile Twenty Labs — Winter Running Gear: What to Wear at Every Temperature](https://www.miletwentylabs.com/the-lab/winter-running-gear) (www.miletwentylabs.com). Updated 2026-11-17.
 8. [Runstreet — Winter Running Guide: 10 Coach Tips, Gear & Layering Chart](https://www.runstreet.com/blog/winter-running) (www.runstreet.com), 2026-11-28
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
