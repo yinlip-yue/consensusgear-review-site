@@ -1,6 +1,6 @@
 ---
 title: "Best Winter Running Shoes"
-description: "The first cold rain of November retires the summer mesh trainer. Winter shoe shopping goes wrong because everyone asks “is it warm?”, while careful…"
+description: "Winter shoe shopping goes wrong on “is it warm?” Careful reviewers ask instead: does water get in, does the outsole grip, and does it dry afterwards?"
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
@@ -26,7 +26,7 @@ Every list agrees on one thing: no rubber compound solves sheet ice. BootsGuru's
 
 Socks are the other half of the winter system, and the winter lists treat them as equipment rather than clothing. A thin summer sock inside a waterproof shoe is a cold, damp compromise: the membrane keeps weather out and sweat in, and the foot needs a sock that moves moisture and keeps some loft when damp — which is why merino and merino-blend socks recur in winter roundups regardless of the shoe being tested. The second detail is length. Crew-height socks protect the gap between shoe collar and tight, the exact place slush enters; several testers describe that gap, not the shoe, as the true border of winter comfort.
 
-![A snow-covered road through a winter forest](/images/winter-shoes-3.jpg)
+![Runner jogging toward the camera on a snow-covered path in winter](/images/winter-shoes-snow-run.jpg)
 
 > A winter shoe doesn't need to be warmer. It needs to not slip when wet — and to not put you on the ground when it does.
 
