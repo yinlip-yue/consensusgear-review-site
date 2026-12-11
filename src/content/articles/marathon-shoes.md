@@ -1,6 +1,6 @@
 ---
 title: "Best Performance Running Shoes for Marathon, by Scenario"
-description: "On marathon morning, nearly everyone on the start line is wearing carbon plates. But “which shoe is best” has no standard answer in 2026: eight serious…"
+description: "On marathon morning nearly everyone wears carbon plates, but eight outlets crown different shoes. The right one depends on your race, stride and feet."
 category: "sport"
 type: "scenario-ranking"
 author: "Daniel Brooks"
