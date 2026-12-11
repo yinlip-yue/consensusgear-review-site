@@ -59,14 +59,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [BikeRadar — Best power meters in 2026: top-rated pedal and crank-based models](https://www.bikeradar.com/advice/buyers-guides/best-power-meters) (www.bikeradar.com), 2026-08-04 — Date is the page's last update per search metadata (editor's note: list updated 4 August 2026).
-2. [The 5K Runner — Best power meter](https://the5krunner.com/best/best-cycling-products/best-power-meter/) (the5krunner.com), 2026-11-04 — Date is the page's last update per search metadata (37 days before 2026-12-11).
+1. [BikeRadar — Best power meters in 2026: top-rated pedal and crank-based models](https://www.bikeradar.com/advice/buyers-guides/best-power-meters) (www.bikeradar.com). Updated 2026-08-04.
+2. [The 5K Runner — Best power meter](https://the5krunner.com/best/best-cycling-products/best-power-meter/) (the5krunner.com). Updated 2026-11-04.
 3. [Push Bicycle — The 5 Best Power Meters (2026)](https://pushbicycle.com/best-power-meters/) (pushbicycle.com), 2026-12-10
-4. [Paincave — Best Power Meters for Cycling in 2026: Complete Buyer's Guide](https://www.paincave.io/reviews/best-power-meters) (www.paincave.io), 2026-03-10 — Date is the page's last update per search metadata (276 days before 2026-12-11).
-5. [Roadman Cycling — Best Cycling Power Meters 2026: Verified Picks](https://roadmancycling.com/blog/cycling-power-meter-buying-guide) (roadmancycling.com), 2026-08-25 — Date is the page's last update per search metadata (108 days before 2026-12-11).
-6. [Pro Cycling Coaching — Best Power Meter for Cycling (2026 Buyer's Guide)](https://www.procyclingcoaching.com/post/best-power-meter-cycling) (www.procyclingcoaching.com), 2026-06-15 — Date is the page's last update per search metadata (179 days before 2026-12-11).
-7. [CyclistsHub — 6 Best Power Meters from Budget to Premium (2026)](https://www.cyclistshub.com/best-power-meters/) (www.cyclistshub.com), 2026-11-17 — Date is the page's last update per search metadata (24 days before 2026-12-11).
-8. [Cycling Archives — Favero Assioma vs Garmin Rally vs Wahoo: $311 Gap [2026]](https://cyclingarchives.com/favero-vs-garmin-vs-wahoo-power-meter-pedals-2026/) (cyclingarchives.com), 2026-08-01 — Date is the page's last update per search metadata (132 days before 2026-12-11).
+4. [Paincave — Best Power Meters for Cycling in 2026: Complete Buyer's Guide](https://www.paincave.io/reviews/best-power-meters) (www.paincave.io). Updated 2026-03-10.
+5. [Roadman Cycling — Best Cycling Power Meters 2026: Verified Picks](https://roadmancycling.com/blog/cycling-power-meter-buying-guide) (roadmancycling.com). Updated 2026-08-25.
+6. [Pro Cycling Coaching — Best Power Meter for Cycling (2026 Buyer's Guide)](https://www.procyclingcoaching.com/post/best-power-meter-cycling) (www.procyclingcoaching.com). Updated 2026-06-15.
+7. [CyclistsHub — 6 Best Power Meters from Budget to Premium (2026)](https://www.cyclistshub.com/best-power-meters/) (www.cyclistshub.com). Updated 2026-11-17.
+8. [Cycling Archives — Favero Assioma vs Garmin Rally vs Wahoo: $311 Gap [2026]](https://cyclingarchives.com/favero-vs-garmin-vs-wahoo-power-meter-pedals-2026/) (cyclingarchives.com). Updated 2026-08-01.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
