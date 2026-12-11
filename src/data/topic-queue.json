@@ -93,9 +93,10 @@
           "notes": "Companion to the published 'Best Compression Tights for Running'. Fit/sizing angle: graduated compression (mmHg) must be traced to the brand or a review — do not state a mmHg figure no source gives. Reuse the existing compression-tights sources where they apply; add new ones for fit/sizing.",
           "slug": "how-to-choose-compression-tights",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "How to Choose Compression Tights: Graduated Compression, Fit, and When They Help",
-          "type": "buying-guide"
+          "type": "buying-guide",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -108,10 +109,11 @@
           "notes": "Lens categories, fogging, and fit with helmets/hats. UV-protection claims must be traced to a standard (e.g. UV400) or a review.",
           "slug": "best-sports-glasses-running-cycling",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Sports Glasses for Running and Cycling, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for bright sun and trail running"
+          "scenario": "Best for bright sun and trail running",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -124,9 +126,10 @@
           "notes": "Recovery-score claims (HRV, sleep, strain) must be reported as what the source measured or reported — never as our own finding. No hands-on testing claimed.",
           "slug": "best-sports-bands-recovery-tracking",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Sports Bands for Recovery Tracking, Compared",
-          "type": "comparison"
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -139,10 +142,11 @@
           "notes": "Promoted from the backlog. Brightness (lumens), beam distance, battery life and weight are the usual spec-conflict points; reactive vs constant output matters for trail running.",
           "slug": "best-headlamps-trail-running",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Headlamps for Trail Running, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for night trail running"
+          "scenario": "Best for night trail running",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -155,10 +159,11 @@
           "notes": "Promoted from the backlog. Pneumatic compression boots (Normatec-style) — a distinct product from the published foam-roller / massage-gun articles, not a repeat. Pressure settings and session length must come from sources, not the brand page alone.",
           "slug": "best-recovery-boots-compression",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Recovery Boots (Pneumatic Compression) for Runners, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for post-race recovery at home"
+          "scenario": "Best for post-race recovery at home",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -171,10 +176,11 @@
           "notes": "Promoted from the backlog. Running belts and waist packs for phone, keys and gels — capacity, bounce and chafing are what reviewers actually compare.",
           "slug": "best-running-belts-waist-packs",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Running Belts and Waist Packs, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for long runs without a vest"
+          "scenario": "Best for long runs without a vest",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -187,9 +193,10 @@
           "notes": "Promoted from the backlog. Electrolyte drinks, tablets and powders for running — sodium content per serving is the number reviewers compare; do not repeat a brand's hydration claim as a fact. No medical advice beyond what sources state.",
           "slug": "best-electrolyte-drinks-running",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Electrolyte Drinks for Running, Compared",
-          "type": "comparison"
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -202,10 +209,11 @@
           "notes": "Promoted from the backlog. Resistance bands for runners' strength work — band resistance levels are not standardised across brands; report what each source measured. Keep it to strength work for running, not general gym use.",
           "slug": "best-resistance-bands-strength",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Resistance Bands for Runners' Strength Work, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for runners' strength work at home"
+          "scenario": "Best for runners' strength work at home",
+          "publishedDate": "2026-12-11"
         }
       ]
     },
@@ -218,9 +226,453 @@
           "notes": "Promoted from the backlog. Trend analysis: cold-water immersion / ice baths for recovery — separate what studies show from what brands claim; evidence is mixed, so label evidence-thin if the sources do not support a ranking. No medical advice beyond what sources state.",
           "slug": "best-ice-baths-recovery",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Ice Baths for Recovery: What the Evidence Actually Shows",
-          "type": "trend-analysis"
+          "type": "trend-analysis",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "day": 15,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Winter running kit as a system (layers, gloves, headwear) — distinct from the single-product winter-shoes article.",
+          "slug": "best-cold-weather-running-gear",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Cold-Weather Running Gear, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for sub-zero road running",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day": 16,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Fit, ventilation and safety certifications (MIPS etc.) must be traced to reviews or standards.",
+          "slug": "best-cycling-helmets-road",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Road Cycling Helmets, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for hot-weather road rides",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day": 17,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Accuracy claims must be traced to a review or a test — never repeat a brand's accuracy claim as a fact.",
+          "slug": "best-power-meters-cycling",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Cycling Power Meters, Compared",
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "day": 18,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Stiffness vs walkability is the usual trade-off reviewers compare.",
+          "slug": "best-cycling-shoes-road",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Road Cycling Shoes, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for long road rides",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day": 19,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Distinct product from massage guns and foam rollers — lacrosse balls, spiky balls, vibrating balls.",
+          "slug": "best-massage-balls",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Massage Balls for Runners, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for targeted knots",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day": 20,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Distinct from foam rollers — handheld sticks, travel-friendly. Companion to the foam-rollers article.",
+          "slug": "best-foam-roller-sticks",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Massage Sticks (Roller Sticks) for Runners",
+          "type": "scenario-ranking",
+          "scenario": "Best for calves on the go",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "day": 21,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Calf sleeves vs full compression socks/tights — a distinct product slice.",
+          "slug": "best-calf-sleeves-running",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Calf Sleeves for Running, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for long runs",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "day": 22,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Arm sleeves — sun protection and light compression. Distinct from tights/socks.",
+          "slug": "best-compression-arm-sleeves",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Compression Arm Sleeves for Running",
+          "type": "scenario-ranking",
+          "scenario": "Best for sun + cool-weather running",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 23,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Regular winter running gloves — distinct from the heated-gloves (tech) article.",
+          "slug": "best-running-gloves-winter",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Winter Running Gloves, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for sub-zero runs",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "day": 24,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Blister prevention (taping, lubricants, sock choice) and care — a practical guide, not a ranking. No medical advice beyond what sources state.",
+          "slug": "best-blister-care-kits",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Blister Prevention and Care: What Actually Works",
+          "type": "buying-guide",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": 25,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Sweat resistance and eye sting are what reviewers actually compare; SPF claims must be traced to the label or a review.",
+          "slug": "best-sports-sunscreen",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Sunscreen for Outdoor Athletes, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for long sweaty runs",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "day": 26,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Clip-on lights, reflective vests and chest lights — visibility gear for night running.",
+          "slug": "best-running-safety-lights",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Running Safety Lights for Night Running",
+          "type": "scenario-ranking",
+          "scenario": "Best for unlit roads",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "day": 27,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Optical arm bands vs chest straps — accuracy comparisons must be traced to a review or a test.",
+          "slug": "best-heart-rate-monitors-arm",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Arm-Based Heart-Rate Monitors, Compared",
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "day": 28,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Heated vests — distinct from the heated-gloves article. Battery life and heat zones are the spec-conflict points.",
+          "slug": "best-heated-vests-outdoor",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Heated Vests for Cold Outdoor Days",
+          "type": "scenario-ranking",
+          "scenario": "Best for cold hikes",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "day": 29,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Body-composition accuracy claims must be reported as what the source measured — never as our own finding.",
+          "slug": "best-smart-scales-body-composition",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Smart Scales for Tracking Body Composition, Compared",
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "day": 30,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Approach shoes — distinct from hiking boots and trail running shoes.",
+          "slug": "best-trekking-shoes-approach",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Approach Shoes for Hiking and Scrambling",
+          "type": "scenario-ranking",
+          "scenario": "Best for rocky approaches",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "day": 31,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Gaiters for trail running — debris protection, fit with different shoes.",
+          "slug": "best-trail-running-gaiters",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Trail Running Gaiters, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for sandy and muddy trails",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "day": 32,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Heavy-load packs — distinct from the published lightweight hiking-backpacks article.",
+          "slug": "best-trekking-backpacks-multiday",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Multiday Trekking Backpacks, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for 4+ day trips",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "day": 33,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Dedicated sleep trackers vs rings vs watches — sleep-staging accuracy must be traced to a review or a study.",
+          "slug": "best-sleep-trackers-recovery",
+          "sourcesTarget": 8,
+          "status": "published",
+          "title": "Best Sleep Trackers for Recovery, Compared",
+          "type": "comparison",
+          "publishedDate": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "day": 34,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Follow-up to the foam-rollers article — vibration as the differentiator. Battery life and intensity levels matter.",
+          "slug": "best-foam-rollers-vibration",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Vibrating Foam Rollers, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for deep-tissue work"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "day": 35,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Companion to the trail-shoes ranking — drop, lug depth, rock plates, fit. No single-product recommendations without sources.",
+          "slug": "how-to-choose-trail-running-shoes",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "How to Choose Trail Running Shoes",
+          "type": "buying-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "day": 36,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Companion to the hiking-boots ranking — leather vs synthetic, waterproof membranes, break-in.",
+          "slug": "how-to-choose-hiking-boots",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "How to Choose Hiking Boots",
+          "type": "buying-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "day": 37,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Companion to the running-headphones ranking — open-ear vs in-ear, situational awareness, sweat resistance.",
+          "slug": "how-to-choose-running-headphones",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "How to Choose Running Headphones",
+          "type": "buying-guide"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "day": 38,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Winter running socks — distinct from the published running-socks article (blister focus).",
+          "slug": "best-running-socks-winter",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Winter Running Socks, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for cold wet runs"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "day": 39,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Thermal tights — distinct from compression tights (warmth, not graduated compression).",
+          "slug": "best-thermal-running-tights",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Thermal Running Tights for Winter",
+          "type": "scenario-ranking",
+          "scenario": "Best for sub-zero runs"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "day": 40,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Open-water vs pool goggles — fit, fogging and sighting are what reviewers compare.",
+          "slug": "best-swim-goggles-triathlon",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Swim Goggles for Triathlon, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for open-water racing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "day": 41,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Buoyancy vs flexibility is the trade-off reviewers compare; neoprene thickness rules matter.",
+          "slug": "best-triathlon-wetsuits",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Triathlon Wetsuits for Beginners, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for first open-water races"
         }
       ]
     }
