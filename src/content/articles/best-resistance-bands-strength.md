@@ -65,13 +65,13 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Garage Gym Reviews — Expert-Tested: Best Resistance Bands (2026)](https://www.garagegymreviews.com/best-resistance-bands) (www.garagegymreviews.com), 2026-11-11 — Date is the page's last update per search metadata (30 days before 2026-12-11).
-2. [CNN Underscored — The best resistance bands in 2026, tried and tested](https://www.cnn.com/cnn-underscored/reviews/best-resistance-bands) (www.cnn.com), 2026-01-02 — Date is the page's last update per search metadata (343 days before 2026-12-11).
-3. [Aquamarine Power — 12 Best Resistance Bands for Strength Training (October 2026)](https://www.aquamarinepower.com/best-resistance-bands-for-strength-training/) (www.aquamarinepower.com), 2026-10-04 — Date is the page's last update per search metadata (68 days before 2026-12-11).
-4. [Training to Run — Best Resistance Bands for Runners: Match the Band to the Move](https://training2run.com/best-resistance-bands-for-runners/) (training2run.com), 2026-11-20 — Date is the page's last update per search metadata (21 days before 2026-12-11).
-5. [SportsGearLab — Best Resistance Bands 2026: Tube and Loop Sets](https://www.sportsgearlab.com/best-resistance-bands/) (www.sportsgearlab.com), 2026-12-02 — Date is the page's last update per search metadata (9 days before 2026-12-11).
-6. [FitnessVolt — 10 Best Resistance Bands of 2026 (Loop, Tube, Pull-Up, and Glute Bands)](https://fitnessvolt.com/resistance-bands-review/) (fitnessvolt.com), 2026-08-14 — Date is the page's last update per search metadata (119 days before 2026-12-11).
-7. [Tom's Guide — Best resistance bands for strength training without weights](https://www.tomsguide.com/best-picks/best-resistance-bands) (www.tomsguide.com), 2025-09-11 — Date is the page's last update per search metadata (457 days before 2026-12-11).
+1. [Garage Gym Reviews — Expert-Tested: Best Resistance Bands (2026)](https://www.garagegymreviews.com/best-resistance-bands) (www.garagegymreviews.com). Updated 2026-11-11.
+2. [CNN Underscored — The best resistance bands in 2026, tried and tested](https://www.cnn.com/cnn-underscored/reviews/best-resistance-bands) (www.cnn.com). Updated 2026-01-02.
+3. [Aquamarine Power — 12 Best Resistance Bands for Strength Training (October 2026)](https://www.aquamarinepower.com/best-resistance-bands-for-strength-training/) (www.aquamarinepower.com). Updated 2026-10-04.
+4. [Training to Run — Best Resistance Bands for Runners: Match the Band to the Move](https://training2run.com/best-resistance-bands-for-runners/) (training2run.com). Updated 2026-11-20.
+5. [SportsGearLab — Best Resistance Bands 2026: Tube and Loop Sets](https://www.sportsgearlab.com/best-resistance-bands/) (www.sportsgearlab.com). Updated 2026-12-02.
+6. [FitnessVolt — 10 Best Resistance Bands of 2026 (Loop, Tube, Pull-Up, and Glute Bands)](https://fitnessvolt.com/resistance-bands-review/) (fitnessvolt.com). Updated 2026-08-14.
+7. [Tom's Guide — Best resistance bands for strength training without weights](https://www.tomsguide.com/best-picks/best-resistance-bands) (www.tomsguide.com). Updated 2025-09-11.
 8. [TalkGyms — Best Resistance Bands for Men (2026 Tested Picks)](https://talkgyms.com/resistance-training/men/) (talkgyms.com)
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
