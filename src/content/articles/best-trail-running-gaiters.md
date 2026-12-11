@@ -69,14 +69,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Adventure Alan — How To Choose The Best Ankle Gaiters For Trail Running and Hiking](https://www.adventurealan.com/best-trail-running-gaiters/) (www.adventurealan.com), 2026-06-08 — Date is the page's last update per search metadata (186 days before 2026-12-11).
-2. [Running Gear Lab — Best Trail Running Gaiters In 2026](https://runninggearlab.com/best-trail-running-gaiters/) (runninggearlab.com), 2026-11-30 — Date is the page's last update per search metadata (11 days before 2026-12-11).
-3. [NextGait — Best Trail Running Gaiters: 10 Picks](https://nextgait.com/best-trail-running-gaiters/) (nextgait.com), 2026-11-07 — Date is the page's last update per search metadata (34 days before 2026-12-11).
-4. [StepMassive — Best Hiking Gaiters for Backpacking: Low, Tall and Snow](https://stepmassive.com/best-hiking-gaiters-backpacking/) (stepmassive.com), 2026-11-04 — Date is the page's last update per search metadata (37 days before 2026-12-11).
+1. [Adventure Alan — How To Choose The Best Ankle Gaiters For Trail Running and Hiking](https://www.adventurealan.com/best-trail-running-gaiters/) (www.adventurealan.com). Updated 2026-06-08.
+2. [Running Gear Lab — Best Trail Running Gaiters In 2026](https://runninggearlab.com/best-trail-running-gaiters/) (runninggearlab.com). Updated 2026-11-30.
+3. [NextGait — Best Trail Running Gaiters: 10 Picks](https://nextgait.com/best-trail-running-gaiters/) (nextgait.com). Updated 2026-11-07.
+4. [StepMassive — Best Hiking Gaiters for Backpacking: Low, Tall and Snow](https://stepmassive.com/best-hiking-gaiters-backpacking/) (stepmassive.com). Updated 2026-11-04.
 5. [iRunFar — Best Running Gaiters of 2026](https://www.irunfar.com/best-running-gaiters) (www.irunfar.com), 2026-07-16 — Updated July 16, 2026 per the article's editor's note.
-6. [JoinHikes — 10 Best Trail Running Gaiters (2026): Light Picks for Sand & Rocks](https://joinhikes.com/best-trail-running-gaiters/) (joinhikes.com), 2026-11-06 — Date is the page's last update per search metadata (35 days before 2026-12-11).
+6. [JoinHikes — 10 Best Trail Running Gaiters (2026): Light Picks for Sand & Rocks](https://joinhikes.com/best-trail-running-gaiters/) (joinhikes.com). Updated 2026-11-06.
 7. [CleverHiker — Best Hiking Gaiters of 2026](https://www.cleverhiker.com/hiking/best-hiking-gaiters/) (www.cleverhiker.com), 2026-09-04 — Updated September 4, 2026 per the article's editor's note.
-8. [OutdoorGearLab — The Best Gaiters](https://www.outdoorgearlab.com/topics/climbing/best-gaiters?specs=n&sort_field=5) (www.outdoorgearlab.com), 2025-09-16 — Date is the page's last update per search metadata (451 days before 2026-12-11).
+8. [OutdoorGearLab — The Best Gaiters](https://www.outdoorgearlab.com/topics/climbing/best-gaiters?specs=n&sort_field=5) (www.outdoorgearlab.com). Updated 2025-09-16.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
