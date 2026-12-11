@@ -1,6 +1,6 @@
 ---
 title: "Best Running Shorts (2-in-1)"
-description: "Chafed inner thighs and a phone somersaulting in a pocket — two small things that have ruined uncountable long runs. The 2-in-1 short sews a compression…"
+description: "Chafed thighs and a phone somersaulting in a pocket ruin long runs. The 2-in-1 short solves both — judged by liner, pocket and inseam."
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
@@ -18,7 +18,7 @@ Liners come in three kinds with different anti-chafe logic. Compression liners a
 
 Pocket wisdom is about position. The comparisons verify it repeatedly: a phone rides steadiest in the liner's thigh pocket, pinned to the quad; an outer side pocket is the worst, slapping the leg every stride. RunningGear360 flags the size trap explicitly — pockets were validated against an iPhone 17 Pro, and a larger phone in a thick case disqualifies many “phone-friendly” pockets. Measure your own phone against the pocket before buying.
 
-![Runners mid-stride in a road race](/images/running-shorts-2.jpg)
+![Runner's legs mid-stride in yellow running shorts on an outdoor court](/images/running-shorts-yellow.jpg)
 
 ## Inseam: the third variable, decoded
 
@@ -26,7 +26,7 @@ The comparisons treat inseam as a use-case dial rather than a fashion one. Three
 
 > One test judges a 2-in-1 short: put the phone in and run a kilometre. If you can still remember it is there, it failed.
 
-![Marathon runner in shorts and singlet on a tree-lined street](/images/running-shorts-3.jpg)
+![Athlete stretching on a track in black running shorts](/images/running-shorts-stretch.jpg)
 
 ## Care, and the chafe that is not the short's fault
 
