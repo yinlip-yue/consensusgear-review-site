@@ -76,15 +76,15 @@ Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [REI — Ultralight Backpacking Basics](https://www.rei.com/learn/expert-advice/ultralight-backpacking.html) (www.rei.com), 2026-03-15 — Date is the page's last update per search metadata (270 days before 2026-12-11).
+1. [REI — Ultralight Backpacking Basics](https://www.rei.com/learn/expert-advice/ultralight-backpacking.html) (www.rei.com). Updated 2026-03-15.
 2. [The Smarter Play — Ultralight Backpacking Guide](https://thesmarterplay.com/sports/outdoor-adventure/ultralight-backpacking-guide) (thesmarterplay.com), 2026-06-18
-3. [Sitpack — Under 10 lb Base Weight: Ultralight Gear List That Works](https://sitpack.com/blogs/news/ultra-light-backpacking-gear-list) (sitpack.com), 2026-09-08 — Date is the page's last update per search metadata (94 days before 2026-12-11).
-4. [TrailPackHQ — Ultimate Ultralight Backpacking Camping Guide (2026)](https://www.trailpackhq.com/blog/ultimate-ultralight-backpacking-camping-guide-2026/) (www.trailpackhq.com), 2026-09-28 — Date is the page's last update per search metadata (74 days before 2026-12-11).
-5. [Switchback Travel — Best Ultralight Backpacks of 2026](https://www.switchbacktravel.com/backpacking/best-ultralight-backpacks) (www.switchbacktravel.com), 2026-05-12 — Date is the page's last update per search metadata (213 days before 2026-12-11).
-6. [Trail Peaches — What Ultralight Backpacking Gear Should I Get?](https://trailpeaches.com/what-ultralight-backpacking-gear-should-i-get/) (trailpeaches.com), 2026-11-30 — Date is the page's last update per search metadata (11 days before 2026-12-11).
-7. [Change Gear — Ultralight Backpacking Gear Guide](https://changegear.org/best/ultralight-backpacking-gear) (changegear.org), 2026-11-26 — Date is the page's last update per search metadata (15 days before 2026-12-11).
-8. [Best Trail Backpacks — How to Lighten Your Backpacking Pack Without Cutting Safety](https://besttrailbackpacks.com/how-to-lighten-your-hiking-backpack/) (besttrailbackpacks.com), 2026-11-29 — Date is the page's last update per search metadata (12 days before 2026-12-11).
-9. [Trail & Kale — Ultralight Backpacking Gear: The Complete Kit Guide](https://trailandkale.com/ultralight-backpacking-gear-guide/) (trailandkale.com), 2026-11-25 — Date is the page's last update per search metadata (16 days before 2026-12-11). Sponsored by REI, as disclosed on the page.
+3. [Sitpack — Under 10 lb Base Weight: Ultralight Gear List That Works](https://sitpack.com/blogs/news/ultra-light-backpacking-gear-list) (sitpack.com). Updated 2026-09-08.
+4. [TrailPackHQ — Ultimate Ultralight Backpacking Camping Guide (2026)](https://www.trailpackhq.com/blog/ultimate-ultralight-backpacking-camping-guide-2026/) (www.trailpackhq.com). Updated 2026-09-28.
+5. [Switchback Travel — Best Ultralight Backpacks of 2026](https://www.switchbacktravel.com/backpacking/best-ultralight-backpacks) (www.switchbacktravel.com). Updated 2026-05-12.
+6. [Trail Peaches — What Ultralight Backpacking Gear Should I Get?](https://trailpeaches.com/what-ultralight-backpacking-gear-should-i-get/) (trailpeaches.com). Updated 2026-11-30.
+7. [Change Gear — Ultralight Backpacking Gear Guide](https://changegear.org/best/ultralight-backpacking-gear) (changegear.org). Updated 2026-11-26.
+8. [Best Trail Backpacks — How to Lighten Your Backpacking Pack Without Cutting Safety](https://besttrailbackpacks.com/how-to-lighten-your-hiking-backpack/) (besttrailbackpacks.com). Updated 2026-11-29.
+9. [Trail & Kale — Ultralight Backpacking Gear: The Complete Kit Guide](https://trailandkale.com/ultralight-backpacking-gear-guide/) (trailandkale.com). Updated 2026-11-25. Sponsored by REI, as disclosed on the page.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
