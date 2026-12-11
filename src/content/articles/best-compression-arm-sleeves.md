@@ -69,14 +69,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [WellFizz — 5 Best Arm Sleeves For Running | Don't Let Sleeves Slip Mid-Run](https://wellfizz.com/best-arm-sleeves-for-running/) (wellfizz.com), 2026-06-16 — Date is the page's last update per search metadata (178 days before 2026-12-11).
+1. [WellFizz — 5 Best Arm Sleeves For Running | Don't Let Sleeves Slip Mid-Run](https://wellfizz.com/best-arm-sleeves-for-running/) (wellfizz.com). Updated 2026-06-16.
 2. [KathijoSkincare — Best Arm Compression Sleeves for Support and Recovery](https://kathijoskincare.com/best-arm-compression-sleeves/) (kathijoskincare.com), 2026-12-04
-3. [FitlyFast — 7 Best Arm Sleeve For Running | Don't Burn: Real Arm Sleeves](https://fitlyfast.com/best-arm-sleeve-for-running/) (fitlyfast.com), 2026-07-05 — Date is the page's last update per search metadata (159 days before 2026-12-11).
-4. [ProteinJug — 5 Best Running Arm Sleeves | UPF 50+ Without the Bicep Squeeze](https://proteinjug.com/best-running-arm-sleeves/) (proteinjug.com), 2026-06-08 — Date is the page's last update per search metadata (186 days before 2026-12-11).
+3. [FitlyFast — 7 Best Arm Sleeve For Running | Don't Burn: Real Arm Sleeves](https://fitlyfast.com/best-arm-sleeve-for-running/) (fitlyfast.com). Updated 2026-07-05.
+4. [ProteinJug — 5 Best Running Arm Sleeves | UPF 50+ Without the Bicep Squeeze](https://proteinjug.com/best-running-arm-sleeves/) (proteinjug.com). Updated 2026-06-08.
 5. [BarBend — Best Compression Arm Sleeves](https://barbend.com/best-compression-arm-sleeves/) (barbend.com), 2025-03-13
-6. [FlexWearLab — Best Arm Sleeves for Running Sun Protection in 2026](https://flexwearlab.com/performance-gear/best-arm-sleeves-running) (flexwearlab.com), 2026-10-19 — Date is the page's last update per search metadata (53 days before 2026-12-11).
-7. [MyHeartLivesHere — 7 Best Arm Sleeve for Running | Sun-Ready Arm Sleeves](https://myheartliveshere.com/best-arm-sleeve-for-running/) (myheartliveshere.com), 2026-11-29 — Date is the page's last update per search metadata (12 days before 2026-12-11).
-8. [UpbeatRun — 10 Best Compression Arm Sleeves for Marathon Runners in 2026](https://upbeatrun.com/best-compression-arm-sleeves-for-marathon/) (upbeatrun.com), 2026-10-29 — Date is the page's last update per search metadata (43 days before 2026-12-11).
+6. [FlexWearLab — Best Arm Sleeves for Running Sun Protection in 2026](https://flexwearlab.com/performance-gear/best-arm-sleeves-running) (flexwearlab.com). Updated 2026-10-19.
+7. [MyHeartLivesHere — 7 Best Arm Sleeve for Running | Sun-Ready Arm Sleeves](https://myheartliveshere.com/best-arm-sleeve-for-running/) (myheartliveshere.com). Updated 2026-11-29.
+8. [UpbeatRun — 10 Best Compression Arm Sleeves for Marathon Runners in 2026](https://upbeatrun.com/best-compression-arm-sleeves-for-marathon/) (upbeatrun.com). Updated 2026-10-29.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
