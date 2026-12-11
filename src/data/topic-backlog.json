@@ -70,26 +70,6 @@
     },
     {
       "category": "sport",
-      "notes": "Knee sleeves (lifting) are a different product from knee braces (running) — do not conflate them.",
-      "slug": "best-knee-sleeves-lifting",
-      "sourcesTarget": 8,
-      "status": "backlog",
-      "title": "Best Knee Sleeves for Lifting, by Scenario",
-      "type": "scenario-ranking",
-      "scenario": "Best for heavy squat days"
-    },
-    {
-      "category": "sport",
-      "notes": "Distinct angle from the basketball ankle-braces article — running use, fit inside a running shoe.",
-      "slug": "best-ankle-braces-running",
-      "sourcesTarget": 8,
-      "status": "backlog",
-      "title": "Best Ankle Braces for Running, by Scenario",
-      "type": "scenario-ranking",
-      "scenario": "Best for trail running on uneven ground"
-    },
-    {
-      "category": "sport",
       "notes": "Calf sleeves vs full compression socks/tights — a distinct product slice.",
       "slug": "best-calf-sleeves-running",
       "sourcesTarget": 8,
@@ -350,16 +330,6 @@
       "title": "Best Basketball Shoes for Guards, by Scenario",
       "type": "scenario-ranking",
       "scenario": "Best for quick guards"
-    },
-    {
-      "category": "sport",
-      "notes": "Knee pads for volleyball — protective gear, distinct from knee braces.",
-      "slug": "best-volleyball-knee-pads",
-      "sourcesTarget": 8,
-      "status": "backlog",
-      "title": "Best Volleyball Knee Pads, by Scenario",
-      "type": "scenario-ranking",
-      "scenario": "Best for frequent diving"
     },
     {
       "category": "sport",
