@@ -1,6 +1,6 @@
 ---
 title: "Best Hiking Socks: Darn Tough vs Smartwool vs the Rest"
-description: "Ask for hiking socks in any outdoor shop and you will likely be handed two names: Darn Tough and Smartwool. One from Vermont, one from Colorado; one…"
+description: "Darn Tough or Smartwool? The two were never competing at the same thing: one prints a lifetime guarantee, the other made softness its signature."
 category: "outdoor"
 type: "comparison"
 author: "David Coleman"
