@@ -73,14 +73,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [Runners Blueprint — Best Compression Calf Sleeves for Runners: 5 Picks](https://www.runnersblueprint.com/my-go-to-compression-leg-sleeves-for-runners-tried-tested-and-trail-proven/) (www.runnersblueprint.com), 2026-07-20 — Date is the page's last update per search metadata (144 days before 2026-12-11).
+1. [Runners Blueprint — Best Compression Calf Sleeves for Runners: 5 Picks](https://www.runnersblueprint.com/my-go-to-compression-leg-sleeves-for-runners-tried-tested-and-trail-proven/) (www.runnersblueprint.com). Updated 2026-07-20.
 2. [Vresence — Best Calf Compression Sleeves for Running and Recovery](http://vresence.co/best-calf-compression-sleeves/) (vresence.co), 2026-11-20
 3. [TheTestedHub — Compression Sleeves For Running: 5 Tested Picks](http://thetestedhub.com/guides/best-compression-sleeves-for-running/) (thetestedhub.com) — No publication date is shown on the page; crawled December 2026. Content references current models.
 4. [KitchenSty — Top 6 Calf Compression Sleeve Picks For Runners And Athletes](https://kitchensty.com/calf-compression-sleeve/) (kitchensty.com), 2026-12-04
-5. [WellFizz — 5 Best Calf Compression Sleeve For Running | 20-30 mmHg Relief](https://wellfizz.com/best-calf-compression-sleeve-for-running/) (wellfizz.com), 2026-06-17 — Date is the page's last update per search metadata (177 days before 2026-12-11).
-6. [Aquamarine Power — 8 Best Compression Sleeves for Trail Running October 2026](https://www.aquamarinepower.com/best-compression-sleeves-for-trail-running/) (www.aquamarinepower.com), 2026-08-05 — Date is the page's last update per search metadata (128 days before 2026-12-11).
-7. [RunnersPicks — Best Calf Compression Sleeves for Runners 2026](https://www.runnerspicks.com/blog/best-calf-compression-sleeves-2026/) (www.runnerspicks.com), 2026-07-23 — Date is the page's last update per search metadata (141 days before 2026-12-11).
-8. [Treeline Review — Best Calf Compression Sleeves of 2026](https://www.treelinereview.com/gearreviews/best-calf-compression-sleeves) (www.treelinereview.com), 2026-11-06 — Date is the page's last update per search metadata (35 days before 2026-12-11).
+5. [WellFizz — 5 Best Calf Compression Sleeve For Running | 20-30 mmHg Relief](https://wellfizz.com/best-calf-compression-sleeve-for-running/) (wellfizz.com). Updated 2026-06-17.
+6. [Aquamarine Power — 8 Best Compression Sleeves for Trail Running October 2026](https://www.aquamarinepower.com/best-compression-sleeves-for-trail-running/) (www.aquamarinepower.com). Updated 2026-08-05.
+7. [RunnersPicks — Best Calf Compression Sleeves for Runners 2026](https://www.runnerspicks.com/blog/best-calf-compression-sleeves-2026/) (www.runnerspicks.com). Updated 2026-07-23.
+8. [Treeline Review — Best Calf Compression Sleeves of 2026](https://www.treelinereview.com/gearreviews/best-calf-compression-sleeves) (www.treelinereview.com). Updated 2026-11-06.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
