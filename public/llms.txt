@@ -7,20 +7,24 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 37 syntheses, one new synthesis published every day.
+- Articles: 65 syntheses, one new synthesis published every day.
 - Contact: see /contact/
 
 ## Categories
 
-- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (12 articles)
-- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (14 articles)
-- Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (10 articles)
+- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (16 articles)
+- Sport: Sports performance gear: running shoes, knee and ankle braces, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (31 articles)
+- Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, smart protective gear. (17 articles)
 - Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (1 articles)
 
 ## Articles
 
 ### Outdoor
 
+- [Best Headlamps for Trail Running, by Scenario](/articles/best-headlamps-trail-running/): Eight published guides agree: the box lumen number is the least useful figure. Usable lumens, burn time and waterproofing decide a trail headlamp.
+- [Best Trail Running Gaiters, by Scenario](/articles/best-trail-running-gaiters/): Eight published guides on trail running gaiters: Dirty Girl for dry dust, Kahtoola for mixed ground, Altra for Altra shoes — and why fit beats brand.
+- [Best Multiday Trekking Backpacks, by Scenario](/articles/best-trekking-backpacks-multiday/): Eight published reviews on multiday packs: Osprey Atmos leads for most hikers, Gregory Baltoro for heavy loads, and fit plus load rating decide the rest.
+- [Best Approach Shoes for Hiking and Scrambling](/articles/best-trekking-shoes-approach/): Eight published reviews on approach shoes: the La Sportiva TX4 Evo leads for all-round use, the TX Guide for technical rock, and fit decides the rest.
 - [How to Build a Lightweight Hiking Kit Without Buying Everything Twice](/articles/how-to-build-lightweight-hiking-kit/): Nine published guides agree on the order: weigh what you own, fix the Big Three first, and buy the pack last. The weight targets, compared.
 - [Best 3-Season Tents for Backpacking, by Scenario](/articles/best-3-season-tents-backpacking/): Three-season backpacking tents ranked by trip type — ultralight solo, two-person comfort, or budget — from eight published 2026 reviews.
 - [Best Shell Jackets for Hiking in the Rain, by Scenario](/articles/best-shell-jackets-hiking-rain/): Rain jackets ranked by the situation you will actually hike in — sustained rain, overheating, budget, or ultralight — from eight published 2026 reviews.
@@ -36,6 +40,23 @@
 
 ### Sport
 
+- [Blister Prevention and Care: What Actually Works](/articles/best-blister-care-kits/): Eight published guides agree: prevention beats treatment, tape the hot spot before it blisters, and a hydrocolloid cover is what heals one that forms.
+- [Best Calf Sleeves for Running, by Scenario](/articles/best-calf-sleeves-running/): Eight roundups agree: 20-30 mmHg graduated compression is the firm standard, CEP sets it, and the right sleeve depends on heat, shin splints or budget.
+- [Best Cold-Weather Running Gear, by Scenario](/articles/best-cold-weather-running-gear/): Nine guides agree on the system: a sweat-wicking base layer, insulation, a wind shell, and warm hands, head and feet — sized by temperature.
+- [Best Compression Arm Sleeves for Running](/articles/best-compression-arm-sleeves/): Eight published roundups agree: UPF 50+ is the baseline, silicone grip stops the slide, and the best sleeve depends on sun, cold or compression.
+- [Best Road Cycling Helmets, by Scenario](/articles/best-cycling-helmets-road/): Eight helmet roundups agree on the essentials: a certified shell, rotational protection, ventilation that suits your riding, and a fit that stays put.
+- [Best Road Cycling Shoes, by Scenario](/articles/best-cycling-shoes-road/): Eight shoe roundups agree on the trade-off: stiffness for power transfer against comfort and walkability, with fit deciding more than price.
+- [Best Electrolyte Drinks for Running, Compared](/articles/best-electrolyte-drinks-running/): Eight published comparisons agree: choose by sodium per serving, not by flavour. LMNT leads on sodium, Nuun on value, Skratch on fuel-plus-sodium.
+- [Best Massage Sticks (Roller Sticks) for Runners](/articles/best-foam-roller-sticks/): Eight published roundups agree: foam beats beads for comfort, a rigid core beats a bendy one for pressure, and length decides where a stick works.
+- [Ice Baths for Recovery: What the Evidence Actually Shows](/articles/best-ice-baths-recovery/): The evidence on ice baths is mixed: soreness eases for days, but regular plunges after lifting can blunt strength gains. What eight sources show.
+- [Best Massage Balls for Runners, by Scenario](/articles/best-massage-balls/): Eight roundups agree on the basics: a firm 2.5-inch ball covers most knots, softer balls suit bony spots, and no lab test ranks them.
+- [Best Recovery Boots (Pneumatic Compression) for Runners, by Scenario](/articles/best-recovery-boots-compression/): Eight published guides agree: Normatec 3 is the benchmark, hose-free boots are the convenience upgrade, and budget boots cover the same job for far less.
+- [Best Resistance Bands for Runners' Strength Work, by Scenario](/articles/best-resistance-bands-strength/): Eight published guides agree on the shape of a good band kit: loops for hips and glutes, tubes for rows, and ratings you cannot compare across brands.
+- [Best Running Belts and Waist Packs, by Scenario](/articles/best-running-belts-waist-packs/): Eight published guides agree: bounce is the deciding test, and fit sets it, not brand. Naked wins on capacity, FlipBelt on simplicity.
+- [Best Winter Running Gloves, by Scenario](/articles/best-running-gloves-winter/): Ten published reviews agree: mittens beat gloves in deep cold, windproofing matters more than insulation, and touchscreen fingers are now standard.
+- [Best Sports Glasses for Running and Cycling, by Scenario](/articles/best-sports-glasses-running-cycling/): Eight published reviews agree: fit and lens behaviour beat brand and price. Tifosi wins on value, ROKA on weight, photochromic on changeable light.
+- [Best Sunscreen for Outdoor Athletes, by Scenario](/articles/best-sports-sunscreen/): Eight published roundups agree: 80-minute water resistance beats a bigger SPF number, non-drip formulas save your eyes, and sticks win on the face.
+- [How to Choose Compression Tights: Graduated Compression, Fit, and When They Help](/articles/how-to-choose-compression-tights/): Eight published guides agree on the basics: buy by graduated compression in mmHg, measure first, and match the tight to the run. The fit rules, compared.
 - [Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It](/articles/kinesiology-muscle-tape-explainer/): What kinesiology tape is, what the evidence actually shows, and how to choose it — from a 2026 BMJ evidence overview and recent meta-analyses.
 - [Best Performance Running Shoes for Marathon, by Scenario](/articles/marathon-shoes/): On marathon morning nearly everyone wears carbon plates, but eight outlets crown different shoes. The right one depends on your race, stride and feet.
 - [Best Daily Trainer Running Shoes 2026, by Scenario](/articles/daily-trainer/): If you could keep one pair of shoes, it would be the daily trainer. The roundups agree more than you'd think — the question is which runs fill your week.
@@ -53,6 +74,13 @@
 
 ### Hardcore Tech
 
+- [Best Arm-Based Heart-Rate Monitors, Compared](/articles/best-heart-rate-monitors-arm/): Five arm-based heart-rate monitors compared across eight published reviews: Polar, COROS and Wahoo on accuracy, battery, swimming and price.
+- [Best Heated Vests for Cold Outdoor Days](/articles/best-heated-vests-outdoor/): Eight published reviews agree on one thing: judge a heated vest by its high-setting runtime, not the headline hours. The vests, compared by scenario.
+- [Best Cycling Power Meters, Compared](/articles/best-power-meters-cycling/): Pedals, cranks or spiders? Eight guides agree the right power meter depends on your bikes, your cleats and your budget — not the headline accuracy.
+- [Best Running Safety Lights for Night Running](/articles/best-running-safety-lights/): Eight published roundups agree: seeing and being seen are two different jobs, 500 lumens is the chest-light standard, and the Tracer2 is the benchmark.
+- [Best Sleep Trackers for Recovery, Compared](/articles/best-sleep-trackers-recovery/): Eight published reviews on sleep trackers: Oura leads on staging accuracy, WHOOP on recovery coaching, and no consumer device matches a sleep lab.
+- [Best Smart Scales for Tracking Body Composition, Compared](/articles/best-smart-scales-body-composition/): Eight published reviews on smart scales: Withings leads on accuracy and apps, Renpho and Wyze win on price — body fat is a trend, not a lab result.
+- [Best Sports Bands for Recovery Tracking, Compared](/articles/best-sports-bands-recovery-tracking/): Eight published comparisons agree: Oura leads on overnight HRV evidence, WHOOP on coaching, Garmin on owning the device outright. The costs, compared.
 - [COROS Vertix 4: A Brilliant Expedition Watch With a Price Problem](/articles/coros-vertix-4/): COROS's best Vertix ever packs a 3,500-nit AMOLED display, free satellite maps and 48-hour GPS — but at $799 it faces a $749 Garmin and a $599 Suunto.
 - [Best GPS Bike Computers: Garmin Edge vs Wahoo vs Hammerhead](/articles/bike-computers/): A bike computer is really an ecosystem purchase: Garmin sells depth, Wahoo sells calm, Hammerhead sells the screen — and COROS owns battery life.
 - [Best Budget GPS Watches Under $300](/articles/budget-gps-watches/): Under $300, the watch market flipped: COROS packs dual-band GPS and huge battery into the low $200s, Suunto is back, and Garmin defends its ecosystem.
