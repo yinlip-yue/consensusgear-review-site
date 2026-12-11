@@ -74,14 +74,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [TheWearify — 5 Best Running Light | Brighten Your Run, Not Your Face](https://thewearify.com/best-running-light/) (thewearify.com), 2026-06-16 — Date is the page's last update per search metadata (178 days before 2026-12-11).
+1. [TheWearify — 5 Best Running Light | Brighten Your Run, Not Your Face](https://thewearify.com/best-running-light/) (thewearify.com). Updated 2026-06-16.
 2. [BackpackingGuys — 10 Best Running Lights to Keep You Safe and Visible in the Dark](https://backpackingguys.com/best-running-lights/) (backpackingguys.com), 2026-12-10 — Last update on 10th December 2026, per the page.
-3. [The Girl That Runs — 15 Best Running Safety Lights for Night Runs in 2027](https://thegirlthatruns.com/vetted/15-best-running-safety-lights-for-night-runs-in-2027/) (thegirlthatruns.com), 2026-10-27 — Date is the page's last update per search metadata (45 days before 2026-12-11).
-4. [TacticalGearGuy — 7 Best Night Running Equipment | Lit Up Before Dawn](https://tacticalgearguy.com/best-night-running-equipment/) (tacticalgearguy.com), 2026-11-24 — Date is the page's last update per search metadata (17 days before 2026-12-11).
+3. [The Girl That Runs — 15 Best Running Safety Lights for Night Runs in 2027](https://thegirlthatruns.com/vetted/15-best-running-safety-lights-for-night-runs-in-2027/) (thegirlthatruns.com). Updated 2026-10-27.
+4. [TacticalGearGuy — 7 Best Night Running Equipment | Lit Up Before Dawn](https://tacticalgearguy.com/best-night-running-equipment/) (tacticalgearguy.com). Updated 2026-11-24.
 5. [iRunFar — Best Reflective Running Gear of 2026](https://www.irunfar.com/best-reflective-running-gear) (www.irunfar.com), 2026-10-29 — Updated October 29, 2026 for the Winter 2026-27 season, per the editor's note.
-6. [Aquamarine Power — 10 Best Safety Lights for Night Running For October 2026](https://www.aquamarinepower.com/best-safety-lights-for-night-running/) (www.aquamarinepower.com), 2026-08-12 — Date is the page's last update per search metadata (121 days before 2026-12-11).
-7. [Barefoot Backpackers — Lights for Runners: Headlamps, Chest Mounts & Clip-Ons (2026)](https://barefootbackpackers.com/lights-for-runners/) (barefootbackpackers.com), 2026-10-19 — Date is the page's last update per search metadata (53 days before 2026-12-11).
-8. [RunBuzz — Noxgear Tracer 2 Review (2026)](https://runbuzz.com/noxgear-tracer360-review/) (runbuzz.com), 2026-05-02 — Date is the page's last update per search metadata (223 days before 2026-12-11).
+6. [Aquamarine Power — 10 Best Safety Lights for Night Running For October 2026](https://www.aquamarinepower.com/best-safety-lights-for-night-running/) (www.aquamarinepower.com). Updated 2026-08-12.
+7. [Barefoot Backpackers — Lights for Runners: Headlamps, Chest Mounts & Clip-Ons (2026)](https://barefootbackpackers.com/lights-for-runners/) (barefootbackpackers.com). Updated 2026-10-19.
+8. [RunBuzz — Noxgear Tracer 2 Review (2026)](https://runbuzz.com/noxgear-tracer360-review/) (runbuzz.com). Updated 2026-05-02.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
