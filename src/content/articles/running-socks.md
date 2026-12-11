@@ -1,6 +1,6 @@
 ---
 title: "Best Running Socks to Stop Blisters"
-description: "When a long run ends in blisters, most people blame the shoes. Read the serious anti-blister sock reviews side by side, though, and their first advice is…"
+description: "When a long run ends in blisters, most people blame the shoes. The serious sock reviews say change the socks first — and seat you by where blisters appear."
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
