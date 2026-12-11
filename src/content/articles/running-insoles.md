@@ -1,6 +1,6 @@
 ---
 title: "Best Insoles for Running and Plantar Fasciitis, by Scenario"
-description: "The stock insole in your running shoe is a sock with delusions of grandeur. For runners whose heels hurt most on the first steps of the morning, we read…"
+description: "Your stock insole is a sock with delusions of grandeur. For runners whose heels hurt on the first morning steps, they converge on one shape, not a brand."
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
@@ -24,7 +24,7 @@ From there, the lists sort by foot and shoe. High arches, or roomy trainers and 
 
 iRunFar's team tested insoles across pavement and technical trails for months and crowned a different winner for people who are still running: the Currex RunPro, a low-profile, flexible-shell insole that matches a racing shoe's factory liner for thickness while adding real support — the same model both plantar-fasciitis guides name as the pick for shoes where a thicker insole will not fit. iRunFar's budget and cushion slots go to the Powerstep Bridge, and its moldable pick to the Sole Performance Medium. Read together: manage heel pain with the Pinnacle family, run in the RunPro, and do not expect one insole to be best at both jobs.
 
-![Runner's red running shoes mid-stride on pavement](/images/running-insoles-3.jpg)
+![Pair of blue contoured running insoles with arch support next to a white running shoe](/images/running-insoles-blue.jpg)
 
 Knowing when to stop shopping is part of this article's honesty, so here is the trial protocol the clinical guide implies. Give one insole a fair test: two weeks of ordinary training, judged on the pain's behaviour across the whole day rather than during the run alone, because heel pain keeps its own schedule and often reports at the first steps of the morning. Change one variable at a time — an insole swapped the same week as new shoes and doubled mileage teaches you nothing. And keep the factory liner you removed; if the aftermarket insole is worse, the experiment should cost you nothing but the trial.
 
