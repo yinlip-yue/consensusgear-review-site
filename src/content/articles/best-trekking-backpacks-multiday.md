@@ -69,14 +69,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [The Ranks — Best Backpacking Backpacks (2026): Multi-Day Packs](https://www.the-ranks.com/rankings/best-internal-frame-backpacks-for-multi-day-hiking) (www.the-ranks.com), 2026-11-30 — Updated November 30, 2026 per the article page.
+1. [The Ranks — Best Backpacking Backpacks (2026): Multi-Day Packs](https://www.the-ranks.com/rankings/best-internal-frame-backpacks-for-multi-day-hiking) (www.the-ranks.com). Updated 2026-11-30.
 2. [CleverHiker — Best Backpacking Backpacks of 2026](https://www.cleverhiker.com/backpacking/best-backpacking-backpacks/) (www.cleverhiker.com), 2026-10-08 — Updated October 8, 2026 per the article's editor's note.
-3. [Peak Gear Guide — Best Backpacking Backpacks 2026: 9 Compared](https://peakgearguide.com/best/backpacking-backpacks) (peakgearguide.com), 2026-04-24 — Date is the page's last update per search metadata (231 days before 2026-12-11).
-4. [Best for Backpacking — Osprey Atmos AG 65 vs Atmos AG LT 65 vs Gregory Paragon 60 vs Gossamer Gear Mariposa 60: Best Multi-Day Backpack, Compared](https://www.bestforbackpacking.com/best-backpacks-for-backpacking/) (www.bestforbackpacking.com), 2026-10-12 — Date is the page's last update per search metadata (60 days before 2026-12-11).
-5. [Switchback Travel — Best Backpacking Backpacks of 2026](https://www.switchbacktravel.com/backpacking/best-backpacks) (www.switchbacktravel.com), 2026-09-03 — Date is the page's last update per search metadata (99 days before 2026-12-11).
-6. [OutdoorGearLab — Best Backpacking Backpacks of 2026 | Tested & Ranked](https://www.outdoorgearlab.com/topics/camping-and-hiking/best-backpacks-backpacking?specs=n&n=15&sort_field=) (www.outdoorgearlab.com), 2026-05-14 — Date is the page's last update per search metadata (211 days before 2026-12-11).
-7. [Arizona Backpacking — Best Backpacking Packs of 2026: Tested on Arizona Trails](https://www.arizonabackpacking.com/best-backpacking-packs-2026/) (www.arizonabackpacking.com), 2026-09-02 — Updated September 2, 2026 per the article page.
-8. [TruePicked — The 6 Best Backpacking Packs of 2026 (2,400+ Reviews Analyzed)](https://truepicked.com/outdoor/best-backpacking-packs/) (truepicked.com), 2026-03-29 — Updated March 29, 2026 per the article page.
+3. [Peak Gear Guide — Best Backpacking Backpacks 2026: 9 Compared](https://peakgearguide.com/best/backpacking-backpacks) (peakgearguide.com). Updated 2026-04-24.
+4. [Best for Backpacking — Osprey Atmos AG 65 vs Atmos AG LT 65 vs Gregory Paragon 60 vs Gossamer Gear Mariposa 60: Best Multi-Day Backpack, Compared](https://www.bestforbackpacking.com/best-backpacks-for-backpacking/) (www.bestforbackpacking.com). Updated 2026-10-12.
+5. [Switchback Travel — Best Backpacking Backpacks of 2026](https://www.switchbacktravel.com/backpacking/best-backpacks) (www.switchbacktravel.com). Updated 2026-09-03.
+6. [OutdoorGearLab — Best Backpacking Backpacks of 2026 | Tested & Ranked](https://www.outdoorgearlab.com/topics/camping-and-hiking/best-backpacks-backpacking?specs=n&n=15&sort_field=) (www.outdoorgearlab.com). Updated 2026-05-14.
+7. [Arizona Backpacking — Best Backpacking Packs of 2026: Tested on Arizona Trails](https://www.arizonabackpacking.com/best-backpacking-packs-2026/) (www.arizonabackpacking.com). Updated 2026-09-02.
+8. [TruePicked — The 6 Best Backpacking Packs of 2026 (2,400+ Reviews Analyzed)](https://truepicked.com/outdoor/best-backpacking-packs/) (truepicked.com). Updated 2026-03-29.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
