@@ -1,6 +1,6 @@
 ---
 title: "Best Trekking Poles"
-description: "Trekking poles top the “can't go back” list in outdoor gear: they take impact off your knees downhill and recruit your upper body uphill. The choosing…"
+description: "Poles take impact off your knees downhill and recruit the upper body uphill. Carbon or aluminium, folding or telescopic — terrain and use write the answer."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Anna Weber"
