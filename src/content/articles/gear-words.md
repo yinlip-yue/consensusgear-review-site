@@ -1,6 +1,6 @@
 ---
 title: "Gear Words in Plain Language: mmHg, BOA, GSM, Denier & Micron"
-description: "Product pages speak a special language: numbers plus units, scientific-looking and reader-repelling. What does 23–25 mmHg actually mean? How do 150 GSM…"
+description: "Product pages speak a special language of numbers and units. This guide translates the five that run sports gear: mmHg, BOA, GSM, denier and micron."
 category: "tech"
 type: "explainer"
 author: "David Coleman"
