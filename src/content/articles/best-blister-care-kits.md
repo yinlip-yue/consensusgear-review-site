@@ -68,14 +68,14 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 Sources consulted:
 
-1. [RunningGearLab — Best Blister Prevention Products For Runners (2026)](https://runninggearlab.com/best-blister-prevention-products-for-runners/) (runninggearlab.com), 2026-09-02 — Date is the page's last update per search metadata (100 days before 2026-12-11).
+1. [RunningGearLab — Best Blister Prevention Products For Runners (2026)](https://runninggearlab.com/best-blister-prevention-products-for-runners/) (runninggearlab.com). Updated 2026-09-02.
 2. [ShelterTactics — Best Blister Care for a Long Walk Home: The Kit That Prevents the Limp](https://sheltertactics.com/best-blister-kit/) (sheltertactics.com), 2026-12-09
-3. [The Girl That Runs — 12 Best Blister Bandage Kits for Trail Runners to Keep Your Feet Comfortable](https://thegirlthatruns.com/vetted/best-blister-bandage-kits-trail-runners/) (thegirlthatruns.com), 2026-07-28 — Date is the page's last update per search metadata (136 days before 2026-12-11).
-4. [BaseCampList — 9 Best Blister Prevention Kits (2026 Review Guide)](https://basecamplist.com/best-blister-prevention-kit/) (basecamplist.com), 2026-08-14 — Date is the page's last update per search metadata (119 days before 2026-12-11).
+3. [The Girl That Runs — 12 Best Blister Bandage Kits for Trail Runners to Keep Your Feet Comfortable](https://thegirlthatruns.com/vetted/best-blister-bandage-kits-trail-runners/) (thegirlthatruns.com). Updated 2026-07-28.
+4. [BaseCampList — 9 Best Blister Prevention Kits (2026 Review Guide)](https://basecamplist.com/best-blister-prevention-kit/) (basecamplist.com). Updated 2026-08-14.
 5. [Backcountry Medical Guides — Real-World Trail Tips: Feet First](https://www.backcountrymedicalguides.org/field-notes/2026/7/15/real-world-trail-tips-feet-first) (www.backcountrymedicalguides.org), 2026-07-15
-6. [Michigan Foot Doctors — Foot Blisters 2026: Prevention & Treatment for Runners](https://www.michiganfootdoctors.com/foot-blisters-prevention-treatment-runners-guide/) (www.michiganfootdoctors.com), 2026-07-18 — Date is the page's last update per search metadata (146 days before 2026-12-11).
-7. [Active Travel Magazines — How to Prevent Blisters Hiking: How to Prevent and Treat](https://activetravelmagazines.com/outdoors/prevent-treat-blisters-long-hikes/) (activetravelmagazines.com), 2026-10-31 — Date is the page's last update per search metadata (41 days before 2026-12-11).
-8. [Sports Injury Physio — Running blisters – Causes, prevention, and treatment](https://www.sports-injury-physio.com/post/running-blisters-causes-prevention-and-treatment) (www.sports-injury-physio.com), 2026-11-06 — Date is the page's last update per search metadata (35 days before 2026-12-11).
+6. [Michigan Foot Doctors — Foot Blisters 2026: Prevention & Treatment for Runners](https://www.michiganfootdoctors.com/foot-blisters-prevention-treatment-runners-guide/) (www.michiganfootdoctors.com). Updated 2026-07-18.
+7. [Active Travel Magazines — How to Prevent Blisters Hiking: How to Prevent and Treat](https://activetravelmagazines.com/outdoors/prevent-treat-blisters-long-hikes/) (activetravelmagazines.com). Updated 2026-10-31.
+8. [Sports Injury Physio — Running blisters – Causes, prevention, and treatment](https://www.sports-injury-physio.com/post/running-blisters-causes-prevention-and-treatment) (www.sports-injury-physio.com). Updated 2026-11-06.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
