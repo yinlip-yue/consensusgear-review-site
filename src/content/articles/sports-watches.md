@@ -1,6 +1,6 @@
 ---
 title: "Best Sports Watches for Training Load & Recovery, Compared"
-description: "Training load, readiness, body battery — every morning your sports watch hands you a number and tells you whether to train or rest. But wear a Garmin and…"
+description: "Garmin and Polar can advise opposite things on the same morning. Training load, readiness and body battery are not the same score on different platforms."
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"
