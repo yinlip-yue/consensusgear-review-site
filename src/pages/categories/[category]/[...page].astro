@@ -1,0 +1,80 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import { CATEGORIES } from '../../../config';
+
+export async function getStaticPaths({ paginate }) {
+  const allArticles = await getCollection('articles');
+  return CATEGORIES.flatMap((c) => {
+    const catArticles = allArticles
+      .filter((a) => a.data.category === c.slug)
+      .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+    return paginate(catArticles, {
+      params: { category: c.slug },
+      props: { category: c },
+      pageSize: 30,
+    });
+  });
+}
+
+const { category, page } = Astro.props;
+// Complaint List is not a review synthesis: user pain points / unmet
+// needs, max 5 per edition. Give it its own page copy.
+const isComplaintList = category.slug === 'complaint-list';
+const pageTitle = isComplaintList
+  ? 'Complaint List'
+  : `${category.label} syntheses`;
+const pageDescription = isComplaintList
+  ? 'User pain points and unmet needs in sports gear — each one a product waiting to be built. For athletes and founders.'
+  : `Synthesis reviews for ${category.label.toLowerCase()} — many published reviews, one clear conclusion. Not hands-on tested.`;
+const pageLede = isComplaintList
+  ? 'Sports-gear problems nobody has fixed yet. Each complaint is an unmet need — and an unmet need is a business waiting to happen.'
+  : `Syntheses of published reviews for ${category.label.toLowerCase()}. No hands-on testing claimed; every conclusion traces back to its sources.`;
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+>
+  <h1>{category.label}</h1>
+  <p class="lede">
+    {pageLede}
+  </p>
+  {page.total === 0 ? (
+    <p>No syntheses in this category yet. New syntheses publish once a day.</p>
+  ) : (
+    <>
+      <p class="meta" aria-live="polite">
+        Page {page.currentPage} of {page.lastPage} · Showing {page.data.length} of {page.total} syntheses.
+      </p>
+      <div class="grid">
+        {page.data.map((a) => (
+          <ArticleCard
+            slug={a.slug}
+            title={a.data.title}
+            description={a.data.description}
+            category={a.data.category}
+            type={a.data.type}
+            author={a.data.author}
+            date={a.data.date}
+            sourcesCount={a.data.sourcesCount}
+            ownBrand={a.data.ownBrand}
+            heroImage={a.data.heroImage}
+            heroAlt={a.data.heroAlt}
+          />
+        ))}
+      </div>
+      {page.lastPage > 1 && (
+        <nav class="pagination" aria-label="Pages">
+          {page.url.prev && <a href={page.url.prev}>← Prev</a>}
+          {Array.from({ length: page.lastPage }, (_, i) => i + 1).map((n) => (
+            n === page.currentPage
+              ? <span class="page-current" aria-current="page">{n}</span>
+              : <a href={n === 1 ? `/categories/${category.slug}/` : `/categories/${category.slug}/${n}/`}>{n}</a>
+          ))}
+          {page.url.next && <a href={page.url.next}>Next →</a>}
+        </nav>
+      )}
+    </>
+  )}
+</BaseLayout>
