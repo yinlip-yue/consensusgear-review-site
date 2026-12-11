@@ -1,6 +1,6 @@
 ---
-title: "Garmin vs COROS vs Polar: Which Training Watch"
-description: "“Garmin or COROS?” may be the most-asked question in sports watches, with Polar perpetually underestimated beside them. The flagships no longer separate…"
+title: "Garmin vs COROS vs Polar: Which Training Watch Should You Buy?"
+description: "Garmin or COROS — with Polar perpetually underestimated. The flagships no longer split on GPS or heart rate, but on what happens after you press stop."
 category: "tech"
 type: "comparison"
 author: "Ryan Cooper"
