@@ -7,13 +7,13 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 65 syntheses, with new syntheses added regularly.
+- Articles: 66 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
 
 - Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (16 articles)
-- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (31 articles)
+- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (32 articles)
 - Hardcore Tech: Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones. (17 articles)
 - Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (1 articles)
 
@@ -40,6 +40,7 @@
 
 ### Sport
 
+- [Best Vibrating Foam Rollers, by Scenario](/articles/best-foam-rollers-vibration/): Eight sources compared: five speeds and 3 hours, a firm contoured shell, a narrow targeted roller, or a budget five-speed — by scenario.
 - [Blister Prevention and Care: What Actually Works](/articles/best-blister-care-kits/): Eight published guides agree: prevention beats treatment, tape the hot spot before it blisters, and a hydrocolloid cover is what heals one that forms.
 - [Best Calf Sleeves for Running, by Scenario](/articles/best-calf-sleeves-running/): Eight roundups agree: 20-30 mmHg graduated compression is the firm standard, CEP sets it, and the right sleeve depends on heat, shin splints or budget.
 - [Best Cold-Weather Running Gear, by Scenario](/articles/best-cold-weather-running-gear/): Nine guides agree on the system: a sweat-wicking base layer, insulation, a wind shell, and warm hands, head and feet — sized by temperature.
