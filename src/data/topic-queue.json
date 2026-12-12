@@ -560,10 +560,11 @@
           "notes": "Follow-up to the foam-rollers article — vibration as the differentiator. Battery life and intensity levels matter.",
           "slug": "best-foam-rollers-vibration",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "Best Vibrating Foam Rollers, by Scenario",
           "type": "scenario-ranking",
-          "scenario": "Best for deep-tissue work"
+          "scenario": "Best for deep-tissue work",
+          "publishedDate": "2026-12-12"
         }
       ]
     },
