@@ -41,14 +41,14 @@ Three disagreements are worth stating plainly. First, the best overall: Garage G
 
 | Product | Scenario | What reviewers agree on | Evidence |
 | --- | --- | --- | --- |
-| Kieba Lacrosse Balls (pair) | Best cheap start | Ezvid Wiki's number-one pick: a pair of solid rubber balls at 2.5 inches that hold their shape under full body weight, so pressure goes deep into the back, hips and the arch of the foot. (Ezvid Wiki) | Multiple published reviews |
+| Kieba Lacrosse Balls (pair) | Best cheap start | Ezvid Wiki's number-one pick: a pair of solid rubber balls at 2.5 inches that hold their shape under full body weight, so pressure goes deep into the back, hips and the arch of the foot. (Ezvid Wiki) | One published review (Ezvid Wiki) |
 | Yoga Tune Up Therapy Balls | Best for back pain and bony spots | Garage Gym Reviews' best massage ball for back pain; grippy and a little squishy, they knead a muscle instead of skidding over it and go easier on bony spots. (Garage Gym Reviews; Ezvid Wiki) | Multiple published reviews |
-| TriggerPoint MB5 | Best for large muscles | A wide 5-inch foam ball that spreads body weight instead of digging into one point, suited to glutes, hips and the upper back. (Ezvid Wiki) | Multiple published reviews |
+| TriggerPoint MB5 | Best for large muscles | A wide 5-inch foam ball that spreads body weight instead of digging into one point, suited to glutes, hips and the upper back. (Ezvid Wiki) | One published review (Ezvid Wiki) |
 | Pro-Tec Orb Extreme Mini | Best for targeted deep release | A compact 3-inch ball with firmer bumps for single-point release on feet, neck, shoulder blade, hamstring and calf; the deep-release pick in several runner roundups. (Rebooted Body; Walking With Nora) | Multiple published reviews |
 | TriggerPoint MobiPoint | Best for feet and small areas | A compact 2-inch ball made for precise work on small areas, named the foot-targeting pick in the runner roundups. (Rebooted Body; Walking With Nora) | Multiple published reviews |
 | Hyperice Hypersphere Go | Best vibrating ball | A palm-size ball that vibrates at low, medium or high while you roll on it; Garage Gym Reviews names the Hypersphere its best vibrating massage ball. (Ezvid Wiki; Garage Gym Reviews) | Multiple published reviews |
 | RAD Rounds (set of 3) | Best adjustable set | Three silicone balls in distinct sizes and densities, so pressure can vary across muscle groups; the best adjustable set in the runner roundups. (Walking With Nora; Well Natural Health) | Multiple published reviews |
-| 5Billion Peanut Ball | Best for the muscles along the spine | Shaped like a peanut, it presses the muscles on both sides of the spine while the groove in the middle skips the bone. (Ezvid Wiki) | Multiple published reviews |
+| 5Billion Peanut Ball | Best for the muscles along the spine | Shaped like a peanut, it presses the muscles on both sides of the spine while the groove in the middle skips the bone. (Ezvid Wiki) | One published review (Ezvid Wiki) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
