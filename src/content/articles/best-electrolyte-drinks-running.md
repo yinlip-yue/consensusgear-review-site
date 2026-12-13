@@ -62,8 +62,8 @@ The sequence the sources converge on is: decide the job first (daily run, long h
 | Precision Fuel & Hydration PH 1000 / PH 1500 | Ultras, dialled-in sodium | PH 1000 gives 500 mg sodium per 500 ml sachet and PH 1500 gives 750 mg; tabs come in 250, 500, 750 and 1500 mg options. (MoveWell; GetEvident; RunnersPicks) | Multiple published reviews |
 | DripDrop | Fast rehydration, ORS-style | 330 mg sodium and 7 g of sugar in just 8 ounces of water, about 1,390 mg sodium per litre — closest to the WHO oral rehydration formula. (MoveWell; ASweatLife) | Multiple published reviews |
 | Ultima Replenisher | Low sodium, zero sugar, easy days | Only 55 mg sodium with 250 mg potassium and 100 mg magnesium, no sugar or calories; the low-sodium pick for easy days. (MoveWell; ASweatLife) | Multiple published reviews |
-| Gatorade Thirst Quencher powder | Budget, team sports | 230 mg sodium and 32 g of sugar per packet, about $0.80 a stick; the classic sports drink at the lowest price per serving. (ASweatLife) | Multiple published reviews |
-| Maurten Drink Mix 320 | Sensitive stomachs | 310 mg sodium with 79 g of carbohydrate per packet at about $4.00 a serving; hydrogel technology for sensitive stomachs. (RunnersPicks) | Multiple published reviews |
+| Gatorade Thirst Quencher powder | Budget, team sports | 230 mg sodium and 32 g of sugar per packet, about $0.80 a stick; the classic sports drink at the lowest price per serving. (ASweatLife) | One published review (ASweatLife) |
+| Maurten Drink Mix 320 | Sensitive stomachs | 310 mg sodium with 79 g of carbohydrate per packet at about $4.00 a serving; hydrogel technology for sensitive stomachs. (RunnersPicks) | One published review (RunnersPicks) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
