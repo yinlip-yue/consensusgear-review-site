@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import authorsData from '../../data/author-bios.json';
+
+const articles = await getCollection('articles');
+const counts = {};
+for (const a of articles) counts[a.data.author] = (counts[a.data.author] ?? 0) + 1;
+const slug = (name) => name.toLowerCase().replace(/\s+/g, '-');
+---
+<BaseLayout
+  title="Editors"
+  description="The ten editors at ConsensusGear. Each synthesis names the editor who prepared it."
+>
+  <h1>Editors</h1>
+  <p class="lede">
+    Ten editors prepare the syntheses on this site. Each article names the
+    editor who read the published reviews, compared them, and wrote the
+    summary. Nothing here is a hands-on test by us.
+  </p>
+  <ul>
+    {authorsData.authors.map((a) => (
+      <li>
+        <p>
+          <strong><a href={`/authors/${slug(a.name)}/`}>{a.name}</a></strong>
+          {' '}· {counts[a.name] ?? 0} {counts[a.name] === 1 ? 'synthesis' : 'syntheses'}
+        </p>
+        <p>{a.bio}</p>
+      </li>
+    ))}
+  </ul>
+  <p><a href="/method/">Our method →</a></p>
+</BaseLayout>
