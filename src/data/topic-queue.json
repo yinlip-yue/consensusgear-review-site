@@ -574,12 +574,13 @@
       "topics": [
         {
           "category": "sport",
-          "notes": "Companion to the trail-shoes ranking — drop, lug depth, rock plates, fit. No single-product recommendations without sources.",
+          "notes": "Companion to the trail-shoes ranking — drop, lug depth, rock plates, fit. No single-product recommendations without sources. Primary keyword: \"how to choose trail running shoes\".",
           "slug": "how-to-choose-trail-running-shoes",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "How to Choose Trail Running Shoes",
-          "type": "buying-guide"
+          "type": "buying-guide",
+          "publishedDate": "2026-12-13"
         }
       ]
     },
@@ -674,6 +675,38 @@
           "title": "Best Triathlon Wetsuits for Beginners, by Scenario",
           "type": "scenario-ranking",
           "scenario": "Best for first open-water races"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "day": 42,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Promoted from the backlog. Brightness (lumens), runtime and mounting — safety gear, distinct from bike computers.",
+          "slug": "best-bike-lights-commuting",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Bike Lights for Commuting and Night Riding",
+          "type": "scenario-ranking",
+          "scenario": "Best for unlit roads"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "day": 43,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Filter weight, flow rate and field maintenance are the spec-conflict points.",
+          "slug": "best-water-filters-backpacking",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Water Filters for Backpacking, by Scenario",
+          "type": "scenario-ranking",
+          "scenario": "Best for solo lightweight trips"
         }
       ]
     }
