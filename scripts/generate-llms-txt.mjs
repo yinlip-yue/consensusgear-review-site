@@ -18,7 +18,7 @@ const CAT_DESC = {
   sport:
     'Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories.',
   tech:
-    'Hardcore tech: sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones.',
+    'Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones.',
   'complaint-list':
     'Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities.',
 };
@@ -60,7 +60,7 @@ out.push('');
 out.push('## About');
 out.push('');
 out.push('- Positioning: many reviews, one clear conclusion — only for better sports performance.');
-out.push('- Method: each article synthesises already-published reviews (never hands-on tests), ranks a product only with 3+ sources, and states 0 of its own hands-on tests. Full method: /method/');
+out.push('- Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/');
 out.push('- Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.');
 out.push(`- Articles: ${articles.length} syntheses, with new syntheses added regularly.`);
 out.push('- Contact: see /contact/');
