@@ -8,7 +8,7 @@ date: 2026-12-11T09:30
 heroImage: "/images/best-cold-weather-running-gear.jpg"
 heroAlt: "Two runners in winter layers jogging on a snow-covered road"
 scenario: "Best for sub-zero road running"
-sourcesCount: 8
+sourcesCount: 9
 ---
 
 Cold-weather running is a layering problem, not a shopping problem, and the nine published guides in this synthesis agree on the system: a sweat-wicking base layer, an insulating mid layer, a wind-blocking shell, and warm hands, head and feet — sized by temperature, not by brand. They disagree on the exact temperature rules and on individual picks, but the shape of the kit is the same in every guide. This article follows that system, grouped by scenario, from mild cold down to sub-zero.
@@ -45,14 +45,14 @@ Three disagreements are worth stating plainly. First, the dress-warmer rule: The
 
 | Product | Scenario | What reviewers agree on | Evidence |
 | --- | --- | --- | --- |
-| Patagonia Nano-Air Light Hoody | Best winter running jacket | iRunFar's best winter running jacket at roughly $300, an updated version of a longtime team favourite; full testing of the new lighter version was still to come at publication. (iRunFar) | Multiple published reviews |
-| Patagonia Houdini Jacket | Best windbreaker | iRunFar's best windbreaker at roughly $120; wind is often the most severe source of cold when running in winter, and the Houdini is the team's long-used answer. (iRunFar) | Multiple published reviews |
-| Tracksmith Brighton Base Layer | Best base layer, splurge | Run to the Finish's best splurge base layer at roughly $100, a soft merino blend that wicks moisture while insulating. (Run to the Finish) | Multiple published reviews |
+| Patagonia Nano-Air Light Hoody | Best winter running jacket | iRunFar's best winter running jacket at roughly $300, an updated version of a longtime team favourite; full testing of the new lighter version was still to come at publication. (iRunFar) | One published review (iRunFar) |
+| Patagonia Houdini Jacket | Best windbreaker | iRunFar's best windbreaker at roughly $120; wind is often the most severe source of cold when running in winter, and the Houdini is the team's long-used answer. (iRunFar) | One published review (iRunFar) |
+| Tracksmith Brighton Base Layer | Best base layer, splurge | Run to the Finish's best splurge base layer at roughly $100, a soft merino blend that wicks moisture while insulating. (Run to the Finish) | One published review (Run to the Finish) |
 | Rabbit EZ Tee Long-Sleeve | Best base layer, overall | Run to the Finish's best overall base layer at roughly $55; Believe in the Run's tester calls the same shirt one of the softest fabrics known to man. (Run to the Finish; Believe in the Run) | Multiple published reviews |
-| Patagonia Endless Run Tights | Best winter running tights | iRunFar's best winter running tights; for deeper cold the same guide picks the Janji Aurora and Boreal fleece tights as the insulated option. (iRunFar) | Multiple published reviews |
+| Patagonia Endless Run Tights | Best winter running tights | iRunFar's best winter running tights; for deeper cold the same guide picks the Janji Aurora and Boreal fleece tights as the insulated option. (iRunFar) | One published review (iRunFar) |
 | Trailheads Convertible Zip Mitts | Best gloves for very cold conditions | iRunFar's pick for the coldest conditions, with a zip so a hand can come out for a phone; Pace & Pavement notes the same mitts were tested to -15°F. (iRunFar; Pace & Pavement) | Multiple published reviews |
-| Salomon Speedcross 6 / Speedgoat 7 | Best winter running shoes | iRunFar's winter shoe picks: the Speedcross 6 for all conditions and the Hoka Speedgoat 7 for packed snow, both also available in waterproof Gore-Tex versions. (iRunFar) | Multiple published reviews |
-| Kahtoola Exospikes | Best traction for mixed conditions | iRunFar's best traction device for mixed conditions, against the Black Diamond Distance Spike for off-road running. (iRunFar) | Multiple published reviews |
+| Salomon Speedcross 6 / Speedgoat 7 | Best winter running shoes | iRunFar's winter shoe picks: the Speedcross 6 for all conditions and the Hoka Speedgoat 7 for packed snow, both also available in waterproof Gore-Tex versions. (iRunFar) | One published review (iRunFar) |
+| Kahtoola Exospikes | Best traction for mixed conditions | iRunFar's best traction device for mixed conditions, against the Black Diamond Distance Spike for off-road running. (iRunFar) | One published review (iRunFar) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -60,7 +60,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
 
 
 Sources consulted:
@@ -73,6 +73,7 @@ Sources consulted:
 6. [Believe in the Run — Winter Trail Running Gear That's Saving Me Right Now (2026)](https://believeintherun.com/gear-reviews/winter-trail-running-gear-2026/) (believeintherun.com), 2026-02-19
 7. [Mile Twenty Labs — Winter Running Gear: What to Wear at Every Temperature](https://www.miletwentylabs.com/the-lab/winter-running-gear) (www.miletwentylabs.com). Updated 2026-11-17.
 8. [Runstreet — Winter Running Guide: 10 Coach Tips, Gear & Layering Chart](https://www.runstreet.com/blog/winter-running) (www.runstreet.com), 2026-11-28
+9. [Running Warehouse — Essential Winter Running Gear Guide](https://www.runningwarehouse.com/learningcenter/gear_guides/accessories/Essential_Winter_Running_Tips_And_Gear.html) (www.runningwarehouse.com). Updated 2026-10-26.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
 
