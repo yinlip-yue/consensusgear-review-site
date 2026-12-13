@@ -56,11 +56,11 @@ The sequence the sources converge on is: decide what you carry on your longest r
 | FlipBelt Zipper / Elite | Daily runs, secure storage | Tubular design with a zip pocket for valuables and water-resistant, anti-slip features on the Elite; the best overall for phones in several guides. (Runna; RunningGearLab) | Multiple published reviews |
 | SPIbelt (Original / Large Pocket / PRO) | Marathons with fuel | Small expandable pouch that stretches to fit phone, gels and keys, adjustable buckle fit, about $25; the minimalist value pick. (RunnersPicks; RunningGearLab; Garage Gym Reviews) | Multiple published reviews |
 | Salomon Pulse Belt | Runs of 10 to 20 km with hydration | Includes a 250 ml soft flask and a zippered pocket big enough for a phone and gels, with SensiFit adjustment; ideal for runs where a vest is too much. (CorrerJuntos; Runna) | Multiple published reviews |
-| Nathan TrailMix Plus Hydration Belt | Hydration belt, best overall | Garage Gym Reviews' best overall running belt, covering phone, keys, gels and water without affecting stride. (Garage Gym Reviews) | Multiple published reviews |
+| Nathan TrailMix Plus Hydration Belt | Hydration belt, best overall | Garage Gym Reviews' best overall running belt, covering phone, keys, gels and water without affecting stride. (Garage Gym Reviews) | One published review (Garage Gym Reviews) |
 | CamelBak Ultra Belt | High hydration capacity | Two insulated 10-ounce bottles that are easy to grab and replace without breaking stride; the high-capacity hydration pick. (LeeFuhr; Runna) | Multiple published reviews |
 | Ultimate Direction Ultra Belt / Race 5.0 | Long runs, adjustable fit | High hydration capacity with an adjustable fit; iRunFar's pick when it did not want a tube-style belt. (Runna; iRunFar) | Multiple published reviews |
 | Nathan Zipster (Lite / Max) | Extra road storage | Pull-on fit from XXS to XL with room for a phone and small soft flasks; the extra-storage road pick. (RunningGearLab; CorrerJuntos) | Multiple published reviews |
-| Mammut Aenergy Trail Belt | Best overall, trail | iRunFar's favourite overall running belt in its 2026 guide, updated October 2026. (iRunFar) | Multiple published reviews |
+| Mammut Aenergy Trail Belt | Best overall, trail | iRunFar's favourite overall running belt in its 2026 guide, updated October 2026. (iRunFar) | One published review (iRunFar) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
