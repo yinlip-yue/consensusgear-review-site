@@ -55,7 +55,7 @@ For the best sleep tracking overall, the sources point to the Oura Ring 4 — or
 | Ultrahuman Ring Air | Best ring with no subscription | A featherlight ring with detailed sleep data and no recurring fee, around $349; Live Science names it best for comfort and WearableXP its best no-subscription pick. (Live Science; WearableXP; Loiter Point) | Multiple published reviews |
 | RingConn Gen 2 | Best no-subscription value | BytePlaza's no-subscription pick: full sleep staging, HRV, SpO2 and sleep-apnoea risk screening with no recurring fee, around 10 days per charge plus a charging case. (BytePlaza; Loiter Point) | Multiple published reviews |
 | Withings Sleep Analyzer | Best if you will not wear anything | An under-mattress mat that tracks snoring and breathing disturbances with nothing worn; BytePlaza's pick for people who hate wearing anything to bed, mains powered, no subscription. (BytePlaza; WearableXP) | Multiple published reviews |
-| Garmin Index Sleep Monitor | Best armband for Garmin users | Tom's Guide's best sleep tracker armband: the first sleep-focused armband from Garmin, for people who hate wearing a watch to bed, best synced with daytime data from a Garmin watch. (Tom's Guide) | Multiple published reviews |
+| Garmin Index Sleep Monitor | Best armband for Garmin users | Tom's Guide's best sleep tracker armband: the first sleep-focused armband from Garmin, for people who hate wearing a watch to bed, best synced with daytime data from a Garmin watch. (Tom's Guide) | One published review (Tom's Guide) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
