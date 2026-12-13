@@ -45,8 +45,8 @@ Three disagreements are worth stating plainly. First, the best overall: BikeRada
 | 4iiii Precision 3+ Pro | Best budget crank meter | Dual-sided crank meter claiming ±1% with a 550-hour CR2032 battery, at roughly $530 dual and $335 single; Paincave names it the best budget pick. (Paincave; Push Bicycle) | Multiple published reviews |
 | Stages Power L / Gen 3 | Best crank alternative, with a caveat | Single-sided left-crank meter claiming ±1.5% with about 200 hours on a CR2032; Stages filed for bankruptcy in April 2024 and was acquired by the Giant Group, relaunching its Gen 3 line in mid-2025. (The 5K Runner; Paincave) | Multiple published reviews |
 | Quarq DFour DUB | Best spider-based meter | Spider-based meter claiming ±1.5% with a 200-hour CR2032 battery, at roughly $470 to $700; BikeRadar names it the best power meter crankset. (Paincave; BikeRadar) | Multiple published reviews |
-| Wahoo POWRLINK Zero | Best for Speedplay riders | The only power meter for Wahoo's Speedplay pedals, with dual-sided entry and wide adjustable float; the natural pick for riders already on Speedplay. (Pro Cycling Coaching) | Multiple published reviews |
-| Magene P715 | Best budget dual pedals | Dual-sided pedal meter claiming ±1% at a much lower price than Favero or Garmin, with a thinner record of independent testing and a single Bluetooth connection. (Push Bicycle) | Multiple published reviews |
+| Wahoo POWRLINK Zero | Best for Speedplay riders | The only power meter for Wahoo's Speedplay pedals, with dual-sided entry and wide adjustable float; the natural pick for riders already on Speedplay. (Pro Cycling Coaching) | One published review (Pro Cycling Coaching) |
+| Magene P715 | Best budget dual pedals | Dual-sided pedal meter claiming ±1% at a much lower price than Favero or Garmin, with a thinner record of independent testing and a single Bluetooth connection. (Push Bicycle) | One published review (Push Bicycle) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
