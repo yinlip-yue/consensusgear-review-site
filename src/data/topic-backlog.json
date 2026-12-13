@@ -20,16 +20,6 @@
       "scenario": "Best for long road rides"
     },
     {
-      "category": "tech",
-      "notes": "Brightness (lumens), runtime and mounting — safety gear, distinct from bike computers.",
-      "slug": "best-bike-lights-commuting",
-      "sourcesTarget": 8,
-      "status": "backlog",
-      "title": "Best Bike Lights for Commuting and Night Riding",
-      "type": "scenario-ranking",
-      "scenario": "Best for unlit roads"
-    },
-    {
       "category": "outdoor",
       "notes": "Companion to the climbing-shoes-beginners article — fit, gear loops, weight.",
       "slug": "best-climbing-harnesses-beginners",
@@ -106,16 +96,6 @@
       "status": "backlog",
       "title": "Best Emergency Beacons for Hiking, Compared",
       "type": "comparison"
-    },
-    {
-      "category": "outdoor",
-      "notes": "Filter weight, flow rate and field maintenance are the spec-conflict points.",
-      "slug": "best-water-filters-backpacking",
-      "sourcesTarget": 8,
-      "status": "backlog",
-      "title": "Best Water Filters for Backpacking, by Scenario",
-      "type": "scenario-ranking",
-      "scenario": "Best for solo lightweight trips"
     },
     {
       "category": "outdoor",
