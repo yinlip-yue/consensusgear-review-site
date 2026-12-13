@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+import authorsData from '../../data/author-bios.json';
+
+export async function getStaticPaths() {
+  return authorsData.authors.map((a) => ({
+    params: { author: a.name.toLowerCase().replace(/\s+/g, '-') },
+    props: { editor: a },
+  }));
+}
+
+const { editor } = Astro.props;
+const articles = (await getCollection('articles'))
+  .filter((a) => a.data.author === editor.name)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+<BaseLayout
+  title={`${editor.name} — Editor`}
+  description={`${editor.name} at ConsensusGear: syntheses of published reviews on outdoor gear and sports performance gear.`}
+>
+  <h1>{editor.name}</h1>
+  <p class="lede">{editor.bio}</p>
+  <p class="meta">
+    ConsensusGear articles are syntheses of published reviews, not hands-on
+    tests. The byline names the editor who prepared the synthesis.
+  </p>
+
+  <h2>Syntheses by {editor.name} ({articles.length})</h2>
+  {articles.length === 0 ? (
+    <p>No syntheses published yet.</p>
+  ) : (
+    <div class="grid">
+      {articles.map((a) => (
+        <ArticleCard
+          slug={a.slug}
+          title={a.data.title}
+          description={a.data.description}
+          category={a.data.category}
+          type={a.data.type}
+          author={a.data.author}
+          date={a.data.date}
+          sourcesCount={a.data.sourcesCount}
+          ownBrand={a.data.ownBrand}
+          heroImage={a.data.heroImage}
+          heroAlt={a.data.heroAlt}
+        />
+      ))}
+    </div>
+  )}
+  <p><a href="/authors/">← All editors</a> · <a href="/method/">Our method</a></p>
+</BaseLayout>
