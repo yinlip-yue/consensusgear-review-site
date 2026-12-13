@@ -16,6 +16,7 @@ const typeLabel = ARTICLE_TYPES.find((t) => t.slug === article.data.type)?.label
 const pubDate = article.data.date;
 const pubLabel = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+const authorSlug = article.data.author.toLowerCase().replace(/\s+/g, '-');
 // Related syntheses (internal linking for readers + SEO): same category
 // first (newest first), then fill from other categories, always 3.
 const allArticles = await getCollection('articles');
@@ -39,7 +40,7 @@ const related = [...sameCat, ...others].slice(0, 3);
   <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h1>{article.data.title}</h1>
   <p class="meta">
-    By {article.data.author} · {pubLabel} · {pubTime}
+    By <a href={`/authors/${authorSlug}/`}>{article.data.author}</a> · {pubLabel} · {pubTime}
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>
