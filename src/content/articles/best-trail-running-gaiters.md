@@ -55,7 +55,7 @@ For dry, dusty or sandy trails in any shoe, the sources point to Dirty Girl. For
 | Altra Trail Gaiter | Best for Altra shoes | The cleanest match for Altra trail shoes: strapless, lace hook plus heel hook-and-loop on the GaiterTrap, about 1.3 oz per pair and around $25. iRunFar's best for hot weather. (iRunFar; Adventure Alan; Running Gear Lab) | Multiple published reviews |
 | Salomon Trail Gaiters Low | Best simple low gaiter | A practical low gaiter with a wraparound feel: hook-and-loop closure and underfoot strap, listed at 121 g; CleverHiker names it the simplest attachment system. (Running Gear Lab; CleverHiker; NextGait) | Multiple published reviews |
 | Inov-8 All Terrain Gaiter | Best for wet conditions | iRunFar's pick for wet weather: a more structured gaiter for rain and mud, where a thin stretch sleeve soaks through. (iRunFar; Adventure Alan) | Multiple published reviews |
-| Montbell Short Gaiters | Best for cold rain, slush and snow | Running Gear Lab's winter pick: short height, zipper and underfoot strap, 3.1 oz per pair — the gaiter for slush and snow rather than summer dust. (Running Gear Lab) | Multiple published reviews |
+| Montbell Short Gaiters | Best for cold rain, slush and snow | Running Gear Lab's winter pick: short height, zipper and underfoot strap, 3.1 oz per pair — the gaiter for slush and snow rather than summer dust. (Running Gear Lab) | One published review (Running Gear Lab) |
 | REI Co-op Flash Gaiters | Best for winter running | iRunFar's winter pick at around $45: a higher-profile, water-resistant gaiter for winter-weather runs, where low summer gaiters do not cover enough. (iRunFar; CleverHiker) | Multiple published reviews |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
@@ -73,9 +73,9 @@ Sources consulted:
 2. [Running Gear Lab — Best Trail Running Gaiters In 2026](https://runninggearlab.com/best-trail-running-gaiters/) (runninggearlab.com). Updated 2026-11-30.
 3. [NextGait — Best Trail Running Gaiters: 10 Picks](https://nextgait.com/best-trail-running-gaiters/) (nextgait.com). Updated 2026-11-07.
 4. [StepMassive — Best Hiking Gaiters for Backpacking: Low, Tall and Snow](https://stepmassive.com/best-hiking-gaiters-backpacking/) (stepmassive.com). Updated 2026-11-04.
-5. [iRunFar — Best Running Gaiters of 2026](https://www.irunfar.com/best-running-gaiters) (www.irunfar.com), 2026-07-16 — Updated July 16, 2026 per the article's editor's note.
+5. [iRunFar — Best Running Gaiters of 2026](https://www.irunfar.com/best-running-gaiters) (www.irunfar.com), 2026-07-16 — Updated July 16, 2026.
 6. [JoinHikes — 10 Best Trail Running Gaiters (2026): Light Picks for Sand & Rocks](https://joinhikes.com/best-trail-running-gaiters/) (joinhikes.com). Updated 2026-11-06.
-7. [CleverHiker — Best Hiking Gaiters of 2026](https://www.cleverhiker.com/hiking/best-hiking-gaiters/) (www.cleverhiker.com), 2026-09-04 — Updated September 4, 2026 per the article's editor's note.
+7. [CleverHiker — Best Hiking Gaiters of 2026](https://www.cleverhiker.com/hiking/best-hiking-gaiters/) (www.cleverhiker.com), 2026-09-04 — Updated September 4, 2026.
 8. [OutdoorGearLab — The Best Gaiters](https://www.outdoorgearlab.com/topics/climbing/best-gaiters?specs=n&sort_field=5) (www.outdoorgearlab.com). Updated 2025-09-16.
 
 Prices, where given, are bands at the time of writing and vary by region and season. See our [Method](/method/) page.
