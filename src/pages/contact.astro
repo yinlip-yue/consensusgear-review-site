@@ -26,9 +26,8 @@ import { SITE } from '../config';
 
   <h2>Send a message</h2>
   <p class="meta">
-    This form is a placeholder in the static skeleton. It is wired to a
-    mailto link until a form endpoint (for example Cloudflare Pages Forms or
-    Formspree) is connected at deployment time — see README.md.
+    Use the form below — it opens your email app with your message addressed
+    to us. No account or sign-up needed.
   </p>
   <form class="contact" action={`mailto:${SITE.contactEmail}`} method="post" enctype="text/plain">
     <label for="name">Name</label>
