@@ -55,8 +55,8 @@ For most multiday trips, the sources point to the Osprey Atmos AG 65 or the ligh
 | REI Co-op Flash 55 | Best value | OutdoorGearLab's best bang for your buck and CleverHiker's best budget pack at around $229: light, well-designed, and the pack Switchback Travel recommends for balancing cost, weight and flexibility. (OutdoorGearLab; CleverHiker; Switchback Travel) | Multiple published reviews |
 | Hyperlite Mountain Gear Southwest 55 | Best ultralight | Switchback Travel's best ultralight men's pack at around $385–420: Dyneema Composite Fabric, under 2 lb, weather-resistant — the pack for hikers whose total kit stays light. (Switchback Travel; OutdoorGearLab; Peak Gear Guide) | Multiple published reviews |
 | Osprey Aether 65 / Ariel 65 | Best for rugged mountain trips | The Ranks' pick for mountain trips and CleverHiker's most durable pack at around $370: the heavier, more feature-filled Osprey for rough ground and big loads. (The Ranks; CleverHiker; Peak Gear Guide) | Multiple published reviews |
-| Gregory Kalmia 60 | Best women's value | The Ranks' best women's value at around $216: a women's-specific fit at a lower price than the Aura AG LT, for the same 2–5 night trips. (The Ranks) | Multiple published reviews |
-| Deuter Aircontact Core 65+10 SL | Best for extra room | The Ranks' pick for the most space at around $500: 65 litres plus a 10-litre extension collar, for trips where volume matters more than weight. (The Ranks) | Multiple published reviews |
+| Gregory Kalmia 60 | Best women's value | The Ranks' best women's value at around $216: a women's-specific fit at a lower price than the Aura AG LT, for the same 2–5 night trips. (The Ranks) | One published review (The Ranks) |
+| Deuter Aircontact Core 65+10 SL | Best for extra room | The Ranks' pick for the most space at around $500: 65 litres plus a 10-litre extension collar, for trips where volume matters more than weight. (The Ranks) | One published review (The Ranks) |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -70,7 +70,7 @@ Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
 Sources consulted:
 
 1. [The Ranks — Best Backpacking Backpacks (2026): Multi-Day Packs](https://www.the-ranks.com/rankings/best-internal-frame-backpacks-for-multi-day-hiking) (www.the-ranks.com). Updated 2026-11-30.
-2. [CleverHiker — Best Backpacking Backpacks of 2026](https://www.cleverhiker.com/backpacking/best-backpacking-backpacks/) (www.cleverhiker.com), 2026-10-08 — Updated October 8, 2026 per the article's editor's note.
+2. [CleverHiker — Best Backpacking Backpacks of 2026](https://www.cleverhiker.com/backpacking/best-backpacking-backpacks/) (www.cleverhiker.com), 2026-10-08 — Updated October 8, 2026.
 3. [Peak Gear Guide — Best Backpacking Backpacks 2026: 9 Compared](https://peakgearguide.com/best/backpacking-backpacks) (peakgearguide.com). Updated 2026-04-24.
 4. [Best for Backpacking — Osprey Atmos AG 65 vs Atmos AG LT 65 vs Gregory Paragon 60 vs Gossamer Gear Mariposa 60: Best Multi-Day Backpack, Compared](https://www.bestforbackpacking.com/best-backpacks-for-backpacking/) (www.bestforbackpacking.com). Updated 2026-10-12.
 5. [Switchback Travel — Best Backpacking Backpacks of 2026](https://www.switchbacktravel.com/backpacking/best-backpacks) (www.switchbacktravel.com). Updated 2026-09-03.
