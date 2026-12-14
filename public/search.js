@@ -74,7 +74,7 @@ function occurrences(content, p) {
 function buildSnippet(content, q, phrases) {
   const LEN = 240;
   // Correction notes repeat the old wording being corrected. Prefer the article body.
-  content = content.replace(/Correction, \d{4}-\d{2}-\d{2}:[\s\S]*?See the corrections log\s*\.?/i, ' ');
+  content = content.replace(/Correction, \d{4}-\d{2}-\d{2}(?: \([^)]*\))?:[\s\S]*?See the corrections log\s*\.?/gi, ' ');
   const srcIdx = content.search(/Method & Sources/i);
   const bodyEnd = srcIdx > 0 ? srcIdx : content.length;
   const candidates = [q, ...subPhrases(q), ...phrases.filter((p) => p !== q)];
