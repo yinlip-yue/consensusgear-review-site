@@ -1,5 +1,5 @@
 ---
-title: "Best Resistance Bands for Runners' Strength Work, by Scenario"
+title: "Best Resistance Bands for Runners' Strength Work"
 description: "Start with the moves: mini loops for hips and glutes, long loops for pull-ups, tubes for rows. Pound ratings are each maker's own and not comparable."
 category: "sport"
 type: "scenario-ranking"

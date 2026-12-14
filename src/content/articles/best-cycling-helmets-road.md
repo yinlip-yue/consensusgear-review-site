@@ -1,5 +1,5 @@
 ---
-title: "Best Road Cycling Helmets, by Scenario"
+title: "Best Road Cycling Helmets"
 description: "Treat a road helmet as safety gear first: a certified shell and rotational-impact protection. Then choose ventilation or aero by how and where you ride."
 category: "sport"
 type: "scenario-ranking"

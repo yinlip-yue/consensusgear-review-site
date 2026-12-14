@@ -1,5 +1,5 @@
 ---
-title: "Best Cold-Weather Running Gear, by Scenario"
+title: "Best Cold-Weather Running Gear"
 description: "Dress for the temperature you reach once moving, not the one at the door: a wicking base, insulation and a wind shell, plus warm hands, head and feet."
 category: "sport"
 type: "scenario-ranking"

@@ -1,5 +1,5 @@
 ---
-title: "Best Shell Jackets for High-Output Hiking, by Scenario"
+title: "Best Shell Jackets for High-Output Hiking"
 description: "The most waterproof jacket breathes the worst; the most breathable can't stop real rain. Two questions decide it: how long in the rain, how hard working?"
 category: "outdoor"
 type: "scenario-ranking"

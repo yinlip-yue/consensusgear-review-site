@@ -15,7 +15,7 @@
       "slug": "best-cycling-bib-shorts",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Cycling Bib Shorts, by Scenario",
+      "title": "Best Cycling Bib Shorts",
       "type": "scenario-ranking",
       "scenario": "Best for long road rides"
     },
@@ -35,7 +35,7 @@
       "slug": "best-bouldering-shoes",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Bouldering Shoes, by Scenario",
+      "title": "Best Bouldering Shoes",
       "type": "scenario-ranking",
       "scenario": "Best for indoor bouldering"
     },
@@ -45,7 +45,7 @@
       "slug": "best-tennis-shoes-court",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Court Shoes for Tennis, by Scenario",
+      "title": "Best Court Shoes for Tennis",
       "type": "scenario-ranking",
       "scenario": "Best for hard courts"
     },
@@ -55,7 +55,7 @@
       "slug": "best-basketball-shoes-guards",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Basketball Shoes for Guards, by Scenario",
+      "title": "Best Basketball Shoes for Guards",
       "type": "scenario-ranking",
       "scenario": "Best for quick guards"
     },
@@ -65,7 +65,7 @@
       "slug": "best-soccer-cleats",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Soccer Cleats, by Scenario",
+      "title": "Best Soccer Cleats",
       "type": "scenario-ranking",
       "scenario": "Best for firm ground"
     },
@@ -75,7 +75,7 @@
       "slug": "best-pickleball-paddles",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Pickleball Paddles for Beginners, by Scenario",
+      "title": "Best Pickleball Paddles for Beginners",
       "type": "scenario-ranking",
       "scenario": "Best for first season"
     },
@@ -103,7 +103,7 @@
       "slug": "best-camping-stoves-backpacking",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Backpacking Stoves, by Scenario",
+      "title": "Best Backpacking Stoves",
       "type": "scenario-ranking",
       "scenario": "Best for solo lightweight trips"
     },
@@ -113,7 +113,7 @@
       "slug": "best-sleeping-bags-backpacking",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Sleeping Bags for Backpacking, by Scenario",
+      "title": "Best Sleeping Bags for Backpacking",
       "type": "scenario-ranking",
       "scenario": "Best for three-season use"
     },
@@ -123,7 +123,7 @@
       "slug": "best-sleeping-pads-backpacking",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Sleeping Pads for Backpacking, by Scenario",
+      "title": "Best Sleeping Pads for Backpacking",
       "type": "scenario-ranking",
       "scenario": "Best for side sleepers"
     },
@@ -133,7 +133,7 @@
       "slug": "best-winter-hiking-boots",
       "sourcesTarget": 8,
       "status": "backlog",
-      "title": "Best Winter Hiking Boots, by Scenario",
+      "title": "Best Winter Hiking Boots",
       "type": "scenario-ranking",
       "scenario": "Best for snow-covered trails"
     },
@@ -153,7 +153,7 @@
       "reason": "Merino is Yin's own brand area — he will write his own merino articles later. Do not publish merino syntheses.",
       "slug": "best-merino-base-layers-winter-hiking",
       "status": "held",
-      "title": "Best Merino Base Layers for Winter Hiking, by Scenario"
+      "title": "Best Merino Base Layers for Winter Hiking"
     },
     {
       "reason": "Exoskeletons are Yin's own product area — needs his call before any exoskeleton synthesis is published, even an evidence review with no ranking.",

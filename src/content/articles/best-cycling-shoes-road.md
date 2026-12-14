@@ -1,5 +1,5 @@
 ---
-title: "Best Road Cycling Shoes, by Scenario"
+title: "Best Road Cycling Shoes"
 description: "Stiffness wins races; comfort wins long days. A carbon sole sends more power to the bike, a softer sole spares your feet, and fit decides more than price."
 category: "sport"
 type: "scenario-ranking"

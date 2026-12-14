@@ -1,5 +1,5 @@
 ---
-title: "Best Multiday Trekking Backpacks, by Scenario"
+title: "Best Multiday Trekking Backpacks"
 description: "Size and load come before brand: 50 to 60 litres for two or three nights, more for longer or winter trips. Check the load rating, then the suspension."
 category: "outdoor"
 type: "scenario-ranking"

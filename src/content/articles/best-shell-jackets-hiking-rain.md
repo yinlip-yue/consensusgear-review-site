@@ -1,5 +1,5 @@
 ---
-title: "Best Shell Jackets for Hiking in the Rain, by Scenario"
+title: "Best Shell Jackets for Hiking in the Rain"
 description: "Rain jackets ranked by the situation you will actually hike in — sustained rain, overheating, budget, or ultralight — from eight published 2026 reviews."
 category: "outdoor"
 type: "scenario-ranking"

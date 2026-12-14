@@ -1,5 +1,5 @@
 ---
-title: "Best Calf Sleeves for Running, by Scenario"
+title: "Best Calf Sleeves for Running"
 description: "Narrow by preferred squeeze, weather and size, then compare labelled pressure, wear feedback, and single-sleeve versus pair price."
 category: "sport"
 type: "scenario-ranking"

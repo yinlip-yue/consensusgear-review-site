@@ -1,5 +1,5 @@
 ---
-title: "Best Heated Gloves for Skiing and Winter, by Scenario"
+title: "Best Heated Gloves for Skiing and Winter"
 description: "Cold hands end more ski days than tired legs. Heated gloves fix that with a battery — which makes them a runtime problem first and a glove problem second."
 category: "outdoor"
 type: "scenario-ranking"

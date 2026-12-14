@@ -1,5 +1,5 @@
 ---
-title: "Best Massage Guns for Recovery, by Scenario"
+title: "Best Massage Guns for Recovery"
 description: "Massage guns are the easiest recovery purchase to get wrong: pages compete on RPM and battery, and skip amplitude, stall force and grip — the deciders."
 category: "tech"
 type: "scenario-ranking"

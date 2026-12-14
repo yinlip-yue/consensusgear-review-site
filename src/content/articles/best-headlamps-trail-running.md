@@ -1,5 +1,5 @@
 ---
-title: "Best Headlamps for Trail Running, by Scenario"
+title: "Best Headlamps for Trail Running"
 description: "Ignore the headline lumens: usually a short boost, not a running mode. Judge usable brightness, burn time at that mode, and sealing that survives rain."
 category: "outdoor"
 type: "scenario-ranking"

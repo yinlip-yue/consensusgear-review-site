@@ -1,5 +1,5 @@
 ---
-title: "Best Vibrating Foam Rollers, by Scenario"
+title: "Best Vibrating Foam Rollers"
 description: "Vibrating rollers cost several times a plain one, and the extra benefit is uncertain. Pick by speeds, battery, diameter and firmness for how you roll."
 category: "sport"
 type: "scenario-ranking"

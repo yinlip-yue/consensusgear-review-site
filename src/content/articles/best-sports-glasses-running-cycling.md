@@ -1,5 +1,5 @@
 ---
-title: "Best Sports Glasses for Running and Cycling, by Scenario"
+title: "Best Sports Glasses for Running and Cycling"
 description: "Fit comes before optics: glasses that slip when you sweat, fog on a climb or bounce fail whatever the lens. Then match the lens to your light."
 category: "sport"
 type: "scenario-ranking"

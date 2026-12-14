@@ -1,5 +1,5 @@
 ---
-title: "Best 3-Season Tents for Backpacking, by Scenario"
+title: "Best 3-Season Tents for Backpacking"
 description: "Three-season backpacking tents ranked by trip type — ultralight solo, two-person comfort, or budget — from eight published 2026 reviews."
 category: "outdoor"
 type: "scenario-ranking"

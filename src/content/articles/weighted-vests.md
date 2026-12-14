@@ -1,5 +1,5 @@
 ---
-title: "Best Weighted Vests for Walking, Rucking and Workouts, by Scenario"
+title: "Best Weighted Vests for Walking, Rucking and Workouts"
 description: "Rucking turned the weighted vest into everyday gear. One rule survives: the adjustable vest beats the fixed one — start near 5% of body weight."
 category: "sport"
 type: "scenario-ranking"

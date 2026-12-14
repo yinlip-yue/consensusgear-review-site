@@ -1,5 +1,5 @@
 ---
-title: "Best Insoles for Running and Plantar Fasciitis, by Scenario"
+title: "Best Insoles for Running and Plantar Fasciitis"
 description: "Your stock insole is a sock with delusions of grandeur. For runners whose heels hurt on the first morning steps, they converge on one shape, not a brand."
 category: "sport"
 type: "scenario-ranking"

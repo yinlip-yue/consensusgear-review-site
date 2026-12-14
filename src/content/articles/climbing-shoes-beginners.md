@@ -1,5 +1,5 @@
 ---
-title: "Best Beginner Climbing Shoes, by Scenario"
+title: "Best Beginner Climbing Shoes"
 description: "Rental shoes survive beginners; they don't serve them. Your first owned pair is a real upgrade — if you ignore the advice that climbing shoes should hurt."
 category: "outdoor"
 type: "scenario-ranking"

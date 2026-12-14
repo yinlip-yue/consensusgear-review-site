@@ -1,5 +1,5 @@
 ---
-title: "Best Trail Running Gaiters, by Scenario"
+title: "Best Trail Running Gaiters"
 description: "Attachment matters more than fabric. Low gaiters suit sand and dry dust, mid-height ones cover scree, brush and mud, and Altra's fits Altra shoes."
 category: "outdoor"
 type: "scenario-ranking"

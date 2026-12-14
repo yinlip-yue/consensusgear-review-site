@@ -1,5 +1,5 @@
 ---
-title: "Best Performance Running Shoes for Marathon, by Scenario"
+title: "Best Performance Running Shoes for Marathon"
 description: "On marathon morning nearly everyone wears carbon plates, but eight outlets crown different shoes. The right one depends on your race, stride and feet."
 category: "sport"
 type: "scenario-ranking"

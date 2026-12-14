@@ -1,5 +1,5 @@
 ---
-title: "Best Compression Tights for Running, by Scenario"
+title: "Best Compression Tights for Running"
 description: "Over-marketed and lab-tested to death, compression tights won't make you faster — but they may keep your legs feeling present late in a long run."
 category: "sport"
 type: "scenario-ranking"

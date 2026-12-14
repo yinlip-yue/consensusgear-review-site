@@ -1,5 +1,5 @@
 ---
-title: "Best Sunscreen for Outdoor Athletes, by Scenario"
+title: "Best Sunscreen for Outdoor Athletes"
 description: "Confirm SPF 30+ and broad spectrum first, then read the labelled water-resistance time and the label's reapplication directions. Sticks suit the face."
 category: "sport"
 type: "scenario-ranking"

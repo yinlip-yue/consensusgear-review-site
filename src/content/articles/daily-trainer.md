@@ -1,5 +1,5 @@
 ---
-title: "Best Daily Trainer Running Shoes 2026, by Scenario"
+title: "Best Daily Trainer Running Shoes 2026"
 description: "If you could keep one pair of shoes, it would be the daily trainer. The roundups overlap more than you'd think — the question is which runs fill your week."
 category: "sport"
 type: "scenario-ranking"

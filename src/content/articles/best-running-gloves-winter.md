@@ -1,5 +1,5 @@
 ---
-title: "Best Winter Running Gloves, by Scenario"
+title: "Best Winter Running Gloves"
 description: "Mittens or gloves first: mittens keep fingers warmer because they share heat. Windproofing beats insulation on most runs; convertibles keep dexterity."
 category: "sport"
 type: "scenario-ranking"

@@ -12,7 +12,7 @@
           "slug": "best-shell-jackets-hiking-rain",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Shell Jackets for Hiking in the Rain, by Scenario",
+          "title": "Best Shell Jackets for Hiking in the Rain",
           "type": "scenario-ranking",
           "scenario": "Best for wet-weather hiking",
           "publishedDate": "2026-12-09"
@@ -29,7 +29,7 @@
           "slug": "best-3-season-tents-backpacking",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best 3-Season Tents for Backpacking, by Scenario",
+          "title": "Best 3-Season Tents for Backpacking",
           "type": "scenario-ranking",
           "scenario": "Best for two-person backpacking",
           "publishedDate": "2026-12-09"
@@ -110,7 +110,7 @@
           "slug": "best-sports-glasses-running-cycling",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Sports Glasses for Running and Cycling, by Scenario",
+          "title": "Best Sports Glasses for Running and Cycling",
           "type": "scenario-ranking",
           "scenario": "Best for bright sun and trail running",
           "publishedDate": "2026-12-11"
@@ -143,7 +143,7 @@
           "slug": "best-headlamps-trail-running",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Headlamps for Trail Running, by Scenario",
+          "title": "Best Headlamps for Trail Running",
           "type": "scenario-ranking",
           "scenario": "Best for night trail running",
           "publishedDate": "2026-12-11"
@@ -160,7 +160,7 @@
           "slug": "best-recovery-boots-compression",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Recovery Boots (Pneumatic Compression) for Runners, by Scenario",
+          "title": "Best Recovery Boots (Pneumatic Compression) for Runners",
           "type": "scenario-ranking",
           "scenario": "Best for post-race recovery at home",
           "publishedDate": "2026-12-11"
@@ -177,7 +177,7 @@
           "slug": "best-running-belts-waist-packs",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Running Belts and Waist Packs, by Scenario",
+          "title": "Best Running Belts and Waist Packs",
           "type": "scenario-ranking",
           "scenario": "Best for long runs without a vest",
           "publishedDate": "2026-12-11"
@@ -210,7 +210,7 @@
           "slug": "best-resistance-bands-strength",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Resistance Bands for Runners' Strength Work, by Scenario",
+          "title": "Best Resistance Bands for Runners' Strength Work",
           "type": "scenario-ranking",
           "scenario": "Best for runners' strength work at home",
           "publishedDate": "2026-12-11"
@@ -243,7 +243,7 @@
           "slug": "best-cold-weather-running-gear",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Cold-Weather Running Gear, by Scenario",
+          "title": "Best Cold-Weather Running Gear",
           "type": "scenario-ranking",
           "scenario": "Best for sub-zero road running",
           "publishedDate": "2026-12-11"
@@ -260,7 +260,7 @@
           "slug": "best-cycling-helmets-road",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Road Cycling Helmets, by Scenario",
+          "title": "Best Road Cycling Helmets",
           "type": "scenario-ranking",
           "scenario": "Best for hot-weather road rides",
           "publishedDate": "2026-12-11"
@@ -293,7 +293,7 @@
           "slug": "best-cycling-shoes-road",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Road Cycling Shoes, by Scenario",
+          "title": "Best Road Cycling Shoes",
           "type": "scenario-ranking",
           "scenario": "Best for long road rides",
           "publishedDate": "2026-12-11"
@@ -310,7 +310,7 @@
           "slug": "best-massage-balls",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Massage Balls for Runners, by Scenario",
+          "title": "Best Massage Balls for Runners",
           "type": "scenario-ranking",
           "scenario": "Best for targeted knots",
           "publishedDate": "2026-12-11"
@@ -344,7 +344,7 @@
           "slug": "best-calf-sleeves-running",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Calf Sleeves for Running, by Scenario",
+          "title": "Best Calf Sleeves for Running",
           "type": "scenario-ranking",
           "scenario": "Best for long runs",
           "publishedDate": "2026-12-11"
@@ -378,7 +378,7 @@
           "slug": "best-running-gloves-winter",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Winter Running Gloves, by Scenario",
+          "title": "Best Winter Running Gloves",
           "type": "scenario-ranking",
           "scenario": "Best for sub-zero runs",
           "publishedDate": "2026-12-11"
@@ -411,7 +411,7 @@
           "slug": "best-sports-sunscreen",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Sunscreen for Outdoor Athletes, by Scenario",
+          "title": "Best Sunscreen for Outdoor Athletes",
           "type": "scenario-ranking",
           "scenario": "Best for long sweaty runs",
           "publishedDate": "2026-12-11"
@@ -511,7 +511,7 @@
           "slug": "best-trail-running-gaiters",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Trail Running Gaiters, by Scenario",
+          "title": "Best Trail Running Gaiters",
           "type": "scenario-ranking",
           "scenario": "Best for sandy and muddy trails",
           "publishedDate": "2026-12-11"
@@ -528,7 +528,7 @@
           "slug": "best-trekking-backpacks-multiday",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Multiday Trekking Backpacks, by Scenario",
+          "title": "Best Multiday Trekking Backpacks",
           "type": "scenario-ranking",
           "scenario": "Best for 4+ day trips",
           "publishedDate": "2026-12-11"
@@ -561,7 +561,7 @@
           "slug": "best-foam-rollers-vibration",
           "sourcesTarget": 8,
           "status": "published",
-          "title": "Best Vibrating Foam Rollers, by Scenario",
+          "title": "Best Vibrating Foam Rollers",
           "type": "scenario-ranking",
           "scenario": "Best for deep-tissue work",
           "publishedDate": "2026-12-12"
@@ -626,7 +626,7 @@
           "slug": "best-running-socks-winter",
           "sourcesTarget": 8,
           "status": "queued",
-          "title": "Best Winter Running Socks, by Scenario",
+          "title": "Best Winter Running Socks",
           "type": "scenario-ranking",
           "scenario": "Best for cold wet runs"
         }
@@ -658,7 +658,7 @@
           "slug": "best-swim-goggles-triathlon",
           "sourcesTarget": 8,
           "status": "queued",
-          "title": "Best Swim Goggles for Triathlon, by Scenario",
+          "title": "Best Swim Goggles for Triathlon",
           "type": "scenario-ranking",
           "scenario": "Best for open-water racing"
         }
@@ -674,7 +674,7 @@
           "slug": "best-triathlon-wetsuits",
           "sourcesTarget": 8,
           "status": "queued",
-          "title": "Best Triathlon Wetsuits for Beginners, by Scenario",
+          "title": "Best Triathlon Wetsuits for Beginners",
           "type": "scenario-ranking",
           "scenario": "Best for first open-water races"
         }
@@ -706,7 +706,7 @@
           "slug": "best-water-filters-backpacking",
           "sourcesTarget": 8,
           "status": "queued",
-          "title": "Best Water Filters for Backpacking, by Scenario",
+          "title": "Best Water Filters for Backpacking",
           "type": "scenario-ranking",
           "scenario": "Best for solo lightweight trips"
         }
