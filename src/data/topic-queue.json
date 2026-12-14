@@ -609,9 +609,10 @@
           "notes": "Companion to the running-headphones ranking — open-ear vs in-ear, situational awareness, sweat resistance.",
           "slug": "how-to-choose-running-headphones",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "How to Choose Running Headphones",
-          "type": "buying-guide"
+          "type": "buying-guide",
+          "publishedDate": "2026-12-14"
         }
       ]
     },
