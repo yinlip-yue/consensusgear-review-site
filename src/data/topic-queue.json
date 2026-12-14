@@ -590,12 +590,13 @@
       "topics": [
         {
           "category": "outdoor",
-          "notes": "Companion to the hiking-boots ranking — leather vs synthetic, waterproof membranes, break-in.",
+          "notes": "Companion to the hiking-boots ranking — leather vs synthetic, waterproof membranes, break-in. Primary keyword: \"how to choose hiking boots\".",
           "slug": "how-to-choose-hiking-boots",
           "sourcesTarget": 8,
-          "status": "queued",
+          "status": "published",
           "title": "How to Choose Hiking Boots",
-          "type": "buying-guide"
+          "type": "buying-guide",
+          "publishedDate": "2026-12-14"
         }
       ]
     },
