@@ -1,6 +1,7 @@
 ---
 import { SITE, CATEGORIES } from '../config';
 import '../styles/global.css';
+import SearchBox from '../components/SearchBox.astro';
 
 interface Props {
   title?: string;
@@ -77,6 +78,7 @@ const pageKey = (() => {
     <nav class="main" aria-label="Main navigation">
       <a href="/">Home</a>
       {CATEGORIES.map((c) => <a href={`/categories/${c.slug}/`}>{c.label}</a>)}
+      <SearchBox variant="nav" />
     </nav>
     <main>
       <slot />
@@ -115,6 +117,28 @@ const pageKey = (() => {
             fetch(b + '/' + pageKey, { mode: 'no-cors', keepalive: true }).catch(function () {});
           }
         } catch (e) {}
+      })();
+    </script>
+      <script>
+      // Mobile nav search: one tap on the search icon expands the input.
+      (function () {
+        var box = document.querySelector('[data-nav-search]');
+        if (!box) return;
+        var toggle = box.querySelector('[data-nav-search-toggle]');
+        var input = box.querySelector('input[name="q"]');
+        if (!toggle || !input) return;
+        toggle.addEventListener('click', function () {
+          var open = box.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (open) input.focus();
+        });
+        box.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && box.classList.contains('is-open')) {
+            box.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.focus();
+          }
+        });
       })();
     </script>
   </body>

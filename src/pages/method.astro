@@ -30,6 +30,37 @@ import { SITE } from '../config';
     <li><strong>Simple average first.</strong> When scores are combined, we use a simple average and say “based on X published reviews”. No secret weighting.</li>
   </ul>
 
+  <h2>How to read the source count</h2>
+  <p>
+    The “N” in “Synthesis of N published reviews” and in “Based on N
+    published reviews” is the number of publishers an article used. It is not
+    proof that every recommendation in the article has N supporting sources.
+    A single pick can rest on one published review, and where that happens the
+    article names that publisher.
+  </p>
+  <p>
+    Different publishers do not always mean independent evidence. Two sites can
+    report the same test, the same brand specification or the same user review.
+    Repeated reports of the same test count once as evidence, even when several
+    publishers repeat them.
+  </p>
+
+  <h2>Evidence tables</h2>
+  <p>
+    Evidence tables use rows that readers can check one by one. Each
+    row records: <strong>conclusion</strong> | <strong>model and scenario</strong> |
+    <strong>direct supporting sources</strong> | <strong>evidence type</strong> |
+    <strong>disagreement or limit</strong>. Brand specifications, laboratory data,
+    media trials and user reviews are labelled separately, so a brand’s own
+    figure is not read as an independent test.
+  </p>
+  <ul>
+    <li><strong>Specification conflicts:</strong> when sources or brand pages give different figures for the same product, we show the conflicting figures with who states each one, rather than choosing one silently.</li>
+    <li><strong>Cross-generation citations:</strong> a test of an earlier model is not evidence for a newer model. Results are tied to the generation that was studied, and a newer model is described only by the evidence that covers it.</li>
+    <li><strong>Single-source recommendations:</strong> when only one publisher supports a pick, the row says “one published review” and names that publisher, and says whether that source compared the alternatives.</li>
+    <li><strong>“Best” claims:</strong> a best pick should show what it was compared with, under what condition, and which source supports it.</li>
+  </ul>
+
   <h2>The four checks we always do</h2>
   <ol>
     <li><strong>Spec-conflict checks:</strong> when sources disagree on a spec, we flag the conflict instead of picking one number silently.</li>
@@ -56,15 +87,19 @@ import { SITE } from '../config';
   <h2>Product updates</h2>
   <p>
     When a new product comes out, we publish a new synthesis for the new
-    product. Old articles stay as they are — frozen — except for fixing
-    broken links and logged corrections.
+    product. Published articles are otherwise left as they are, apart from
+    fixing broken links and corrections. Corrections are logged publicly below.
   </p>
 
   <h2 id="corrections">Corrections log</h2>
   <table>
     <thead><tr><th>Date</th><th>Article</th><th>Correction</th></tr></thead>
     <tbody>
-      <tr><td>—</td><td>—</td><td>No corrections logged yet. This log is kept public by design.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-sports-sunscreen/">Best Sunscreen for Outdoor Athletes, by Scenario</a></td><td>Removed the claim that water resistance matters more than SPF. The article now starts with SPF 30 or higher and broad spectrum, then the labelled water-resistance time and the label’s reapplication directions. The evidence table now shows label details for each product. Pelotan’s eight-hour claim is no longer a reason to pick it for ultra-endurance; its US label directs reapplication after 80 minutes of swimming or sweating and at least every 2 hours.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-calf-sleeves-running/">Best Calf Sleeves for Running, by Scenario</a></td><td>Removed the statement that 20–30 mmHg is the standard serious runners buy; it is now an option for runners who prefer a firmer squeeze. The shin-splint section now describes sleeve structure and reported wear feedback. The evidence table now separates labelled pressure, wear feedback, sizing, single-sleeve or pair sale, and price. Zensah sells the same sleeve as a pair and as a single sleeve.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-electrolyte-drinks-running/">Best Electrolyte Drinks for Running, Compared</a></td><td>The evidence table now shows sodium per serving, suggested water volume, sodium per litre, price per serving and the sources behind each row. Gatorade is described as the lowest price per serving in ASweatLife’s comparison, not a checked live price, and an earlier per-serving price for it was removed. Maurten is described as recommended by RunnersPicks for sensitive stomachs.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-sleep-trackers-recovery/">Best Sleep Trackers for Recovery, Compared</a></td><td>Separated the evidence for Oura Ring 4 and Ring 5. Removed Tom’s Guide, which names the Ring 5 its number one, from the Ring 4’s supporting sources. The conclusion now separates which generation has stronger sleep-lab validation from what changed on the Ring 5.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/complaint-list-01/">The Complaint List #1</a></td><td>Removed the knee-brace Amazon comment counts and the “most common complaint” ranking, which could not be documented. Added case details for the merino item, with unknown details marked “not stated”. The GPS watch item no longer presents per-mode battery labelling as a market gap, since Garmin’s fēnix 8 manual lists battery life by mode.</td></tr>
     </tbody>
   </table>
   <p class="meta">Corrections are logged here in public. If you spot an error, contact us and we will correct the article and note it here.</p>

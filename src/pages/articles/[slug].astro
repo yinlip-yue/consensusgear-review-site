@@ -51,8 +51,10 @@ const related = [...sameCat, ...others].slice(0, 3);
   dateModified={(article.data.updated ?? article.data.date).toISOString()}
   image={article.data.heroImage}
 >
+  <div data-pagefind-body data-pagefind-meta={`category:${catLabel}`}>
   <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h1>{article.data.title}</h1>
+  <p hidden>{article.data.description}</p>
   <p class="meta">
     By <a href="/authors/">ConsensusGear Research Desk</a> · {pubLabel}{batchDay ? '' : ` · ${pubTime}`}
     {' · '}Based on {article.data.sourcesCount} published reviews
@@ -71,6 +73,7 @@ const related = [...sameCat, ...others].slice(0, 3);
   <Disclosure sourcesCount={article.data.sourcesCount} />
   <div class="article-body">
     <Content />
+  </div>
   </div>
   <section class="related" aria-label="Related syntheses">
     <h2>Related syntheses</h2>
