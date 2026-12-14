@@ -20,7 +20,7 @@ const CAT_DESC = {
   tech:
     'Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones.',
   'complaint-list':
-    'Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities.',
+    'Recurring gear complaints, how current products address them, and where users still struggle.',
 };
 
 function parseFrontmatter(text) {

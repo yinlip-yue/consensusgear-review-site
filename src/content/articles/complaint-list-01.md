@@ -1,6 +1,6 @@
 ---
 title: "5 Sports-Gear Complaints Worth Investigating"
-description: "Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die."
+description: "Five complaints athletes and hikers keep repeating — braces that slide, merino layers that develop holes, pants that fit nowhere, bras that choke, watches that die."
 category: "complaint-list"
 type: "complaint-list"
 author: "Michael Turner"
