@@ -1,5 +1,5 @@
 ---
-title: "The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet"
+title: "5 Sports-Gear Complaints Worth Investigating"
 description: "Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die."
 category: "complaint-list"
 type: "complaint-list"
@@ -12,24 +12,29 @@ heroAlt: "Exhausted athlete bent over with both hands gripping his knees after a
 
 **Correction, 2026-12-14:** The knee-brace item no longer cites Amazon comment counts or calls sliding the most common complaint in the category, because the listing, collection method and ranking behind those claims could not be documented. The merino item now lists, for each case, the model, wear count, hole location, pack abrasion and wash conditions as the source states them, with unknown details marked "not stated". The GPS watch item no longer presents per-mode battery labelling as a market gap, because Garmin's fēnix 8 manual already lists battery life by mode; the open question is now real runtime with navigation, an always-on display or cold. See the [corrections log](/method/#corrections).
 
-Every sport has its list of things users have simply learned to live with. A knee brace that ends up around your calf by mile three. A "quick-dry" shirt that smells by lunch. A watch that dies twenty miles from the finish line. None of these are mysteries — athletes complain about them constantly, in reviews, in forums, in running clubs. They just never get fixed, because each one sits in the gap between what a product promises and what it actually does.
+**Correction, 2026-12-14 (second update):** The title was "The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet". It is now "5 Sports-Gear Complaints Worth Investigating", because the earlier title went further than the sources: for example, Garmin already publishes battery life by mode for the fēnix 8. Each item is now organised as what the user encountered, how current products address it, and where the problem remains. The knee-brace item now says that after slipping, the brace moves away from where it was worn, and no longer says a slipped brace can aggravate the injury. See the [corrections log](/method/#corrections).
 
-This list is that gap, written down. It serves two purposes. For athletes, it is a place to see your own frustration named — you are not the only one re-hitching your brace mid-run. For founders, it is a map of frustrations worth checking against what products already do before calling any of them an unmet need. Good design starts with a real need, and every complaint taken seriously could be the starting point of the next good product.
+Every sport has its list of things users keep running into. A knee brace that ends up around your calf by mile three. A base layer that develops holes within a season. A watch that dies twenty miles from the finish line. Athletes raise them constantly, in reviews, in forums, in running clubs.
+
+This list writes those complaints down and checks each one against what current products already do. Each item covers three things: what the user encountered, how current products address it, and where the problem remains. For athletes, it is a place to see your own frustration named — you are not the only one re-hitching your brace mid-run. For founders, it is a map of complaints worth investigating before calling any of them an unmet need.
 
 ![Kinesiology tape applied around a knee](/images/complaint-list-01-2.jpg)
 
 ## 1. "Why does my knee brace slide down every single run?"
 
-The sleeve migrates down the calf as thigh muscles contract and sweat breaks friction, so the support ends up below the joint exactly when it is needed. A slipped brace provides no stabilisation and can even aggravate the injury. Users cope with medical tape, a compression sleeve underneath, or Velcro straps — all hacks, not fixes. SoleHush describes sliding as a recurring complaint in this category and cites Amazon US customer-comment counts, but the listing, date and counting method behind those counts are not documented, so this article does not repeat the counts.
+**What the user encountered:** The sleeve migrates down the calf as the leg moves. KneeForce describes this as knee brace migration, or distal migration, caused by the leg muscles contracting and by gravity. After slipping, the brace moves away from where it was worn.
+
+**How current products address it:** KneeForce lists ways wearers try to keep a brace in place: putting it on correctly, wearing it against the skin rather than over clothing, placing self-adhesive tape under the straps, checking the size, and making sure the brace suits the activity. It also notes that a thin compression sleeve or tights worn underneath can help people with sensitive skin, though not as well as skin contact. SoleHush, which sells a dial-type brace, describes sizing by thigh circumference measured 14 cm (5.5 in) above the kneecap, tension spread around the circumference with a lace cable instead of two straps, and silicone anti-slip dots on the inner face. SoleHush describes sliding as a recurring complaint in this category and cites Amazon US customer-comment counts, but the listing, date and counting method behind those counts are not documented, so this article does not repeat the counts.
+
+**Where the problem remains:** The sources describe the causes as sizing, strap tension and grip, and the fixes they list depend on the wearer or on a particular design. Neither source reports a comparison showing that one design keeps the brace in place across users and activities, so whether sliding still happens with these fixes in everyday use is not established here.
 
 **Keywords:** knee brace / staying in place / sizing
-**The opportunity:** Sizing is by crude circumference bands that ignore thigh taper, Velcro creeps and clogs, and most sleeves have no grip surface inside. A brace with circumferential (dial or lace) tension plus silicone grip, sized by thigh taper, is a clear gap — and the fix is mechanical, not electronic.
 
 ![Close-up of grey knitted wool fabric](/images/complaint-list-01-3.jpg)
 
 ## 2. "My $100 merino base layer got holes after one season — sometimes one wear"
 
-Merino's softness is also its weakness. Fine 17–23 micron fibres abrade fast under pack straps, pill heavily, and develop small holes at hems, cuffs and underarms. The cited sources give these cases:
+**What the user encountered:** Reviewers describe small holes appearing in merino base layers after limited use. The cited sources give these cases:
 
 | Case | Model | Wear count | Hole location | Pack abrasion | Wash conditions |
 | --- | --- | --- | --- | --- | --- |
@@ -38,31 +43,39 @@ Merino's softness is also its weakness. Fine 17–23 micron fibres abrade fast u
 
 The first REI reviewer's own cons note says the three holes formed after 5 machine washes and 1 hand wash. Neither matched case mentions a pack. Users love the odour resistance but feel cheated on durability for the price.
 
+**How current products address it:** The cited reviews describe the problem but do not compare products designed to prevent it, so this item does not name a product fix.
+
+**Where the problem remains:** In both cited cases, holes appeared within a few months of ownership, and the reviews do not say what caused them beyond one reviewer's guess about a belt buckle.
+
 **Keywords:** merino wool / durability / holes
-**The opportunity:** The durability-versus-comfort trade-off is treated as physics, but reinforcement only where it matters — pack-strap zones, cuffs — and better merino/nylon blends could close it without giving up the feel. A merino layer that honestly lasts is a trust-building flagship for any merino brand.
 
 ## 3. "If it fits my hips, it gapes at the waist — if it fits my waist, I can't sit down"
 
-Pear-shaped, curvy and short women describe hiking pants as a no-win choice: size up to clear hips and thighs and the waist gapes inches, requiring a belt cinched tight; size for the waist and the thighs bind, zippers dig in, and sitting is impossible. Short women add a second problem — "regular" inseams pool over boots, while petite lengths end mid-calf when seated.
+**What the user encountered:** Pear-shaped, curvy and short women describe hiking pants as a no-win choice: size up to clear hips and thighs and the waist gapes inches, requiring a belt cinched tight; size for the waist and the thighs bind, zippers dig in, and sitting is impossible. Short women add a second problem — "regular" inseams pool over boots, while petite lengths end mid-calf when seated.
+
+**How current products address it:** Some niche brands offer body-shape cuts (pear/hourglass versus straight) and short, regular and tall lengths.
+
+**Where the problem remains:** The cited reviews describe these cuts and lengths as proven by niche brands and almost absent in hiking pants, so many shoppers still face the same choice between the waist and the hips.
 
 **Keywords:** hiking pants / women's fit / body shape
-**The opportunity:** Outdoor brands still cut women's pants on one straight body shape with a single inseam. Body-shape cuts (pear/hourglass versus straight) plus real short/regular/tall lengths is proven by niche brands and almost absent in hiking pants.
 
 ## 4. "Supportive means I can't breathe — comfortable means I'm bouncing"
 
-Women report a forced trade-off: a bra supportive enough for running leaves pressure marks, digs at the ribs and restricts deep breathing, while a comfortable one doesn't control movement. Many have normalised counting down the minutes until they can take it off. A 2024 study found overly restrictive bras limited chest-wall expansion and increased the work of breathing during exercise — so "tighter = better" is not just uncomfortable, it measurably hurts performance.
+**What the user encountered:** Women report a forced trade-off: a bra supportive enough for running leaves pressure marks, digs at the ribs and restricts deep breathing, while a comfortable one doesn't control movement. Many have normalised counting down the minutes until they can take it off. A 2024 study found overly restrictive bras limited chest-wall expansion and increased the work of breathing during exercise — so "tighter = better" is not just uncomfortable, it measurably hurts performance.
+
+**How current products address it:** The cited sources describe support as still delivered mainly by brute compression, and describe structured cups with the band doing the work as the alternative design.
+
+**Where the problem remains:** The sources present a bra that supports without restricting the rib cage — structured cups with the band doing the work, instead of squeezing everything — as an open design problem.
 
 **Keywords:** sports bra / support / breathing
-**The opportunity:** Support is still delivered mainly by brute compression. A bra engineered for support without rib-cage restriction — structured cups with the band doing the work, instead of squeezing everything — is an open design problem, and one where better fit science is a real differentiator.
 
 ![Trail runner checking a GPS watch after a long run](/images/complaint-list-01-4.jpg)
 
 ## 5. "My watch died at mile 80 — the box promised 30 hours"
 
-Ultra runners report GPS watches dying mid-race despite headline battery specs. Pulse & Path says makers often quote the flattering row, and that "GPS mode" and "all-satellite multi-band" can differ by nearly two to one on the same watch; it also says cold, a bright always-on display, music, pulse oximetry and constant navigation reduce runtime. One Garmin forum user reported a Forerunner 735XT down to 30% after about 7 hours of a 100 km race in 2018, with course navigation enabled, and had to recharge it mid-race. Runners end up recharging mid-race from a power bank, running a battery-saving mode that halves GPS accuracy, or carrying a second watch.
+**What the user encountered:** Ultra runners report GPS watches dying mid-race despite headline battery specs. One Garmin forum user reported a Forerunner 735XT down to 30% after about 7 hours of a 100 km race in 2018, with course navigation enabled, and had to recharge it mid-race. Runners end up recharging mid-race from a power bank, running a battery-saving mode that halves GPS accuracy, or carrying a second watch.
 
-**Keywords:** GPS watch / battery / ultra running
-**Official per-mode battery figures:** Garmin's [fēnix 8 battery information page](https://www8.garmin.com/manuals/webhelp/GUID-EECCAC99-90D6-4AB1-9A3A-EC433D3365E2/EN-GB/GUID-40B16F18-75A1-4B3E-8F1A-AB4919BC9E51.html) already lists battery life by mode, with separate figures for gesture and always-on display. Manufacturer-stated figures, "up to":
+**How current products address it:** Pulse & Path says makers often quote the flattering row, and that "GPS mode" and "all-satellite multi-band" can differ by nearly two to one on the same watch; it also says cold, a bright always-on display, music, pulse oximetry and constant navigation reduce runtime. Garmin's [fēnix 8 battery information page](https://www8.garmin.com/manuals/webhelp/GUID-EECCAC99-90D6-4AB1-9A3A-EC433D3365E2/EN-GB/GUID-40B16F18-75A1-4B3E-8F1A-AB4919BC9E51.html) already lists battery life by mode, with separate figures for gesture and always-on display. Manufacturer-stated figures, "up to":
 
 | Mode | fēnix 8 AMOLED 47 mm, gesture | fēnix 8 AMOLED 47 mm, always-on | fēnix 8 AMOLED 51 mm, gesture | fēnix 8 AMOLED 51 mm, always-on |
 | --- | --- | --- | --- | --- |
@@ -70,9 +83,12 @@ Ultra runners report GPS watches dying mid-race despite headline battery specs. 
 | All satellite systems | 38 hours | 30 hours | 68 hours | 54 hours |
 | All satellite systems plus multi-band | 35 hours | 28 hours | 62 hours | 49 hours |
 
+
 Garmin notes that actual battery life depends on enabled features such as wrist-based heart rate, notifications, GPS and sensors. The manual page does not give a cold-weather figure or a separate navigation figure.
 
-**The remaining question:** Per-mode labelling is not missing for this model, so it is not presented here as a market gap. What the complaints still point to is real runtime in race conditions: how long a watch lasts with navigation running, with an always-on display, or in the cold, compared with the stated figure for the mode used.
+**Where the problem remains:** Per-mode labelling is not missing for this model, so it is not presented here as a market gap. What the complaints still point to is real runtime in race conditions: how long a watch lasts with navigation running, with an always-on display, or in the cold, compared with the stated figure for the mode used.
+
+**Keywords:** GPS watch / battery / ultra running
 
 ---
 

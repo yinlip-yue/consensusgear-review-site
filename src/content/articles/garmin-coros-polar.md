@@ -18,7 +18,7 @@ The hardware gap is closing; the gap has moved into software — the number you 
 
 Garmin's logic is “everything”. Its feature density is the highest of the three — training status, recovery time, morning report, coaching plans, payments, music, maps, safety features. In RunnersPicks' three-way comparison (Forerunner 265 vs PACE 4 vs Polar Pacer Pro), nearly everything Garmin wins is in the software layer. The cost is in the same reviews: deep menus, a range so wide it induces choice paralysis, and the highest prices for equivalent hardware. Garmin suits people who want one watch to do everything and will pay for the ecosystem.
 
-COROS' logic is “focused”. It makes only sports watches, and everything orbits training itself: EvoLab load and status metrics, route planning, and battery life reviewers keep calling absurd. The5KRunner and multiple comparisons agree COROS sets the benchmark for track accuracy and battery at a given price — and agree on the weakness too: no payments, a thin music ecosystem, almost no social layer. If a watch is purely a training tool to you, every cent of a COROS goes into training.
+COROS' logic is “focused”. It makes only sports watches, and everything orbits training itself: EvoLab load and status metrics, route planning, and battery life reviewers keep calling absurd. The5KRunner and multiple comparisons say COROS sets the benchmark for track accuracy and battery at a given price — and name the weakness too: no payments, a thin music ecosystem, almost no social layer. If a watch is purely a training tool to you, every cent of a COROS goes into training.
 
 ## Polar's logic is “understands recovery”
 

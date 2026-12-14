@@ -11,7 +11,7 @@ scenario: "Best for bright sun and trail running"
 sourcesCount: 8
 ---
 
-Running and cycling glasses fail in the same few ways: they slip when you sweat, fog when you climb, and bounce on rough ground. Eight published reviews, covering more than 40 models between them, agree on what separates the good pairs from the rest — a secure, lightweight fit, a lens that suits the light you actually run or ride in, and full UV protection. This article groups the picks by scenario, from bright sun to dawn starts, and says where the sources disagree. It is a synthesis, not a hands-on test.
+Running and cycling glasses fail in the same few ways: they slip when you sweat, fog when you climb, and bounce on rough ground. Eight published reviews, covering more than 40 models between them, describe what separates the good pairs from the rest — a secure, lightweight fit, a lens that suits the light you actually run or ride in, and full UV protection. This article groups the picks by scenario, from bright sun to dawn starts, and says where the sources disagree. It is a synthesis, not a hands-on test.
 
 ![Man wearing sunglasses running in a marathon on a sunny day](/images/best-sports-glasses-running-cycling-2.jpg)
 

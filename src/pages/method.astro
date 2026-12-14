@@ -21,7 +21,7 @@ import { SITE } from '../config';
 
   <h2>Evidence rules</h2>
   <ul>
-    <li><strong>New scenario rankings, comparisons, buying guides and trend analyses:</strong> at least 8 independent sources. Independent means different publishers — two articles from the same site count as one.</li>
+    <li><strong>New scenario rankings, comparisons, buying guides and trend analyses:</strong> at least 8 publishers. A publisher is one publication or site — two articles from the same site count as one publisher. Meeting this count does not mean the article rests on 8 independent pieces of evidence.</li>
     <li><strong>Single-product reviews, explainers and new-product intros:</strong> at least 3 published sources.</li>
     <li><strong>The first articles on this site</strong> were migrated from our preview version and mostly cite 3 sources. They stay as they are — every article shows its actual source count at the top, so what you see is what the article used.</li>
     <li><strong>A product is only ranked with enough evidence.</strong> If the evidence is too old or too thin to support a conclusion, we don't publish the article at all — we never publish a version labelled “not ranked”.</li>
@@ -43,6 +43,15 @@ import { SITE } from '../config';
     report the same test, the same brand specification or the same user review.
     Repeated reports of the same test count once as evidence, even when several
     publishers repeat them.
+  </p>
+  <p>
+    For a key conclusion, the article should label what the conclusion actually
+    rests on, separating independent tests, official specifications and
+    restatements of someone else’s test — for example, “2 independent tests,
+    1 official specification, 3 restatements”. Such a label is given only with
+    counts that have been checked for that article. The homepage and article
+    openings use “independent” or “agree” only after the relationships between
+    the sources have been checked.
   </p>
 
   <h2>Evidence tables</h2>
@@ -99,7 +108,11 @@ import { SITE } from '../config';
       <tr><td>2026-12-14</td><td><a href="/articles/best-calf-sleeves-running/">Best Calf Sleeves for Running, by Scenario</a></td><td>Removed the statement that 20–30 mmHg is the standard serious runners buy; it is now an option for runners who prefer a firmer squeeze. The shin-splint section now describes sleeve structure and reported wear feedback. The evidence table now separates labelled pressure, wear feedback, sizing, single-sleeve or pair sale, and price. Zensah sells the same sleeve as a pair and as a single sleeve.</td></tr>
       <tr><td>2026-12-14</td><td><a href="/articles/best-electrolyte-drinks-running/">Best Electrolyte Drinks for Running, Compared</a></td><td>The evidence table now shows sodium per serving, suggested water volume, sodium per litre, price per serving and the sources behind each row. Gatorade is described as the lowest price per serving in ASweatLife’s comparison, not a checked live price, and an earlier per-serving price for it was removed. Maurten is described as recommended by RunnersPicks for sensitive stomachs.</td></tr>
       <tr><td>2026-12-14</td><td><a href="/articles/best-sleep-trackers-recovery/">Best Sleep Trackers for Recovery, Compared</a></td><td>Separated the evidence for Oura Ring 4 and Ring 5. Removed Tom’s Guide, which names the Ring 5 its number one, from the Ring 4’s supporting sources. The conclusion now separates which generation has stronger sleep-lab validation from what changed on the Ring 5.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-sleep-trackers-recovery/">Best Sleep Trackers for Recovery, Compared</a></td><td>The Oura evidence is now split by model, metric and original study, with links to the original studies. The four-stage sleep figure of 0.65, from a study of Oura Ring Gen3, is no longer shown in the Ring 4 row. The article no longer says which Oura generation has stronger sleep-stage validation, because no direct Ring 4 sleep-stage study was found among the cited sources.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-calf-sleeves-running/">Best Calf Sleeves for Running, by Scenario</a></td><td>Removed the Rockay calf sleeve listed as an eco-friendly option from the evidence table and from the 20–30 mmHg pressure example, because the exact model could not be matched to a product and the two cited reviews gave different pressure figures.</td></tr>
       <tr><td>2026-12-14</td><td><a href="/articles/complaint-list-01/">The Complaint List #1</a></td><td>Removed the knee-brace Amazon comment counts and the “most common complaint” ranking, which could not be documented. Added case details for the merino item, with unknown details marked “not stated”. The GPS watch item no longer presents per-mode battery labelling as a market gap, since Garmin’s fēnix 8 manual lists battery life by mode.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/complaint-list-01/">5 Sports-Gear Complaints Worth Investigating</a></td><td>Retitled from “The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet”, because the earlier title went further than the sources. Each item is now organised as what the user encountered, how current products address it, and where the problem remains. The knee-brace item now says that after slipping, the brace moves away from where it was worn, and no longer says a slipped brace can aggravate the injury.</td></tr>
+      <tr><td>2026-12-14</td><td><a href="/articles/best-sports-bands-recovery-tracking/">Best Sports Bands for Recovery Tracking, Compared</a></td><td>The 76.3% four-stage sleep agreement figure is now tied to the Oura Ring Gen3, the model tested in the Robbins and colleagues (2024) study, as Pulse &amp; Path’s own notes state, instead of being attributed to the Oura Ring 4.</td></tr>
     </tbody>
   </table>
   <p class="meta">Corrections are logged here in public. If you spot an error, contact us and we will correct the article and note it here.</p>

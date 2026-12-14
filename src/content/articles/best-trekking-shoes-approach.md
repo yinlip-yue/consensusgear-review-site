@@ -11,7 +11,7 @@ heroImage: "/images/best-trekking-shoes-approach.jpg"
 heroAlt: "A rock climber ties her shoes on rocky terrain before a climb"
 ---
 
-An approach shoe is a hybrid: part hiking shoe, part climbing shoe, built for the rocky walk to the crag and the scramble beyond it. It needs sticky rubber like a climbing shoe, a stiff enough midsole to edge on rock, and enough hiking comfort for a long walk in with a heavy pack. The sources in this synthesis agree on the shape of the category and disagree — usefully — on which shoe wins it. This article compares the approach shoes that published reviews cover most, grouped by the day you will use them for. It is a synthesis, not a hands-on test.
+An approach shoe is a hybrid: part hiking shoe, part climbing shoe, built for the rocky walk to the crag and the scramble beyond it. It needs sticky rubber like a climbing shoe, a stiff enough midsole to edge on rock, and enough hiking comfort for a long walk in with a heavy pack. The sources in this synthesis describe the shape of the category and disagree — usefully — on which shoe wins it. This article compares the approach shoes that published reviews cover most, grouped by the day you will use them for. It is a synthesis, not a hands-on test.
 
 ![A woman rock climber scales a sunlit cliff with harness and safety gear](/images/best-trekking-shoes-approach-2.jpg)
 

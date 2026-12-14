@@ -10,7 +10,7 @@ heroImage: "/images/running-shorts.jpg"
 heroAlt: "Marathon runner in 2-in-1 shorts at race pace"
 ---
 
-Chafed inner thighs and a phone somersaulting in a pocket — two small things that have ruined uncountable long runs. The 2-in-1 short sews a compression liner into a short and solves both at once, which is why it became the long-run default. Reading the 2-in-1 comparisons side by side, their criteria agree: liner, pocket, inseam. Choose by those three variables and you will rarely go wrong.
+Chafed inner thighs and a phone somersaulting in a pocket — two small things that have ruined uncountable long runs. The 2-in-1 short sews a compression liner into a short and solves both at once, which is why it became the long-run default. Reading the 2-in-1 comparisons side by side, their criteria are the same: liner, pocket, inseam. Choose by those three variables and you will rarely go wrong.
 
 In a 2-in-1 short, the liner is not a bonus — it is the product. The outer short is just its jacket.
 

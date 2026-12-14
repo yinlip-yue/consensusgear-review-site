@@ -18,7 +18,7 @@ Flat, comfortable, on and off between climbs — the beginner shoe's job is hour
 
 Treeline Review's instructor-tested 2026 guide — its lead tester a certified instructor who has taught hundreds of beginners — gives best overall to the La Sportiva Finale: comfortable, supportive, durable, with dependable grip and edging for both gym and outdoor use. The Adventure Junkies' beginner list leads with a different La Sportiva, the Tarantulace, which Treeline slots as best affordable and Switchback Travel as its budget pick. Two lists, one family argument: the Finale is the better shoe, the Tarantulace is the better first purchase. At roughly forty dollars less, in a sport where beginners wear through rubber while their footwork is still noisy, the cheaper shoe's case is strong.
 
-Switchback Travel complicates the podium usefully by crowning a third shoe: the Butora Endeavor, its best overall for the balance of price and performance across foot shapes — and Treeline independently names the Endeavor its best for wide feet. Read together, the synthesis writes itself: narrow to normal feet start with the Finale or Tarantulace; wide feet start with the Endeavor, the one beginner shoe in these lists actually built in a wide last.
+Switchback Travel complicates the podium usefully by crowning a third shoe: the Butora Endeavor, its best overall for the balance of price and performance across foot shapes — and Treeline also names the Endeavor its best for wide feet. Read together, the synthesis writes itself: narrow to normal feet start with the Finale or Tarantulace; wide feet start with the Endeavor, the one beginner shoe in these lists actually built in a wide last.
 
 ## Closure, leather, and the fit rules nobody lists as features
 

@@ -11,7 +11,7 @@ scenario: "Best for runners' strength work at home"
 sourcesCount: 8
 ---
 
-A resistance band is the cheapest strength tool a runner can own, and the easiest to buy wrong. The eight published guides in this synthesis agree on the shape of a good kit — mini loops for hip and glute work, long loops for pull-up assistance and heavy loading, tube sets with handles for rows and presses — and they agree on the trap: the pound rating printed on a band is the maker's own number, measured the maker's own way, so ratings cannot be compared across brands. This article follows what the reviewers actually found, grouped by scenario, and states where they disagree.
+A resistance band is the cheapest strength tool a runner can own, and the easiest to buy wrong. The eight published guides in this synthesis describe the shape of a good kit — mini loops for hip and glute work, long loops for pull-up assistance and heavy loading, tube sets with handles for rows and presses — and they point to the same trap: the pound rating printed on a band is the maker's own number, measured the maker's own way, so ratings cannot be compared across brands. This article follows what the reviewers actually found, grouped by scenario, and states where they disagree.
 
 ## The four band types, and what each is for
 

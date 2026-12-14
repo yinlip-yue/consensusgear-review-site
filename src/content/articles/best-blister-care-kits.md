@@ -10,7 +10,7 @@ heroImage: "/images/best-blister-care-kits.jpg"
 heroAlt: "Adhesive bandages arranged on a blue surface"
 ---
 
-A blister is a friction injury with a warning sign: the hot spot — a warm, stinging patch of skin that becomes a blister in minutes if you keep running. Eight published guides, from a podiatrist's 2026 runner's guide to a thru-hiker's one-ounce kit, agree on the shape of the answer: prevention beats treatment, tape goes on the hot spot before the blister exists, and once one forms, a hydrocolloid cover and an intact blister roof do the healing. This buying guide builds the kit from what the sources actually use and recommend.
+A blister is a friction injury with a warning sign: the hot spot — a warm, stinging patch of skin that becomes a blister in minutes if you keep running. Eight published guides, from a podiatrist's 2026 runner's guide to a thru-hiker's one-ounce kit, describe the shape of the answer: prevention beats treatment, tape goes on the hot spot before the blister exists, and once one forms, a hydrocolloid cover and an intact blister roof do the healing. This buying guide builds the kit from what the sources actually use and recommend.
 
 ![An athlete holding their ankle while sitting on grass in running shoes](/images/best-blister-care-kits-2.jpg)
 

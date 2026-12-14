@@ -10,7 +10,7 @@ heroAlt: "A cyclist climbing a hill on a road bike"
 sourcesCount: 8
 ---
 
-A power meter turns every ride into training data, and the eight published guides in this synthesis agree on the shape of the decision: pedal meters for riders with more than one bike, single-sided crank meters for the cheapest way in, and spider meters for one race bike that never changes. They also agree on the headline number — nearly every current meter claims plus or minus 1 percent accuracy — and on the fact that the claim alone does not separate them. What separates them is compatibility, battery life, and whether the company behind the meter is still in business. This comparison follows what the reviewers actually measured and reported.
+A power meter turns every ride into training data, and the eight published guides in this synthesis describe the shape of the decision: pedal meters for riders with more than one bike, single-sided crank meters for the cheapest way in, and spider meters for one race bike that never changes. They also repeat the headline number — nearly every current meter claims plus or minus 1 percent accuracy — and on the fact that the claim alone does not separate them. What separates them is compatibility, battery life, and whether the company behind the meter is still in business. This comparison follows what the reviewers actually measured and reported.
 
 ## Three types, and which rider each suits
 

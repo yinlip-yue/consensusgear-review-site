@@ -14,7 +14,7 @@ Compression tights are among the most over-marketed and most lab-drenched catego
 
 The classic compression-tight mistake is the scenario: recovery tights and race tights follow different product logic entirely.
 
-Start with the most thoroughly tested single line: 2XU's MCS / Light Speed tights, taken apart by three independent reviewers. Trail & Kale's and Triathlon Vibe's long-term tests agree the benefit is not in the first half hour — the graduated compression and muscle wrap show themselves after 60 minutes of a long run, and the waistband and pockets earn consistent praise. RunMorph's review is equally clear about the costs: the price, the heat on warm days, the unforgiving sizing. That is the category in miniature: benefits arrive late in the run; costs start the moment you pull them on.
+Start with the most thoroughly tested single line: 2XU's MCS / Light Speed tights, taken apart by three published reviewers. Trail & Kale's and Triathlon Vibe's long-term tests report that the benefit is not in the first half hour — the graduated compression and muscle wrap show themselves after 60 minutes of a long run, and the waistband and pockets earn consistent praise. RunMorph's review is equally clear about the costs: the price, the heat on warm days, the unforgiving sizing. That is the category in miniature: benefits arrive late in the run; costs start the moment you pull them on.
 
 ![Trail runner in black compression tights mid-stride on a dirt path](/images/compression-tights-2.jpg)
 

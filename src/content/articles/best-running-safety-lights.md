@@ -11,7 +11,7 @@ heroImage: "/images/best-running-safety-lights.jpg"
 heroAlt: "A night city marathon, with runners in bright yellow under streetlights"
 ---
 
-Running in the dark is two problems, not one: seeing the ground in front of you, and being seen by drivers coming from every direction. Eight published roundups — from iRunFar's reflective-gear guide to TacticalGearGuy's night-running equipment comparison — cover the same field, and they agree on the shape of the answer: a forward beam and 360-degree visibility are different jobs that need different gear, 500 lumens is the chest-light standard for unlit roads, and the Noxgear Tracer2 is the vest every list measures the others against. This synthesis groups their picks by scenario.
+Running in the dark is two problems, not one: seeing the ground in front of you, and being seen by drivers coming from every direction. Eight published roundups — from iRunFar's reflective-gear guide to TacticalGearGuy's night-running equipment comparison — cover the same field, and they describe the shape of the answer: a forward beam and 360-degree visibility are different jobs that need different gear, 500 lumens is the chest-light standard for unlit roads, and the Noxgear Tracer2 is the vest every list measures the others against. This synthesis groups their picks by scenario.
 
 ![A runner's silhouette jogging in the dark at twilight](/images/best-running-safety-lights-2.jpg)
 

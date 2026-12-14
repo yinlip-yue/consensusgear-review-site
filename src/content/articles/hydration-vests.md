@@ -10,7 +10,7 @@ heroImage: "/images/hydration-vest.jpg"
 heroAlt: "Trail runner wearing a hydration vest with front soft flasks"
 ---
 
-A hydration vest is the one piece of trail kit you should never “size up and grow into”: too big bounces, too small won't carry. Capacity maps strictly to distance. Reading GearJunkie, NextGait and the other serious vest roundups side by side, their capacity logic agrees closely — so here it is by distance: your longest run decides your vest size.
+A hydration vest is the one piece of trail kit you should never “size up and grow into”: too big bounces, too small won't carry. Capacity maps strictly to distance. Reading GearJunkie, NextGait and the other serious vest roundups side by side, their capacity logic is closely similar — so here it is by distance: your longest run decides your vest size.
 
 Buy the vest for your longest day, not your average one: on mandatory-kit day, everything has to fit.
 

@@ -14,7 +14,7 @@ The under-$300 sports watch market has been turned upside down in two years: COR
 
 The budget-watch question is not how much you get — it is whether the thing that was cut is the thing you needed most.
 
-The strongest consensus: COROS' PACE line is the default recommendation at this price. TruePicked rates the PACE 3 best value — $229, multi-band GPS, 38 hours of GPS battery; in MileWright's budget comparison the newer PACE 4 takes best under $300, because its dual-band tracks hugged the same line as flagships in testing and free topo maps arrived in a September update. Two independent reviews, a generation apart, same conclusion: for pure running, accurate tracks and battery, COROS is the answer at this price.
+The strongest consensus: COROS' PACE line is the default recommendation at this price. TruePicked rates the PACE 3 best value — $229, multi-band GPS, 38 hours of GPS battery; in MileWright's budget comparison the newer PACE 4 takes best under $300, because its dual-band tracks hugged the same line as flagships in testing and free topo maps arrived in a September update. Two published reviews, a generation apart, same conclusion: for pure running, accurate tracks and battery, COROS is the answer at this price.
 
 The Suunto Run is the disruptor. GearUpToFit's in-depth review pairs its $249 price with dual-band GPS and a 36-gram weight, with measured track accuracy rivalling far pricier flagships. Its sacrifice is ecosystem: the app and training analysis are shallower than Garmin's or COROS', but if you want a light, accurate, inexpensive running watch and nothing more, the value is hard to argue with.
 

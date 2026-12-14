@@ -10,7 +10,7 @@ heroAlt: "A hiking boot stepping over a fallen log on a forest trail"
 sourcesCount: 8
 ---
 
-Eight published guides agree on the order of decisions, and it is not the order most shoppers use. Terrain and load come first, because the ground you walk and the weight you carry set the boot's cut, stiffness and weight. Then come the materials — leather or synthetic, waterproof membrane or not — and only then fit and break-in. The guides also disagree in useful places: on ankle support, on waterproofing, and on how much break-in a modern boot still needs. This is a synthesis of published reviews, not a hands-on test, and no single score is given.
+Eight published guides describe the order of decisions, and it is not the order most shoppers use. Terrain and load come first, because the ground you walk and the weight you carry set the boot's cut, stiffness and weight. Then come the materials — leather or synthetic, waterproof membrane or not — and only then fit and break-in. The guides also disagree in useful places: on ankle support, on waterproofing, and on how much break-in a modern boot still needs. This is a synthesis of published reviews, not a hands-on test, and no single score is given.
 
 ## Start with terrain and load, not the boot
 

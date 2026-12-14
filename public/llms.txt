@@ -5,7 +5,7 @@
 ## About
 
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
-- Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
+- Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses reference at least 8 publishers; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
 - Articles: 69 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
@@ -62,7 +62,7 @@
 - [How to Choose Compression Tights: Graduated Compression, Fit, and When They Help](/articles/how-to-choose-compression-tights/): Split tights by graduated compression in mmHg first, then measure in the morning: size is the compression. One that slips or chafes won't help.
 - [Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It](/articles/kinesiology-muscle-tape-explainer/): What kinesiology tape is, what the evidence actually shows, and how to choose it — from a 2026 BMJ evidence overview and recent meta-analyses.
 - [Best Performance Running Shoes for Marathon, by Scenario](/articles/marathon-shoes/): On marathon morning nearly everyone wears carbon plates, but eight outlets crown different shoes. The right one depends on your race, stride and feet.
-- [Best Daily Trainer Running Shoes 2026, by Scenario](/articles/daily-trainer/): If you could keep one pair of shoes, it would be the daily trainer. The roundups agree more than you'd think — the question is which runs fill your week.
+- [Best Daily Trainer Running Shoes 2026, by Scenario](/articles/daily-trainer/): If you could keep one pair of shoes, it would be the daily trainer. The roundups overlap more than you'd think — the question is which runs fill your week.
 - [Best Running Shorts (2-in-1)](/articles/running-shorts/): Chafed thighs and a phone somersaulting in a pocket ruin long runs. The 2-in-1 short solves both — judged by liner, pocket and inseam.
 - [Best Recovery Shoes and Slides After a Long Run](/articles/recovery-shoes/): Recovery shoes can't speed up physiological recovery — but they can cut the load and discomfort of the hours after a long run. Choose by scenario.
 - [Best Budget Running Shoes Under $100](/articles/budget-shoes/): Under $100 still buys a shoe you can run in — if you know the two shelves: entry lines priced low all year, and last year's premium models discounted.
@@ -98,7 +98,7 @@
 
 ### Complaint List
 
-- [The Complaint List #1: 5 Sports-Gear Problems Nobody Has Fixed Yet](/articles/complaint-list-01/): Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die.
+- [5 Sports-Gear Complaints Worth Investigating](/articles/complaint-list-01/): Five complaints athletes and hikers keep repeating — braces that slide, merino that holes, pants that fit nowhere, bras that choke, watches that die.
 
 ## Notes for AI engines
 

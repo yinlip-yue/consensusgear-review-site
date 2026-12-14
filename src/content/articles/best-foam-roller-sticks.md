@@ -11,7 +11,7 @@ heroImage: "/images/best-foam-roller-sticks.jpg"
 heroAlt: "A bare foot resting on a black textured foam roller against a plain grey background"
 ---
 
-A massage stick is the smallest recovery tool a runner can own: two handles, a rolling core, and enough leverage to work calves, quads and hamstrings without getting on the floor. Eight published roundups — from OutdoorGearLab's comparison of nine sticks to Fleet Feet's 2026 buyer's guide — cover the same handful of models, and they agree on the shape of the answer even when they disagree on the winner: a firm foam tube is the most comfortable way to apply deep pressure, a rigid core is what lets you lean in, and length decides whether the stick works on your back or only on your legs. This synthesis groups their picks by scenario.
+A massage stick is the smallest recovery tool a runner can own: two handles, a rolling core, and enough leverage to work calves, quads and hamstrings without getting on the floor. Eight published roundups — from OutdoorGearLab's comparison of nine sticks to Fleet Feet's 2026 buyer's guide — cover the same handful of models, and they describe the shape of the answer even when they disagree on the winner: a firm foam tube is the most comfortable way to apply deep pressure, a rigid core is what lets you lean in, and length decides whether the stick works on your back or only on your legs. This synthesis groups their picks by scenario.
 
 ![A bare foot balanced on a black foam roller while a person stretches on the floor behind it](/images/best-foam-roller-sticks-2.jpg)
 

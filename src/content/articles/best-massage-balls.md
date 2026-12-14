@@ -11,7 +11,7 @@ scenario: "Best for targeted knots"
 sourcesCount: 8
 ---
 
-A massage ball is the smallest recovery tool a runner can own — a ball, your body weight, and a floor — and the eight published roundups in this synthesis agree on the basics: a firm 2.5-inch ball covers most knots, softer or larger balls suit bony spots and big muscles, and spiky or vibrating balls are variations on the same job, not different jobs. They also agree on an honest limit: no independent lab or magazine test of massage balls exists, so the rankings rest on makers' specifications, owner feedback and fit for a clear job. This article follows what the roundups actually found, grouped by scenario.
+A massage ball is the smallest recovery tool a runner can own — a ball, your body weight, and a floor — and the eight published roundups in this synthesis describe the basics: a firm 2.5-inch ball covers most knots, softer or larger balls suit bony spots and big muscles, and spiky or vibrating balls are variations on the same job, not different jobs. They also point to an honest limit: no independent lab or magazine test of massage balls exists, so the rankings rest on makers' specifications, owner feedback and fit for a clear job. This article follows what the roundups actually found, grouped by scenario.
 
 ## Size and firmness: the two variables that matter
 

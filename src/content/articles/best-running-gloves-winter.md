@@ -11,7 +11,7 @@ heroImage: "/images/best-running-gloves-winter.jpg"
 heroAlt: "A pair of black winter gloves lying on cracked green ice"
 ---
 
-Winter running gloves have one job that sounds simple and is not: keep your hands warm enough to work a phone, open a gel and hold a steady pace, without so much bulk that you cannot feel your hands at all. Ten published reviews — from Outside's editor-tested 2026 guide to iRunFar's winter 2026–27 update — cover the same field, and they agree on the shape of the answer: mittens beat gloves in deep cold, windproofing matters more than insulation on most runs, and touchscreen-compatible fingers are now standard rather than a feature. This synthesis groups their picks by scenario.
+Winter running gloves have one job that sounds simple and is not: keep your hands warm enough to work a phone, open a gel and hold a steady pace, without so much bulk that you cannot feel your hands at all. Ten published reviews — from Outside's editor-tested 2026 guide to iRunFar's winter 2026–27 update — cover the same field, and they describe the shape of the answer: mittens beat gloves in deep cold, windproofing matters more than insulation on most runs, and touchscreen-compatible fingers are now standard rather than a feature. This synthesis groups their picks by scenario.
 
 ![A woman running down a snow-covered forest road](/images/best-running-gloves-winter-2.jpg)
 

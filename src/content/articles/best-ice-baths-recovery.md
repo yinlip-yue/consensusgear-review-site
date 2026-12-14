@@ -10,7 +10,7 @@ heroAlt: "A shirtless man climbing out of a frozen lake after a winter swim"
 sourcesCount: 8
 ---
 
-Ice baths went from elite locker rooms to backyards in a few years, and the evidence has not kept up with the marketing. The eight sources in this synthesis — a 2026 umbrella review of 15 systematic reviews, two evidence-graded explainers, and five tub roundups — agree on the shape of the answer: cold-water immersion reliably eases muscle soreness for days after hard exercise, it helps power and jump performance recover a day or two later, and it can work against strength and muscle gains when used after every lifting session. The trend is real, the benefits are specific, and the habit needs to be strategic rather than daily.
+Ice baths went from elite locker rooms to backyards in a few years, and the evidence has not kept up with the marketing. The eight sources in this synthesis — a 2026 umbrella review of 15 systematic reviews, two evidence-graded explainers, and five tub roundups — describe the shape of the answer: cold-water immersion reliably eases muscle soreness for days after hard exercise, it helps power and jump performance recover a day or two later, and it can work against strength and muscle gains when used after every lifting session. The trend is real, the benefits are specific, and the habit needs to be strategic rather than daily.
 
 ## What the evidence actually shows
 

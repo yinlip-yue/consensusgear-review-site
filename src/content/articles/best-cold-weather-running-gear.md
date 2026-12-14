@@ -11,7 +11,7 @@ scenario: "Best for sub-zero road running"
 sourcesCount: 9
 ---
 
-Cold-weather running is a layering problem, not a shopping problem, and the nine published guides in this synthesis agree on the system: a sweat-wicking base layer, an insulating mid layer, a wind-blocking shell, and warm hands, head and feet — sized by temperature, not by brand. They disagree on the exact temperature rules and on individual picks, but the shape of the kit is the same in every guide. This article follows that system, grouped by scenario, from mild cold down to sub-zero.
+Cold-weather running is a layering problem, not a shopping problem, and the nine published guides in this synthesis describe the same system: a sweat-wicking base layer, an insulating mid layer, a wind-blocking shell, and warm hands, head and feet — sized by temperature, not by brand. They disagree on the exact temperature rules and on individual picks, but the shape of the kit is the same in every guide. This article follows that system, grouped by scenario, from mild cold down to sub-zero.
 
 ## The layering system every guide uses
 

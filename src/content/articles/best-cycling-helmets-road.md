@@ -11,7 +11,7 @@ scenario: "Best for hot-weather road rides"
 sourcesCount: 8
 ---
 
-A road helmet is a safety purchase first and an aerodynamics purchase second, and the eight published roundups in this synthesis agree on what matters: certification to a recognised standard, rotational-impact protection, ventilation that matches the riding, and a fit system that stays put for hours. They disagree on individual picks — the best overall changes with the test team — but the safety floor is the same everywhere. This article follows the evidence, grouped by scenario, from budget to premium.
+A road helmet is a safety purchase first and an aerodynamics purchase second, and the eight published roundups in this synthesis describe what matters: certification to a recognised standard, rotational-impact protection, ventilation that matches the riding, and a fit system that stays put for hours. They disagree on individual picks — the best overall changes with the test team — but the safety floor is the same everywhere. This article follows the evidence, grouped by scenario, from budget to premium.
 
 ## Safety first: standards, MIPS and Virginia Tech
 

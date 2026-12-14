@@ -16,7 +16,7 @@ Choosing socks for a thru-hike is really choosing durability and warranty; for a
 
 ![Hiker adjusting a sock in a mountain meadow](/images/hiking-socks-2.jpg)
 
-The thru-hiking verdict is the most consistent. TrailVerdict's head-to-head tested seven pairs over 87 miles and concluded: for 500-mile-plus trips, Darn Tough — the denser knit outlasts at high mileage, and the lifetime guarantee backs it. WeTried.it, after three years in both brands, also gives Darn Tough the overall nod, on the same grounds of warranty and durability. The shared picture from two independent long tests: Smartwool is not worse — its advantages live in the first hundred miles, and Darn Tough's live after them.
+The thru-hiking verdict is the most consistent. TrailVerdict's head-to-head tested seven pairs over 87 miles and concluded: for 500-mile-plus trips, Darn Tough — the denser knit outlasts at high mileage, and the lifetime guarantee backs it. WeTried.it, after three years in both brands, also gives Darn Tough the overall nod, on the same grounds of warranty and durability. The shared picture from two published long tests: Smartwool is not worse — its advantages live in the first hundred miles, and Darn Tough's live after them.
 
 For weekends and day hikes, the verdict flips. TrailVerdict's pick for weekend backpackers is Smartwool: softer out of the packet, better graduated fit zones, and over a day or two the durability gap never shows. Change Gear's comparison adds the texture: Darn Tough wins on snug, blister-resistant fit; Smartwool's full-cushion versions win for wide feet and camp comfort — if your feet are wide, the last difference matters more than any spec.
 

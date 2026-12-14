@@ -14,7 +14,7 @@ Running shoe prices climb every year, but careful reviewers haven't changed thei
 
 The smart budget buy: either the honest entry model that lives under $100 all year, or last year's good shoe on discount.
 
-The consensus name on the always-under-$100 shelf is New Balance's 680 line. Runner's Blueprint calls the 680 its best overall cheap shoe; RunningGearLab names the newer 680v9 best overall under $100 — two independent reviewers, one product generation apart, same verdict: Fresh Foam cushioning, a durable outsole and real width options make it the safest “can't go wrong” at the price. ASICS' GEL-Contend and Saucony's Cohesion are the other repeat names — the first softer, the second often near $60 and the answer when the budget is truly tight.
+The consensus name on the always-under-$100 shelf is New Balance's 680 line. Runner's Blueprint calls the 680 its best overall cheap shoe; RunningGearLab names the newer 680v9 best overall under $100 — two published reviewers, one product generation apart, same verdict: Fresh Foam cushioning, a durable outsole and real width options make it the safest “can't go wrong” at the price. ASICS' GEL-Contend and Saucony's Cohesion are the other repeat names — the first softer, the second often near $60 and the answer when the budget is truly tight.
 
 But several reviewers add the same warning: check the discount rack before you check out. RunningGearLab's guide says it plainly — if a previous Brooks Ghost or Hoka Clifton in your size drops under $100, it may beat every entry-level shoe here, because the foam and durability are a class above; only the colours and the generation are old. Half of budget shoe shopping is the model; the other half is timing.
 

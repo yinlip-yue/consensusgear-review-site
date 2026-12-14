@@ -10,11 +10,11 @@ heroImage: "/images/trail-shoes.jpg"
 heroAlt: "Trail running shoes on a rocky mountain path with peaks behind"
 ---
 
-Trail shoe reviews confuse people because the same shoe can be brilliant on dry dirt and a skating rink in wet mud. The shoe is not the variable — the terrain is. We re-sorted the serious trail roundups by ground type — soft mud, hard rock, ultra distance, road-to-trail — and for each surface, the careful reviewers mostly agree.
+Trail shoe reviews confuse people because the same shoe can be brilliant on dry dirt and a skating rink in wet mud. The shoe is not the variable — the terrain is. We re-sorted the serious trail roundups by ground type — soft mud, hard rock, ultra distance, road-to-trail — and for each surface, the careful reviewers mostly reach similar picks.
 
 Terrain is the first principle of trail shoes: lug depth and rubber compound must match the ground you actually run.
 
-For soft ground and mud, read lugs and rubber. The Salomon Speedcross 6 is the default answer across lists: deep, widely spaced lugs that shed mud instead of clogging. Active Gear Den calls it the king of soft trail and CleverHiker names it best for mud — cross-list agreement like that is rare in trail shoes. The cost is agreed too: deep lugs feel harsh on hard ground and punish long road connectors.
+For soft ground and mud, read lugs and rubber. The Salomon Speedcross 6 is the default answer across lists: deep, widely spaced lugs that shed mud instead of clogging. Active Gear Den calls it the king of soft trail and CleverHiker names it best for mud — the same shoe appearing across lists like that is rare in trail shoes. The cost is noted too: deep lugs feel harsh on hard ground and punish long road connectors.
 
 Ultra distance is a different world. Hoka's Speedgoat line appears in nearly every serious roundup: Runner's Lab ranks the Speedgoat 7 first overall for its balance of Vibram grip and cushioning, and Switchback Travel calls it the most comfortable. Over a hundred kilometres your feet swell and tire; forgiveness in cushion and fit matters more than race snap — that is the real split between ultra shoes and short-trail shoes.
 

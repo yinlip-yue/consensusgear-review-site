@@ -11,7 +11,7 @@ scenario: "Best for long road rides"
 sourcesCount: 8
 ---
 
-A road cycling shoe is the foundation of every ride, and the eight published roundups in this synthesis agree on the trade-off at its centre: a stiff carbon sole transfers more of each pedal stroke into the bike, while a softer sole and a roomier fit are what keep feet comfortable on a long day. They disagree on the best overall shoe — three different winners from three different test teams — but they agree on the variables that decide it: stiffness, closure, cleat compatibility and fit. This article follows the evidence, grouped by scenario, from budget to premium.
+A road cycling shoe is the foundation of every ride, and the eight published roundups in this synthesis describe the trade-off at its centre: a stiff carbon sole transfers more of each pedal stroke into the bike, while a softer sole and a roomier fit are what keep feet comfortable on a long day. They disagree on the best overall shoe — three different winners from three different test teams — but they name the same variables that decide it: stiffness, closure, cleat compatibility and fit. This article follows the evidence, grouped by scenario, from budget to premium.
 
 ## Stiffness versus comfort: the central trade-off
 

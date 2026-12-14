@@ -11,7 +11,7 @@ heroImage: "/images/best-trekking-backpacks-multiday.jpg"
 heroAlt: "A lone hiker with a red backpack stands on a trail in the misty Dolomites"
 ---
 
-A multiday pack is the piece of gear that decides whether a four-day trip feels like a walk or a slog. The sources in this synthesis agree on the shape of the choice: 50 to 60 litres for two or three nights, 65 litres or more for longer trips or winter, and a suspension that carries the load on your hips rather than your shoulders. They disagree — usefully — on which pack wins. This article compares the multiday packs that published reviews cover most, grouped by the trip you will carry them on. It is a synthesis, not a hands-on test.
+A multiday pack is the piece of gear that decides whether a four-day trip feels like a walk or a slog. The sources in this synthesis describe the shape of the choice: 50 to 60 litres for two or three nights, 65 litres or more for longer trips or winter, and a suspension that carries the load on your hips rather than your shoulders. They disagree — usefully — on which pack wins. This article compares the multiday packs that published reviews cover most, grouped by the trip you will carry them on. It is a synthesis, not a hands-on test.
 
 ![A hiker with a backpack explores the mountains of Grand Teton National Park](/images/best-trekking-backpacks-multiday-2.jpg)
 

@@ -10,7 +10,7 @@ heroImage: "/images/backpack.jpg"
 heroAlt: "Ultralight backpacking pack ready for a long trail"
 ---
 
-Backpacking wisdom says buy the pack last, because its volume and suspension are dictated by everything else you carry. Reading Treeline Review, SectionHiker and BikeHikeSafari's lightweight pack roundups side by side, their sorting method agrees: tier by total load first, compare details within the tier. This piece follows that logic — the weight of your whole kit decides which shelf you shop.
+Backpacking wisdom says buy the pack last, because its volume and suspension are dictated by everything else you carry. Reading Treeline Review, SectionHiker and BikeHikeSafari's lightweight pack roundups side by side, their sorting method is the same: tier by total load first, compare details within the tier. This piece follows that logic — the weight of your whole kit decides which shelf you shop.
 
 The first principle of lightweight packs: the pack is chosen for your gear list, not for the product page.
 

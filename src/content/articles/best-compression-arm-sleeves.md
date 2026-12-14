@@ -11,7 +11,7 @@ heroImage: "/images/best-compression-arm-sleeves.jpg"
 heroAlt: "A man in a yellow tank top jogging down a sunny city street"
 ---
 
-An arm sleeve is a tube of stretch fabric from bicep to wrist that does three jobs at once: it blocks sun, adds a light layer of compression, and turns a short-sleeve shirt into a long-sleeve one without the extra heat of a full shirt. Eight published roundups cover the same small field, and they agree on the shape of the answer: UPF 50+ is the baseline rating, a silicone grip band is the only reliable fix for sleeves sliding down mid-run, and the best sleeve depends on whether your problem is sun, cold, compression or budget. This synthesis groups their picks by scenario.
+An arm sleeve is a tube of stretch fabric from bicep to wrist that does three jobs at once: it blocks sun, adds a light layer of compression, and turns a short-sleeve shirt into a long-sleeve one without the extra heat of a full shirt. Eight published roundups cover the same small field, and they describe the shape of the answer: UPF 50+ is the baseline rating, a silicone grip band is the only reliable fix for sleeves sliding down mid-run, and the best sleeve depends on whether your problem is sun, cold, compression or budget. This synthesis groups their picks by scenario.
 
 ![A runner jogging away down a forest trail in summer](/images/best-compression-arm-sleeves-2.jpg)
 

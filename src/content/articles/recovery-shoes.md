@@ -16,7 +16,7 @@ Recovery footwear inverts the running-shoe rules: racers return energy, recovery
 
 ![Recovery slides on a sandy beach](/images/recovery-shoes-2.jpg)
 
-For maximum softness, OOFOS. Runner's Picks names the OOriginal its best overall recovery sandal — OOfoam is claimed to absorb 37% more impact than standard EVA, a brand figure, but testers' first-step impressions agree unusually well — and RunningGearLab gives the OOahh its best soft-cushion slot. The costs are on the record too: an aggressive arch some feet love and some reject, and a narrowish fit.
+For maximum softness, OOFOS. Runner's Picks names the OOriginal its best overall recovery sandal — OOfoam is claimed to absorb 37% more impact than standard EVA, a brand figure, but testers' first-step impressions are unusually similar — and RunningGearLab gives the OOahh its best soft-cushion slot. The costs are on the record too: an aggressive arch some feet love and some reject, and a narrowish fit.
 
 For something steadier you can walk in, HOKA's Ora line. RunningGearLab rates the Ora Recovery Slide 3 its best overall: thick but structured cushioning, a rocker that rolls you along, and a broad last that swallows swollen feet. Recover Stack's verdict rhymes — better than OOFOS for actually going somewhere. The division of labour is clear: OOFOS is for the house; HOKA is for out the door.
 

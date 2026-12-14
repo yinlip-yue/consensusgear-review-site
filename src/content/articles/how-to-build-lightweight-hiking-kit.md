@@ -10,7 +10,7 @@ heroImage: "/images/how-to-build-lightweight-hiking-kit.jpg"
 heroAlt: "Hiker with a red backpack and trekking poles walking a rocky mountain trail under a blue sky"
 ---
 
-Most lightweight kits are not bought — they are rebuilt. The usual mistake is buying in the wrong order: a new pack first, then lighter versions of everything that does not fit in it, then another pack. Nine published guides agree on a different sequence, and on the numbers that define it: base weight under about 10 pounds for ultralight, the Big Three — shelter, sleep system and pack — first, and the pack itself last. This guide follows that sequence, with the weight targets and trade-offs each source actually states.
+Most lightweight kits are not bought — they are rebuilt. The usual mistake is buying in the wrong order: a new pack first, then lighter versions of everything that does not fit in it, then another pack. Nine published guides describe a different sequence, and on the numbers that define it: base weight under about 10 pounds for ultralight, the Big Three — shelter, sleep system and pack — first, and the pack itself last. This guide follows that sequence, with the weight targets and trade-offs each source actually states.
 
 ![Hiker with a bright green pack cover walking a lush green mountain trail](/images/how-to-build-lightweight-hiking-kit-4.jpg)
 

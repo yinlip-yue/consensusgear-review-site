@@ -10,7 +10,7 @@ heroImage: "/images/best-heart-rate-monitors-arm.jpg"
 heroAlt: "A smartwatch on a wrist showing fitness data during an outdoor workout, running shoes visible on grass"
 ---
 
-Chest straps are still the accuracy benchmark, but many runners and cyclists will not wear one. Arm-based optical monitors are the compromise every source in this synthesis discusses: a sensor on the forearm or upper arm, no strap around the chest, and — the sources agree — close to chest-strap accuracy on steady efforts, with a lag when intensity changes suddenly. This article compares the five arm monitors that published reviews cover most, using what those reviews actually report. It is a synthesis, not a hands-on test.
+Chest straps are still the accuracy benchmark, but many runners and cyclists will not wear one. Arm-based optical monitors are the compromise every source in this synthesis discusses: a sensor on the forearm or upper arm, no strap around the chest, and — as the sources report — close to chest-strap accuracy on steady efforts, with a lag when intensity changes suddenly. This article compares the five arm monitors that published reviews cover most, using what those reviews actually report. It is a synthesis, not a hands-on test.
 
 ![Two people in sportswear checking their fitness trackers outdoors against a brick wall](/images/best-heart-rate-monitors-arm-2.jpg)
 

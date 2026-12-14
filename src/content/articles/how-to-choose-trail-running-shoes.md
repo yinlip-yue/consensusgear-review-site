@@ -10,7 +10,7 @@ heroAlt: "A trail runner climbing a steep forest dirt path"
 sourcesCount: 8
 ---
 
-Eight published guides agree on the order of decisions, and it is not the order most shoppers use. Terrain comes first, because the ground you actually run on sets lug depth and rubber. Fit comes second, because a shoe that slides on a descent makes every other spec irrelevant. Only then do stack height, drop and lugs matter — and the sources agree those three are trade-offs, not quality rankings. The default the guides keep returning to is one versatile mid-stack shoe with 4–5 mm lugs for mixed trail; everything else is a specialist choice for a specific surface, distance or foot. This is a synthesis of published reviews, not a hands-on test, and no single score is given.
+Eight published guides describe the order of decisions, and it is not the order most shoppers use. Terrain comes first, because the ground you actually run on sets lug depth and rubber. Fit comes second, because a shoe that slides on a descent makes every other spec irrelevant. Only then do stack height, drop and lugs matter — and the sources describe those three as trade-offs, not quality rankings. The default the guides keep returning to is one versatile mid-stack shoe with 4–5 mm lugs for mixed trail; everything else is a specialist choice for a specific surface, distance or foot. This is a synthesis of published reviews, not a hands-on test, and no single score is given.
 
 ## Start with the terrain you actually run
 

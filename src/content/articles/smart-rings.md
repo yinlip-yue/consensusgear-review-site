@@ -10,7 +10,7 @@ heroImage: "/images/smart-ring.jpg"
 heroAlt: "Close-up of a black smart ring worn on a finger outdoors"
 ---
 
-A smart ring is a sports watch that gave up the screen and moved to your finger. The serious 2026 roundups agree the sensor hardware has largely converged — so the real choice is no longer accuracy. It is what the app does with the data, and whether you keep paying for it every month.
+A smart ring is a sports watch that gave up the screen and moved to your finger. The serious 2026 roundups say the sensor hardware has largely converged — so the real choice is no longer accuracy. It is what the app does with the data, and whether you keep paying for it every month.
 
 No screen, no strap, worn to bed without thinking about it — the ring's whole case rests on sleep and recovery.
 

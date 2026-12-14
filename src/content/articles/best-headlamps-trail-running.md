@@ -11,7 +11,7 @@ scenario: "Best for night trail running"
 sourcesCount: 8
 ---
 
-A headlamp's box number is the loudest figure and the least useful on its own: the headline lumens are usually a short boost, not a sustainable mode, and the burn time next to them is usually measured at the lowest setting. Eight published guides, covering the Petzl, Black Diamond, Nitecore and Fenix ranges, agree on what actually matters on a night trail — usable lumens at a brightness you can run with, a burn time that covers your route, a beam that reads the trail edge, and sealing that survives rain. This article groups the picks by scenario, from daily training runs to overnight ultras. It is a synthesis, not a hands-on test.
+A headlamp's box number is the loudest figure and the least useful on its own: the headline lumens are usually a short boost, not a sustainable mode, and the burn time next to them is usually measured at the lowest setting. Eight published guides, covering the Petzl, Black Diamond, Nitecore and Fenix ranges, describe what actually matters on a night trail — usable lumens at a brightness you can run with, a burn time that covers your route, a beam that reads the trail edge, and sealing that survives rain. This article groups the picks by scenario, from daily training runs to overnight ultras. It is a synthesis, not a hands-on test.
 
 ![Hiker with a lighted headlamp standing in snowy twilight](/images/best-headlamps-trail-running-2.jpg)
 
