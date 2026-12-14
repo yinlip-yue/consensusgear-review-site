@@ -26,6 +26,12 @@ export const TOPIC_GROUPS: Record<string, string[]> = {
   'cold-weather': ['best-cold-weather-running-gear', 'winter-shoes', 'best-running-gloves-winter', 'heated-gloves', 'best-heated-vests-outdoor'],
   'carry-on-runs': ['best-running-belts-waist-packs', 'hydration-vests', 'running-shorts'],
   'sun-and-eyes': ['best-sports-glasses-running-cycling', 'best-sports-sunscreen'],
+  // Running insoles are fitted to the running shoe, and the insole article
+  // sorts picks by shoe fit; group them with the road and trail running shoes.
+  'running-shoes-and-insoles': ['running-insoles', 'daily-trainer', 'marathon-shoes', 'budget-shoes', 'trail-shoes', 'winter-shoes'],
+  // Trekking-pole tents are pitched with trekking poles, and the lightweight
+  // kit guide counts trekking poles among the carried kit.
+  'trekking-poles-and-shelters': ['trekking-poles', 'best-3-season-tents-backpacking', 'how-to-build-lightweight-hiking-kit'],
   vests: ['weighted-vests', 'best-heated-vests-outdoor'],
 };
 
