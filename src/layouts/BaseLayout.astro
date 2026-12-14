@@ -93,7 +93,6 @@ const pageKey = (() => {
       <p>
         Contact: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
         &nbsp;·&nbsp; <a href="/contact/">Contact page</a>
-        &nbsp;·&nbsp; <a href="/authors/">Research Desk</a>
         &nbsp;·&nbsp; <a href="/method/#corrections">Corrections log</a>
       </p>
       <p>© 2026 {SITE.name}. Sources are credited with links in each article.</p>
@@ -138,6 +137,25 @@ const pageKey = (() => {
             toggle.setAttribute('aria-expanded', 'false');
             toggle.focus();
           }
+        });
+      })();
+    </script>
+    <script>
+      // Show each publication date in the reader's own timezone.
+      // Stored times are China Standard Time. A reader west of China can
+      // otherwise see the next calendar day while it is still the previous day locally.
+      (function () {
+        document.querySelectorAll('time[data-local-date]').forEach(function (el) {
+          var iso = el.getAttribute('datetime');
+          if (!iso) return;
+          var d = new Date(iso);
+          if (isNaN(d.getTime())) return;
+          var long = el.textContent && el.textContent.indexOf(',') > -1 && /[A-Za-z]{4,}/.test(el.textContent);
+          el.textContent = d.toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: long ? 'long' : 'short',
+            day: 'numeric'
+          });
         });
       })();
     </script>

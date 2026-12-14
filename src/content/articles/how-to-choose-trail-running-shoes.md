@@ -1,7 +1,7 @@
 ---
 title: "How to Choose Trail Running Shoes"
 description: "Start from the surface you actually run: it sets lug depth and rubber. Fit comes second; stack, drop and lugs are trade-offs, not quality rankings."
-category: "sport"
+category: "outdoor"
 type: "buying-guide"
 author: "Emily Carter"
 date: 2026-12-13T09:30

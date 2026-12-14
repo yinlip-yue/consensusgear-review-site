@@ -16,10 +16,10 @@ interface Props {
 const { slug, title, description, category, type, author, date, sourcesCount, ownBrand = false, heroImage, heroAlt } = Astro.props;
 const catLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
 const typeLabel = ARTICLE_TYPES.find((t) => t.slug === type)?.label ?? type;
-const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
-const timeLabel = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
-// 2026-12-11 09:30 was a same-day batch. Do not show a shared clock time.
-const batchDay = date.getFullYear() === 2026 && date.getMonth() === 11 && date.getDate() === 11 && date.getHours() === 9 && date.getMinutes() === 30;
+// Frontmatter times are China Standard Time, written without an offset.
+const pad = (n: number) => String(n).padStart(2, '0');
+const iso = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T${pad(date.getHours())}:${pad(date.getMinutes())}:00+08:00`;
+const dateLabel = new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'Asia/Shanghai' });
 ---
 <article class="card" data-category={category}>
   {heroImage && (
@@ -31,7 +31,7 @@ const batchDay = date.getFullYear() === 2026 && date.getMonth() === 11 && date.g
   <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
   <p>{description}</p>
   <div class="meta">
-    By <a href="/authors/">ConsensusGear Research Desk</a> · {dateLabel}{batchDay ? '' : ` · ${timeLabel}`}
+    <time datetime={iso} data-local-date>{dateLabel}</time>
   </div>
   <div>
     {ownBrand && <span class="badge">Own / related product</span>}
