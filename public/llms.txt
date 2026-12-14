@@ -5,16 +5,16 @@
 ## About
 
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
-- Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses reference at least 8 publishers; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
+- Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
 - Articles: 69 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
 
-- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (17 articles)
-- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (33 articles)
-- Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones. (18 articles)
+- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (18 articles)
+- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories, sports sunscreen, electrolyte drinks, ice baths, cycling helmets and cycling shoes. (31 articles)
+- Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, heated vests and running safety lights. (19 articles)
 - Complaint List: Recurring gear complaints, how current products address them, and where users still struggle. (1 articles)
 
 ## Articles
@@ -22,6 +22,7 @@
 ### Outdoor
 
 - [How to Choose Hiking Boots](/articles/how-to-choose-hiking-boots/): Name the terrain and load before the boot. Then choose leather or synthetic and waterproofing; fit and break-in come last, and the guides disagree there.
+- [How to Choose Trail Running Shoes](/articles/how-to-choose-trail-running-shoes/): Start from the surface you actually run: it sets lug depth and rubber. Fit comes second; stack, drop and lugs are trade-offs, not quality rankings.
 - [Best Headlamps for Trail Running](/articles/best-headlamps-trail-running/): Ignore the headline lumens: usually a short boost, not a running mode. Judge usable brightness, burn time at that mode, and sealing that survives rain.
 - [Best Trail Running Gaiters](/articles/best-trail-running-gaiters/): Attachment matters more than fabric. Low gaiters suit sand and dry dust, mid-height ones cover scree, brush and mud, and Altra's fits Altra shoes.
 - [Best Multiday Trekking Backpacks](/articles/best-trekking-backpacks-multiday/): Size and load come before brand: 50 to 60 litres for two or three nights, more for longer or winter trips. Check the load rating, then the suspension.
@@ -41,7 +42,6 @@
 
 ### Sport
 
-- [How to Choose Trail Running Shoes](/articles/how-to-choose-trail-running-shoes/): Start from the surface you actually run: it sets lug depth and rubber. Fit comes second; stack, drop and lugs are trade-offs, not quality rankings.
 - [Best Vibrating Foam Rollers](/articles/best-foam-rollers-vibration/): Vibrating rollers cost several times a plain one, and the extra benefit is uncertain. Pick by speeds, battery, diameter and firmness for how you roll.
 - [Blister Prevention and Care: What Actually Works](/articles/best-blister-care-kits/): Treat the hot spot as the moment that matters: stop and tape it before a blister forms. Once one does, a hydrocolloid cover and an intact roof heal it.
 - [Best Calf Sleeves for Running](/articles/best-calf-sleeves-running/): Narrow by preferred squeeze, weather and size, then compare labelled pressure, wear feedback, and single-sleeve versus pair price.
@@ -57,7 +57,6 @@
 - [Best Resistance Bands for Runners' Strength Work](/articles/best-resistance-bands-strength/): Start with the moves: mini loops for hips and glutes, long loops for pull-ups, tubes for rows. Pound ratings are each maker's own and not comparable.
 - [Best Running Belts and Waist Packs](/articles/best-running-belts-waist-packs/): Bounce is the first test, and correct sizing sets it more than the brand. Then match capacity to the run, from phone-only jogs to long runs without a vest.
 - [Best Winter Running Gloves](/articles/best-running-gloves-winter/): Mittens or gloves first: mittens keep fingers warmer because they share heat. Windproofing beats insulation on most runs; convertibles keep dexterity.
-- [Best Sports Glasses for Running and Cycling](/articles/best-sports-glasses-running-cycling/): Fit comes before optics: glasses that slip when you sweat, fog on a climb or bounce fail whatever the lens. Then match the lens to your light.
 - [Best Sunscreen for Outdoor Athletes](/articles/best-sports-sunscreen/): Confirm SPF 30+ and broad spectrum first, then read the labelled water-resistance time and the label's reapplication directions. Sticks suit the face.
 - [How to Choose Compression Tights: Graduated Compression, Fit, and When They Help](/articles/how-to-choose-compression-tights/): Split tights by graduated compression in mmHg first, then measure in the morning: size is the compression. One that slips or chafes won't help.
 - [Kinesiology Tape Explained: What It Is, What the Evidence Says, and How to Choose It](/articles/kinesiology-muscle-tape-explainer/): What kinesiology tape is, what the evidence actually shows, and how to choose it — from a 2026 BMJ evidence overview and recent meta-analyses.
@@ -85,7 +84,8 @@
 - [Best Sleep Trackers for Recovery, Compared](/articles/best-sleep-trackers-recovery/): Wearables track total sleep time well but sleep stages much less well. Rings, watches, bands and mats then split on data, comfort and subscriptions.
 - [Best Smart Scales for Tracking Body Composition, Compared](/articles/best-smart-scales-body-composition/): Weight accuracy is solved; body fat is not, with scales off from DEXA by 3% to 12%. Read body-fat numbers as a trend over weeks, not a lab result.
 - [Best Sports Bands for Recovery Tracking, Compared](/articles/best-sports-bands-recovery-tracking/): WHOOP, Oura and Garmin promise the same recovery number from secret formulas. They split on overnight HRV evidence, coaching, and renting versus owning.
-- [COROS Vertix 4: A Brilliant Expedition Watch With a Price Problem](/articles/coros-vertix-4/): COROS's best Vertix ever packs a 3,500-nit AMOLED display, free satellite maps and 48-hour GPS — but at $799 it faces a $749 Garmin and a $599 Suunto.
+- [Best Sports Glasses for Running and Cycling](/articles/best-sports-glasses-running-cycling/): Fit comes before optics: glasses that slip when you sweat, fog on a climb or bounce fail whatever the lens. Then match the lens to your light.
+- [COROS Vertix 4: What Reviewers Say About the Expedition Watch and Its $799 Price](/articles/coros-vertix-4/): COROS's best Vertix ever packs a 3,500-nit AMOLED display, free satellite maps and 48-hour GPS — but at $799 it faces a $749 Garmin and a $599 Suunto.
 - [Best GPS Bike Computers: Garmin Edge vs Wahoo vs Hammerhead](/articles/bike-computers/): A bike computer is really an ecosystem purchase: Garmin sells depth, Wahoo sells calm, Hammerhead sells the screen — and COROS owns battery life.
 - [Best Budget GPS Watches Under $300](/articles/budget-gps-watches/): Under $300, the watch market flipped: COROS packs dual-band GPS and huge battery into the low $200s, Suunto is back, and Garmin defends its ecosystem.
 - [Garmin vs COROS vs Polar: Which Training Watch Should You Buy?](/articles/garmin-coros-polar/): Garmin or COROS — with Polar perpetually underestimated. The flagships no longer split on GPS or heart rate, but on what happens after you press stop.

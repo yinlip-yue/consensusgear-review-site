@@ -38,7 +38,7 @@ Practical closing notes the roundups share: batteries are proprietary, so a spar
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 17, 2026.
 
 Sources consulted:
 

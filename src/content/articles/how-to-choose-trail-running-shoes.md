@@ -54,7 +54,7 @@ Four disagreements are worth stating plainly. First, the band boundaries: Gavler
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 13, 2026.
 
 
 Sources consulted:

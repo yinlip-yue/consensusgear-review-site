@@ -40,7 +40,7 @@ By scenario: road running and racing — the OpenRun Pro 2 by default, the OpenR
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 22, 2026.
 
 Sources consulted:
 

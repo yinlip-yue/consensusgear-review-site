@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import { CATEGORIES, ARTICLE_TYPES } from '../../config';
+import { pickRelated, internalLinks } from '../../lib/related';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -31,17 +32,17 @@ const medicalSlugs = new Set([
   'best-compression-arm-sleeves',
   'best-recovery-boots-compression',
 ]);
+// "Data as of" = the date this synthesis was prepared, taken from the
+// article's own frontmatter date (see the Method page).
+const dataAsOfLabel = pubLabel;
 const showMedicalNote = medicalSlugs.has(article.slug);
-// Related syntheses (internal linking for readers + SEO): same category
-// first (newest first), then fill from other categories, always 3.
+// Related syntheses: articles that share a topic or product type, or that
+// are joined by an explicit internal link (see src/lib/related.ts).
 const allArticles = await getCollection('articles');
-const sameCat = allArticles
-  .filter((a) => a.slug !== article.slug && a.data.category === article.data.category)
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const others = allArticles
-  .filter((a) => a.slug !== article.slug && a.data.category !== article.data.category)
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const related = [...sameCat, ...others].slice(0, 3);
+const related = pickRelated(
+  article.slug,
+  allArticles.map((a) => ({ slug: a.slug, title: a.data.title, date: a.data.date, links: internalLinks(a.body ?? '') })),
+);
 ---
 <BaseLayout
   title={article.data.title}
@@ -52,7 +53,7 @@ const related = [...sameCat, ...others].slice(0, 3);
   image={article.data.heroImage}
 >
   <div data-pagefind-body data-pagefind-meta={`category:${catLabel}`}>
-  <div class="eyebrow">{catLabel} · {typeLabel}</div>
+  <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
   <h1>{article.data.title}</h1>
   <p hidden>{article.data.description}</p>
   <p class="meta">
@@ -70,18 +71,20 @@ const related = [...sameCat, ...others].slice(0, 3);
       This article is a synthesis of publicly available sources and is not medical advice. If you have an injury or a health concern, consult a qualified professional.
     </p>
   )}
-  <Disclosure sourcesCount={article.data.sourcesCount} />
+  <Disclosure sourcesCount={article.data.sourcesCount} dataAsOf={dataAsOfLabel} />
   <div class="article-body">
     <Content />
   </div>
   </div>
-  <section class="related" aria-label="Related syntheses">
-    <h2>Related syntheses</h2>
-    <ul>
-      {related.map((r) => (
-        <li><a href={`/articles/${r.slug}/`}>{r.data.title}</a></li>
-      ))}
-    </ul>
-  </section>
+  {related.length > 0 && (
+    <section class="related" aria-label="Related syntheses">
+      <h2>Related syntheses</h2>
+      <ul>
+        {related.map((r) => (
+          <li><a href={`/articles/${r.slug}/`}>{r.title}</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
   <p><a href="/">← Back to all syntheses</a> · <a href="/method/">Our method</a></p>
 </BaseLayout>

@@ -48,7 +48,7 @@ One premise every reviewer shares to close: socks cannot rescue a bad fit. If yo
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 9, 2026.
 
 Sources consulted:
 

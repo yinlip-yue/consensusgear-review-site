@@ -36,7 +36,7 @@ By scenario: day hikes and light loads — Moab Speed 2. Sensitive soles wanting
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 9, 2026.
 
 Sources consulted:
 

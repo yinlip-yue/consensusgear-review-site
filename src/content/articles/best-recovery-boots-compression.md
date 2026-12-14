@@ -49,18 +49,18 @@ The sequence the sources converge on is: decide hose or hose-free first, because
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Hyperice Normatec 3 Legs | Home recovery, the benchmark | Five overlapping zones per leg, 7 pressure levels, ZoneBoost and app control; the longest-running name in the category and the system most guides measure the rest against. (CoolInflatables; LifespanVault; The Gym Nautilus) | Multiple published reviews |
-| Hyperice Normatec Elite | Hose-free premium | Seven levels from 40 to 110 mmHg across 5 overlapping zones, up to 4 hours of battery, pumps built into each boot; about $949 to $1,099. (LifespanVault; GymAttitude; The Gym Nautilus) | Multiple published reviews |
-| Therabody JetBoots Prime | Wireless value | Four overlapping chambers, 4 pressure levels, battery controls on the boot, about $439 to $550; the wireless pick for most people. (CoolInflatables; AquamarinePower; BankrollZen) | Multiple published reviews |
-| Therabody JetBoots PRO Plus | Multi-treatment premium | Compression plus vibration and infrared LED, 20 to 100 mmHg, 8 routines, about $899 to $1,150. (CoolInflatables; BankrollZen; GymAttitude) | Multiple published reviews |
-| Hyperice Normatec Go | Travel | Five zones per leg, 20 to 80 mmHg, built-in rechargeable battery, about 0.7 pounds per boot; the portable Normatec. (BodyScienceReview) | One published review (BodyScienceReview) |
-| FIT KING (corded FT-082A / cordless FT-130A) | Budget home use | Corded at about $320 with 3 modes and 8 levels, or cordless with 50 to 150 mmHg and 11 levels; the budget pick across several guides. (LifespanVault; CoolInflatables) | Multiple published reviews |
-| Air Relax Plus | Budget corded | Four zones per leg, 20 to 80 mmHg, manual control, plug-in; the most credible budget system in the guides. (BodyScienceReview; BankrollZen) | Multiple published reviews |
-| Rapid Reboot REGEN | Maximum pressure control | 0 to 200 mmHg set chamber by chamber, about $945; the most control in the roundups. (The Gym Nautilus) | One published review (The Gym Nautilus) |
-| Echelon Professional-Grade Compression Boots | Widest published pressure range | 80 to 260 mmHg range, 10 to 90 minute timer, about $599.99, with a 5200 mAh battery in an 8.8-pound backpack kit. (LifespanVault) | One published review (LifespanVault) |
-| Reathlete Air-C + Heat | Budget with heat | Covers feet, calves and thighs with heat for the least money, about $89.99; the budget-with-heat pick. (CoolInflatables) | One published review (CoolInflatables) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Five overlapping zones per leg, 7 pressure levels, ZoneBoost and app control; the longest-running name in the category and the system most guides measure the rest against. | Hyperice Normatec 3 Legs — Home recovery, the benchmark | CoolInflatables; LifespanVault; The Gym Nautilus | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Seven levels from 40 to 110 mmHg across 5 overlapping zones, up to 4 hours of battery, pumps built into each boot; about $949 to $1,099. | Hyperice Normatec Elite — Hose-free premium | LifespanVault; GymAttitude; The Gym Nautilus | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Four overlapping chambers, 4 pressure levels, battery controls on the boot, about $439 to $550; the wireless pick for most people. | Therabody JetBoots Prime — Wireless value | CoolInflatables; AquamarinePower; BankrollZen | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Compression plus vibration and infrared LED, 20 to 100 mmHg, 8 routines, about $899 to $1,150. | Therabody JetBoots PRO Plus — Multi-treatment premium | CoolInflatables; BankrollZen; GymAttitude | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Five zones per leg, 20 to 80 mmHg, built-in rechargeable battery, about 0.7 pounds per boot; the portable Normatec. | Hyperice Normatec Go — Travel | BodyScienceReview | One published review (BodyScienceReview). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Corded at about $320 with 3 modes and 8 levels, or cordless with 50 to 150 mmHg and 11 levels; the budget pick across several guides. | FIT KING (corded FT-082A / cordless FT-130A) — Budget home use | LifespanVault; CoolInflatables | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Four zones per leg, 20 to 80 mmHg, manual control, plug-in; the most credible budget system in the guides. | Air Relax Plus — Budget corded | BodyScienceReview; BankrollZen | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 0 to 200 mmHg set chamber by chamber, about $945; the most control in the roundups. | Rapid Reboot REGEN — Maximum pressure control | The Gym Nautilus | One published review (The Gym Nautilus). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 80 to 260 mmHg range, 10 to 90 minute timer, about $599.99, with a 5200 mAh battery in an 8.8-pound backpack kit. | Echelon Professional-Grade Compression Boots — Widest published pressure range | LifespanVault | One published review (LifespanVault). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Covers feet, calves and thighs with heat for the least money, about $89.99; the budget-with-heat pick. | Reathlete Air-C + Heat — Budget with heat | CoolInflatables | One published review (CoolInflatables). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

@@ -75,7 +75,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

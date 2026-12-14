@@ -40,7 +40,7 @@ By scenario: long runs with phone and fuel — Janji or a belt-style short. Ever
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 16, 2026.
 
 Sources consulted:
 

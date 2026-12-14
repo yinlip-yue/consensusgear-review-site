@@ -16,9 +16,9 @@ const CAT_DESC = {
   outdoor:
     'Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles.',
   sport:
-    'Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories.',
+    'Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories, sports sunscreen, electrolyte drinks, ice baths, cycling helmets and cycling shoes.',
   tech:
-    'Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones.',
+    'Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, heated vests and running safety lights.',
   'complaint-list':
     'Recurring gear complaints, how current products address them, and where users still struggle.',
 };

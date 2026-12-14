@@ -39,16 +39,16 @@ Three disagreements are worth stating plainly. First, the best overall: Cyclingn
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Specialized S-Works Torch (3rd generation) | Best overall | Cyclingnews' top pick and Cycling Archives' best overall at 225 g and roughly $350, with two BOA Li2 dials and a FACT 12.0 carbon sole; Cycling Weekly also names it its best overall. (Cyclingnews; Cycling Archives; Cycling Weekly) | Multiple published reviews |
-| Shimano S-Phyre RC903 | Best for racing | Shimano's flagship at 242 g and roughly $450, with dual BOA Li2 dials and a carbon sole; ROUVY names it the best overall road shoe and BikeRadar its best performance pick. (Cycling Archives; ROUVY; BikeRadar) | Multiple published reviews |
-| Van Rysel RCR | Best value | BikeRadar's best cycling shoes overall: half the price of some premium shoes with a rigid carbon sole, comfortable uppers and premium rotary dials, though a little narrow for wider feet. (BikeRadar) | One published review (BikeRadar) |
-| Lake CX403 | Best for wide feet | Cycling Archives' best shoe for wide feet at 265 g and roughly $450, with dual BOA Li3 dials and a full unidirectional carbon sole; ROUVY names the Lake CX242 its best wide-foot pick. (Cycling Archives; ROUVY) | Multiple published reviews |
-| Fizik Vento Powerstrap R5 | Best budget | Cycling Archives' best shoe under $200 at 260 g and roughly $180, with three powerstraps instead of dials; Garage Gym Reviews and Cyclingnews both name it the best budget pick. (Cycling Archives; Garage Gym Reviews; Cyclingnews) | Multiple published reviews |
-| Giro Cadet | Best budget road shoe, first pair | CyclistStyle's best budget road shoe at roughly $115, with a BOA L6 closure and a carbon composite outsole; GravelPursuit names it the best overall road shoe. (CyclistStyle; Gravel Pursuit) | Multiple published reviews |
-| Shimano RC502 / RC703 | Best overall value, mid-range | CyclistStyle's best overall road shoe at roughly $170 with a BOA L6 closure and carbon-reinforced nylon sole; ROUVY names the RC703 its best value shoe. (CyclistStyle; ROUVY) | Multiple published reviews |
-| Sidi Shot 3 | Best performance | ROUVY's best performance road shoe, with a full carbon sole for maximum power transfer and a dual-dial closure for independent adjustment across the foot. (ROUVY) | One published review (ROUVY) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Cyclingnews' top pick and Cycling Archives' best overall at 225 g and roughly $350, with two BOA Li2 dials and a FACT 12.0 carbon sole; Cycling Weekly also names it its best overall. | Specialized S-Works Torch (3rd generation) — Best overall | Cyclingnews; Cycling Archives; Cycling Weekly | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Shimano's flagship at 242 g and roughly $450, with dual BOA Li2 dials and a carbon sole; ROUVY names it the best overall road shoe and BikeRadar its best performance pick. | Shimano S-Phyre RC903 — Best for racing | Cycling Archives; ROUVY; BikeRadar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| BikeRadar's best cycling shoes overall: half the price of some premium shoes with a rigid carbon sole, comfortable uppers and premium rotary dials, though a little narrow for wider feet. | Van Rysel RCR — Best value | BikeRadar | One published review (BikeRadar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | BikeRadar's best cycling shoes overall: half the price of some premium shoes with a rigid carbon sole, comfortable uppers and premium rotary dials, though a little narrow for wider feet. |
+| Cycling Archives' best shoe for wide feet at 265 g and roughly $450, with dual BOA Li3 dials and a full unidirectional carbon sole; ROUVY names the Lake CX242 its best wide-foot pick. | Lake CX403 — Best for wide feet | Cycling Archives; ROUVY | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Cycling Archives' best shoe under $200 at 260 g and roughly $180, with three powerstraps instead of dials; Garage Gym Reviews and Cyclingnews both name it the best budget pick. | Fizik Vento Powerstrap R5 — Best budget | Cycling Archives; Garage Gym Reviews; Cyclingnews | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| CyclistStyle's best budget road shoe at roughly $115, with a BOA L6 closure and a carbon composite outsole; GravelPursuit names it the best overall road shoe. | Giro Cadet — Best budget road shoe, first pair | CyclistStyle; Gravel Pursuit | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| CyclistStyle's best overall road shoe at roughly $170 with a BOA L6 closure and carbon-reinforced nylon sole; ROUVY names the RC703 its best value shoe. | Shimano RC502 / RC703 — Best overall value, mid-range | CyclistStyle; ROUVY | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| ROUVY's best performance road shoe, with a full carbon sole for maximum power transfer and a dual-dial closure for independent adjustment across the foot. | Sidi Shot 3 — Best performance | ROUVY | One published review (ROUVY). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -56,7 +56,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

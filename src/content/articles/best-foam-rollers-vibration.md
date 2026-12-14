@@ -41,14 +41,14 @@ Three disagreements are worth stating plainly. First, the top pick: FitGearHQ an
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Therabody WaveRoller | Best for daily rolling and fine control | Five vibration settings, about 12 by 5 inches, listed 180-minute battery and app-guided routines; FitGearHQ ranks it first and Ezvid Wiki notes two gear outlets put it at the top, while Adam Kemp Fitness found it best on smaller muscles. (FitGearHQ; Ezvid Wiki; Adam Kemp Fitness) | Multiple published reviews |
-| Hyperice Vyper 3 | Best for back work and larger lifters | Contoured hard shell that keeps pressure off the spine, 34-watt motor, three speeds, 13 by 5.4 inches and about two hours per charge; the vibration pick in MoveWell and the back-work pick in FitnessProsPlus. (MoveWell; FitnessProsPlus; Upbeat Run) | Multiple published reviews |
-| TriggerPoint GRID Vibe Plus | Best for targeted calf and forearm pressure | Narrow 12 by about 3.5-inch body concentrates pressure, four vibration frequencies, up to two hours, no app; MoveWell's vibration-for-less pick. (MoveWell; FitnessProsPlus) | Multiple published reviews |
-| FITINDEX Vibrating Foam Roller | Best budget five-speed | Five speeds in a compact 11.4-inch body with cable charging and firm wavy ridges; Ezvid Wiki calls it a lower-cost route to a buzzing massage, with little published beyond the maker's claims. (Ezvid Wiki; SportsEquipReview) | Multiple published reviews |
-| Lifepro Surger | Best for timed sessions at home | Four speeds with a built-in 60, 90 or 120-second timer and at least two hours per charge, but the heaviest here at a listed 3.9 pounds. (SportsEquipReview) | One published review (SportsEquipReview) |
-| Vulken Vibrating Foam Roller 17 Inch | Best for extra length | A 17-inch body at a listed 2.1 pounds with four speeds and a 10-minute auto timer; battery runtime could not be confirmed by SportsEquipReview. (SportsEquipReview; FitGearHQ) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Five vibration settings, about 12 by 5 inches, listed 180-minute battery and app-guided routines; FitGearHQ ranks it first and Ezvid Wiki notes two gear outlets put it at the top, while Adam Kemp Fitness found it best on smaller muscles. | Therabody WaveRoller — Best for daily rolling and fine control | FitGearHQ; Ezvid Wiki; Adam Kemp Fitness | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Contoured hard shell that keeps pressure off the spine, 34-watt motor, three speeds, 13 by 5.4 inches and about two hours per charge; the vibration pick in MoveWell and the back-work pick in FitnessProsPlus. | Hyperice Vyper 3 — Best for back work and larger lifters | MoveWell; FitnessProsPlus; Upbeat Run | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Narrow 12 by about 3.5-inch body concentrates pressure, four vibration frequencies, up to two hours, no app; MoveWell's vibration-for-less pick. | TriggerPoint GRID Vibe Plus — Best for targeted calf and forearm pressure | MoveWell; FitnessProsPlus | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Five speeds in a compact 11.4-inch body with cable charging and firm wavy ridges; Ezvid Wiki calls it a lower-cost route to a buzzing massage, with little published beyond the maker's claims. | FITINDEX Vibrating Foam Roller — Best budget five-speed | Ezvid Wiki; SportsEquipReview | Multiple published reviews. Includes figures the article attributes to the maker or brand. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Four speeds with a built-in 60, 90 or 120-second timer and at least two hours per charge, but the heaviest here at a listed 3.9 pounds. | Lifepro Surger — Best for timed sessions at home | SportsEquipReview | One published review (SportsEquipReview). Whether these are independent tests, brand specifications or restatements is not stated in this row. | Four speeds with a built-in 60, 90 or 120-second timer and at least two hours per charge, but the heaviest here at a listed 3.9 pounds. |
+| A 17-inch body at a listed 2.1 pounds with four speeds and a 10-minute auto timer; battery runtime could not be confirmed by SportsEquipReview. | Vulken Vibrating Foam Roller 17 Inch — Best for extra length | SportsEquipReview; FitGearHQ | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | A 17-inch body at a listed 2.1 pounds with four speeds and a 10-minute auto timer; battery runtime could not be confirmed by SportsEquipReview. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -56,7 +56,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 12, 2026.
 
 
 Sources consulted:

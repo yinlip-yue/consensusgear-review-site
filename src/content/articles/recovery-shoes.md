@@ -40,7 +40,7 @@ By scenario: at home and straight after the race — OOFOS. Walking out and abou
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 15, 2026.
 
 Sources consulted:
 

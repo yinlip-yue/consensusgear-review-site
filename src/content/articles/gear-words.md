@@ -48,7 +48,7 @@ To close the five: mmHg is a tier plus a profile, BOA is a closure not a perform
 
 ## Method & Sources
 
-Synthesis of 11 published reviews. Not hands-on tested. Data as of Sep 2026.
+Synthesis of 11 published reviews. Not hands-on tested. Data as of September 3, 2026.
 
 Sources consulted:
 

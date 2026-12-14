@@ -36,7 +36,7 @@ And a note on that rule: GymScored is candid that the familiar five-to-ten-perce
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 4, 2026.
 
 Sources consulted:
 

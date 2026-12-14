@@ -48,16 +48,16 @@ The sequence the sources converge on is: decide the job first (running, recovery
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| 2XU Light Speed Kinesis Hi-Rise Compression Tights | Running, firm graduated compression | Firm graduated compression at 23 to 25 mmHg with taping-style support mapped to the knee; 2XU says they feel firmer than its standard tights. (InstaTuck) | One published review (InstaTuck) |
-| CEP Run Compression Tight | Running, medical-grade graduation | Medical-grade 20 to 30 mmHg ankle graduation for serious circulatory support. (TheTestedHub) | One published review (TheTestedHub) |
-| 2XU Refresh Recovery Tights | Post-run recovery | Extra-firm 25 to 28 mmHg ankle compression in a full-length recovery fit, with recycled PWX fabric and flatlock seams. (GoGrounded) | One published review (GoGrounded) |
-| Craft Pro Hypervent Tight | Running and cycling, heat management | 20 mmHg graduated compression with targeted mesh ventilation for high-aerobic effort. (TheTestedHub) | One published review (TheTestedHub) |
-| Nike Pro Dri-FIT Tight | Gym and HIIT | Versatile 18 mmHg compression with moisture-wicking fabric for dynamic workouts. (TheTestedHub) | One published review (TheTestedHub) |
-| Lululemon Wunder Train Tight | Studio and gym versatility | Comfortable 18 mmHg compression across quad and hamstring panels, with a high-rise waistband that resists rolling down. (TheTestedHub) | One published review (TheTestedHub) |
-| CW-X Stabilyx 3.0 Joint Support Compression Tight | Walking, yoga and gym with joint support | Joint-support design with taping-style panels; the sources list it for knee and IT band support rather than racing. (InstaTuck; GoGrounded) | Multiple published reviews |
-| Under Armour HeatGear Armour Leggings | Mid-impact training | Snug, medium-support fit for mid-impact cardio and strength work; reviewers note the fit runs small, so sizing deserves attention. (GoGrounded) | One published review (GoGrounded) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Firm graduated compression at 23 to 25 mmHg with taping-style support mapped to the knee; 2XU says they feel firmer than its standard tights. | 2XU Light Speed Kinesis Hi-Rise Compression Tights — Running, firm graduated compression | InstaTuck | One published review (InstaTuck). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Medical-grade 20 to 30 mmHg ankle graduation for serious circulatory support. | CEP Run Compression Tight — Running, medical-grade graduation | TheTestedHub | One published review (TheTestedHub). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Extra-firm 25 to 28 mmHg ankle compression in a full-length recovery fit, with recycled PWX fabric and flatlock seams. | 2XU Refresh Recovery Tights — Post-run recovery | GoGrounded | One published review (GoGrounded). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 20 mmHg graduated compression with targeted mesh ventilation for high-aerobic effort. | Craft Pro Hypervent Tight — Running and cycling, heat management | TheTestedHub | One published review (TheTestedHub). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Versatile 18 mmHg compression with moisture-wicking fabric for dynamic workouts. | Nike Pro Dri-FIT Tight — Gym and HIIT | TheTestedHub | One published review (TheTestedHub). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Comfortable 18 mmHg compression across quad and hamstring panels, with a high-rise waistband that resists rolling down. | Lululemon Wunder Train Tight — Studio and gym versatility | TheTestedHub | One published review (TheTestedHub). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Joint-support design with taping-style panels; the sources list it for knee and IT band support rather than racing. | CW-X Stabilyx 3.0 Joint Support Compression Tight — Walking, yoga and gym with joint support | InstaTuck; GoGrounded | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Snug, medium-support fit for mid-impact cardio and strength work; reviewers note the fit runs small, so sizing deserves attention. | Under Armour HeatGear Armour Leggings — Mid-impact training | GoGrounded | One published review (GoGrounded). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -65,7 +65,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

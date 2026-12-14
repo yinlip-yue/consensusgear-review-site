@@ -1,5 +1,5 @@
 ---
-title: "COROS Vertix 4: A Brilliant Expedition Watch With a Price Problem"
+title: "COROS Vertix 4: What Reviewers Say About the Expedition Watch and Its $799 Price"
 description: "COROS's best Vertix ever packs a 3,500-nit AMOLED display, free satellite maps and 48-hour GPS — but at $799 it faces a $749 Garmin and a $599 Suunto."
 category: "tech"
 type: "new-product-intro"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 7 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 7 published reviews. Not hands-on tested. Data as of December 10, 2026.
 
 Two of the seven are COROS's official product page and launch announcement; the other five are independent sources (1 in-depth review, 4 launch coverage / early reviews). Manufacturer claims are labelled as such in the text; prices are as stated by the sources at the time of writing and vary by region and season.
 

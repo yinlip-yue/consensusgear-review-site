@@ -48,7 +48,7 @@ By scenario: a first roller — medium-density textured, or a soft long one; bui
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 29, 2026.
 
 Sources consulted:
 

@@ -52,7 +52,7 @@ The eight outlets' disagreement is, in the end, a gift. It tells you the top tie
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 19, 2026.
 
 Sources consulted:
 

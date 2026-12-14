@@ -1,12 +1,13 @@
 ---
-import { SITE } from '../config';
 interface Props {
   sourcesCount: number;
+  // Full date the synthesis was prepared (the article's frontmatter date).
+  dataAsOf: string;
 }
-const { sourcesCount } = Astro.props;
+const { sourcesCount, dataAsOf } = Astro.props;
 ---
 <div class="disclosure" role="note">
-  <strong>Synthesis of {sourcesCount} published reviews · Not hands-on tested · Data as of {SITE.dataAsOf}</strong>
+  <strong>Synthesis of {sourcesCount} published reviews · Not hands-on tested · Data as of {dataAsOf}</strong>
   <br />
   This article summarises and compares what other published reviews already
   said. It is not a hands-on test, and it does not invent a total score.

@@ -50,7 +50,7 @@ Three disagreements are worth stating plainly. First, ankle support: REI, Switch
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 14, 2026.
 
 
 Sources consulted:

@@ -38,7 +38,7 @@ By scenario: accuracy-first and ecosystem-neutral — Polar H10. Garmin owner wa
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 19, 2026.
 
 Sources consulted:
 

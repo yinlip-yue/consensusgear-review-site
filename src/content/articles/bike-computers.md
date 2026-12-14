@@ -42,7 +42,7 @@ By scenario, then: already living in Garmin Connect — an Edge, sized by screen
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 16, 2026.
 
 Sources consulted:
 

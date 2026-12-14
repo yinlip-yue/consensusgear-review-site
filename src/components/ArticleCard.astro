@@ -27,7 +27,7 @@ const dateLabel = new Date(iso).toLocaleDateString('en-US', { year: 'numeric', m
       <img src={heroImage} alt="" loading="lazy" />
     </a>
   )}
-  <div class="eyebrow">{catLabel} · {typeLabel}</div>
+  <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
   <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
   <p>{description}</p>
   <div class="meta">

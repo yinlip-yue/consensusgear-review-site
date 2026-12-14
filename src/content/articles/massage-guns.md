@@ -56,7 +56,7 @@ So the conclusion returns to scenario, as it should. Everyday relaxation: Prime.
 
 ## Method & Sources
 
-Synthesis of 5 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 5 published reviews. Not hands-on tested. Data as of October 28, 2026.
 
 Sources consulted:
 

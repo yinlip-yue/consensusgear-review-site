@@ -43,16 +43,16 @@ Three disagreements are worth stating plainly. First, the top pick: Garage Gym R
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Living.Fit Resistance Bands | Best overall loop set | Garage Gym Reviews' gold pick, reported at 4.5 out of 5, with a 6 to 250 lb range across the set in premium latex; two other roundups name the same set best overall. (Garage Gym Reviews; CNN Underscored) | Multiple published reviews |
-| Fit Simplify Loop Bands, set of 5 | Best budget mini loops | Five 12-inch latex loops, extra light to extra heavy, with a carry bag and exercise booklet, for roughly $10; CNN and Tom's Guide both name them the best budget pick. (CNN Underscored; Tom's Guide) | Multiple published reviews |
-| WHATAFIT Tube Set with Handles | Best tube set for full-body work | Five stackable latex tubes, 10 to 50 lb each for up to 150 lb combined, with handles, ankle straps and a door anchor; FitnessVolt names it the best overall tube set. (Training to Run; FitnessVolt) | Multiple published reviews |
-| Serious Steel 41-Inch Full-Body Bands, set of 4 | Best large bands for pull-ups | Four 41-inch latex bands ranging from 5 to 120 lb, with a five-band set reaching 150 lb; CNN names them the best large resistance bands. (CNN Underscored) | One published review (CNN Underscored) |
-| TheraBand Beginner Kit (non-latex) | Best for beginners and light rehab work | Three flat 5-foot bands — yellow 3 to 4.3 lb, red 3.7 to 5.5 lb, green 4.6 to 6.7 lb — sold as non-latex; CNN names them the best therapy straps. (CNN Underscored; Training to Run) | Multiple published reviews |
-| Tribe Lifting Fabric Bands, set of 5 | Best fabric loops that do not roll | Five woven loops that grip the thigh without rolling or pinching, per the maker; the listed resistance differs between the brand's own page (10 to 75 lb) and Amazon (40 to 180 lb), so treat the numbers as approximate. (Training to Run) | One published review (Training to Run) |
-| Rogue Monster Bands | Best premium pull-up bands | Garage Gym Reviews' premium pull-up pick, built for heavy assistance and banded barbell work. (Garage Gym Reviews) | One published review (Garage Gym Reviews) |
-| REP Fitness Tube Resistance Bands (full set) | Best tube bands with handles, premium pick | Garage Gym Reviews' pick for the best resistance bands with handles, added in its April 2026 update after standing up in durability testing. (Garage Gym Reviews) | One published review (Garage Gym Reviews) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Garage Gym Reviews' gold pick, reported at 4.5 out of 5, with a 6 to 250 lb range across the set in premium latex; two other roundups name the same set best overall. | Living.Fit Resistance Bands — Best overall loop set | Garage Gym Reviews; CNN Underscored | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Five 12-inch latex loops, extra light to extra heavy, with a carry bag and exercise booklet, for roughly $10; CNN and Tom's Guide both name them the best budget pick. | Fit Simplify Loop Bands, set of 5 — Best budget mini loops | CNN Underscored; Tom's Guide | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Five stackable latex tubes, 10 to 50 lb each for up to 150 lb combined, with handles, ankle straps and a door anchor; FitnessVolt names it the best overall tube set. | WHATAFIT Tube Set with Handles — Best tube set for full-body work | Training to Run; FitnessVolt | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Four 41-inch latex bands ranging from 5 to 120 lb, with a five-band set reaching 150 lb; CNN names them the best large resistance bands. | Serious Steel 41-Inch Full-Body Bands, set of 4 — Best large bands for pull-ups | CNN Underscored | One published review (CNN Underscored). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Three flat 5-foot bands — yellow 3 to 4.3 lb, red 3.7 to 5.5 lb, green 4.6 to 6.7 lb — sold as non-latex; CNN names them the best therapy straps. | TheraBand Beginner Kit (non-latex) — Best for beginners and light rehab work | CNN Underscored; Training to Run | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Five woven loops that grip the thigh without rolling or pinching, per the maker; the listed resistance differs between the brand's own page (10 to 75 lb) and Amazon (40 to 180 lb), so treat the numbers as approximate. | Tribe Lifting Fabric Bands, set of 5 — Best fabric loops that do not roll | Training to Run | One published review (Training to Run). Includes figures the article attributes to the maker or brand. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Garage Gym Reviews' premium pull-up pick, built for heavy assistance and banded barbell work. | Rogue Monster Bands — Best premium pull-up bands | Garage Gym Reviews | One published review (Garage Gym Reviews). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Garage Gym Reviews' pick for the best resistance bands with handles, added in its April 2026 update after standing up in durability testing. | REP Fitness Tube Resistance Bands (full set) — Best tube bands with handles, premium pick | Garage Gym Reviews | One published review (Garage Gym Reviews). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -60,7 +60,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

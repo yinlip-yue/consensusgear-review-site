@@ -46,7 +46,7 @@ A simple decision rule to finish: if your history already lives in one app, migr
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 10, 2026.
 
 Sources consulted:
 

@@ -36,7 +36,7 @@ By distance to close: under 15K with support, a belt or 5L vest suffices. 15–5
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 18, 2026.
 
 Sources consulted:
 

@@ -36,7 +36,7 @@ By scenario, then: a first real running shoe on a hard budget — the 680 or Coh
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 14, 2026.
 
 Sources consulted:
 

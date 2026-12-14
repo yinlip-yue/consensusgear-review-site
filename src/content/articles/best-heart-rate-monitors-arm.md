@@ -46,14 +46,14 @@ For one sensor that covers running, cycling, gym work and swimming, the sources 
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Polar Verity Sense | Most versatile — multisport and swimming | REI reports a score of 97 and names it its 2026 Editors' Choice armband: bicep, forearm or goggle-strap wear, Bluetooth and ANT+, up to 30 hours per charge, and up to 600 hours of onboard recording. (REI; Wareable; TechRadar) | Multiple published reviews |
-| COROS Heart Rate Monitor | Best value and longest battery | REI reports a score of 92 and a starting price around $79, with up to 38 hours per charge — the longest in this group — and automatic wear detection. Bluetooth only, no ANT+ and no onboard memory. (REI; Wareable; ProductGist) | Multiple published reviews |
-| Wahoo TICKR FIT | Best armband for gym and cycling | REI reports a score of 92; Garage Gym Reviews names it the best armband in its roundup. Forearm or upper-arm wear in two strap sizes, Bluetooth and ANT+, up to 30 hours per charge, IPX7 but not intended for swimming. (REI; Garage Gym Reviews) | Multiple published reviews |
-| Scosche Rhythm+ 2.0 | Waterproof dual-protocol alternative | A waterproof armband with both Bluetooth and ANT+, positioned by the roundups as the alternative for swimmers and gym users who want dual-protocol pairing without the Polar price. (MacMyths; PCNMobile) | Multiple published reviews |
-| Myzone MZ-Switch | One sensor, arm or chest | An ECG chest sensor with an optical arm mode, so one device moves between chest-strap and armband positions. TechRadar calls it the best of both worlds; the roundups say it only makes sense if you actually want both positions. (TechRadar; MacMyths) | Multiple published reviews |
-| COOSPO armband | Budget Bluetooth and ANT+ option | The cheapest dual-protocol armband in the roundups at roughly $44, listed as a budget alternative to the Wahoo and Polar armbands, with less reviewer coverage behind it than the three leaders. (MacMyths; PCNMobile) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| REI reports a score of 97 and names it its 2026 Editors' Choice armband: bicep, forearm or goggle-strap wear, Bluetooth and ANT+, up to 30 hours per charge, and up to 600 hours of onboard recording. | Polar Verity Sense — Most versatile — multisport and swimming | REI; Wareable; TechRadar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| REI reports a score of 92 and a starting price around $79, with up to 38 hours per charge — the longest in this group — and automatic wear detection. Bluetooth only, no ANT+ and no onboard memory. | COROS Heart Rate Monitor — Best value and longest battery | REI; Wareable; ProductGist | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| REI reports a score of 92; Garage Gym Reviews names it the best armband in its roundup. Forearm or upper-arm wear in two strap sizes, Bluetooth and ANT+, up to 30 hours per charge, IPX7 but not intended for swimming. | Wahoo TICKR FIT — Best armband for gym and cycling | REI; Garage Gym Reviews | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | Forearm or upper-arm wear in two strap sizes, Bluetooth and ANT+, up to 30 hours per charge, IPX7 but not intended for swimming. |
+| A waterproof armband with both Bluetooth and ANT+, positioned by the roundups as the alternative for swimmers and gym users who want dual-protocol pairing without the Polar price. | Scosche Rhythm+ 2.0 — Waterproof dual-protocol alternative | MacMyths; PCNMobile | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| An ECG chest sensor with an optical arm mode, so one device moves between chest-strap and armband positions. TechRadar calls it the best of both worlds; the roundups say it only makes sense if you actually want both positions. | Myzone MZ-Switch — One sensor, arm or chest | TechRadar; MacMyths | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| The cheapest dual-protocol armband in the roundups at roughly $44, listed as a budget alternative to the Wahoo and Polar armbands, with less reviewer coverage behind it than the three leaders. | COOSPO armband — Budget Bluetooth and ANT+ option | MacMyths; PCNMobile | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -61,7 +61,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

@@ -49,18 +49,18 @@ The sequence the sources converge on is: decide what you carry on your longest r
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Naked Running Band (V2) | Long runs without a vest | Wide power-mesh band at 48 grams with more than two litres of stretch storage, carrying soft flasks, fuel, phone and a layer; the no-bounce pick across several guides. (Runna; CorrerJuntos; iRunFar) | Multiple published reviews |
-| FlipBelt Classic | Daily runs, budget | Tubular band at 80 grams with 360-degree storage and four access points, fits phones up to 6.7 inches, about $30; the budget pick. (CorrerJuntos; RunnersPicks; RunToTheFinish) | Multiple published reviews |
-| FlipBelt Zipper / Elite | Daily runs, secure storage | Tubular design with a zip pocket for valuables and water-resistant, anti-slip features on the Elite; the best overall for phones in several guides. (Runna; RunningGearLab) | Multiple published reviews |
-| SPIbelt (Original / Large Pocket / PRO) | Marathons with fuel | Small expandable pouch that stretches to fit phone, gels and keys, adjustable buckle fit, about $25; the minimalist value pick. (RunnersPicks; RunningGearLab; Garage Gym Reviews) | Multiple published reviews |
-| Salomon Pulse Belt | Runs of 10 to 20 km with hydration | Includes a 250 ml soft flask and a zippered pocket big enough for a phone and gels, with SensiFit adjustment; ideal for runs where a vest is too much. (CorrerJuntos; Runna) | Multiple published reviews |
-| Nathan TrailMix Plus Hydration Belt | Hydration belt, best overall | Garage Gym Reviews' best overall running belt, covering phone, keys, gels and water without affecting stride. (Garage Gym Reviews) | One published review (Garage Gym Reviews) |
-| CamelBak Ultra Belt | High hydration capacity | Two insulated 10-ounce bottles that are easy to grab and replace without breaking stride; the high-capacity hydration pick. (LeeFuhr; Runna) | Multiple published reviews |
-| Ultimate Direction Ultra Belt / Race 5.0 | Long runs, adjustable fit | High hydration capacity with an adjustable fit; iRunFar's pick when it did not want a tube-style belt. (Runna; iRunFar) | Multiple published reviews |
-| Nathan Zipster (Lite / Max) | Extra road storage | Pull-on fit from XXS to XL with room for a phone and small soft flasks; the extra-storage road pick. (RunningGearLab; CorrerJuntos) | Multiple published reviews |
-| Mammut Aenergy Trail Belt | Best overall, trail | iRunFar's favourite overall running belt in its 2026 guide, updated October 2026. (iRunFar) | One published review (iRunFar) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Wide power-mesh band at 48 grams with more than two litres of stretch storage, carrying soft flasks, fuel, phone and a layer; the no-bounce pick across several guides. | Naked Running Band (V2) — Long runs without a vest | Runna; CorrerJuntos; iRunFar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Tubular band at 80 grams with 360-degree storage and four access points, fits phones up to 6.7 inches, about $30; the budget pick. | FlipBelt Classic — Daily runs, budget | CorrerJuntos; RunnersPicks; RunToTheFinish | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Tubular design with a zip pocket for valuables and water-resistant, anti-slip features on the Elite; the best overall for phones in several guides. | FlipBelt Zipper / Elite — Daily runs, secure storage | Runna; RunningGearLab | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Small expandable pouch that stretches to fit phone, gels and keys, adjustable buckle fit, about $25; the minimalist value pick. | SPIbelt (Original / Large Pocket / PRO) — Marathons with fuel | RunnersPicks; RunningGearLab; Garage Gym Reviews | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Includes a 250 ml soft flask and a zippered pocket big enough for a phone and gels, with SensiFit adjustment; ideal for runs where a vest is too much. | Salomon Pulse Belt — Runs of 10 to 20 km with hydration | CorrerJuntos; Runna | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Garage Gym Reviews' best overall running belt, covering phone, keys, gels and water without affecting stride. | Nathan TrailMix Plus Hydration Belt — Hydration belt, best overall | Garage Gym Reviews | One published review (Garage Gym Reviews). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Two insulated 10-ounce bottles that are easy to grab and replace without breaking stride; the high-capacity hydration pick. | CamelBak Ultra Belt — High hydration capacity | LeeFuhr; Runna | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| High hydration capacity with an adjustable fit; iRunFar's pick when it did not want a tube-style belt. | Ultimate Direction Ultra Belt / Race 5.0 — Long runs, adjustable fit | Runna; iRunFar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Pull-on fit from XXS to XL with room for a phone and small soft flasks; the extra-storage road pick. | Nathan Zipster (Lite / Max) — Extra road storage | RunningGearLab; CorrerJuntos | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's favourite overall running belt in its 2026 guide, updated October 2026. | Mammut Aenergy Trail Belt — Best overall, trail | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

@@ -54,7 +54,7 @@ Spec sheets will not decide this for you — all three brands' hardware is suffi
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 5, 2026.
 
 Sources consulted:
 

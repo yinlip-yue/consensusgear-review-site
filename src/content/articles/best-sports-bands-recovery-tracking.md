@@ -48,16 +48,16 @@ The sequence the sources converge on is: decide the form factor first (ring, scr
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Oura Ring 4 | Sleep and overnight HRV, ring form | The only device still on sale that was directly tested in the 536-night study: closest overnight HRV agreement with an ECG strap (concordance 0.99 for Gen4), from $349 plus membership. (MoveWell; Pulse & Path; Sterling Confidential) | Multiple published reviews |
-| Oura Ring 5 | Sleep and recovery, newest ring | Launched June 2026 at $399 to $499, smaller and lighter than the Ring 4, but no independent validation yet; the new metabolic features also run on older rings. (MoveWell; Sterling Confidential) | Multiple published reviews |
-| WHOOP 5.0 | Daily strain and recovery coaching, band form | Screenless band with 14-day battery; WHOOP 4.0 came second in the 536-night HRV study (concordance 0.94). Membership required: One $199, Peak $239 a year. (MoveWell; Pulse & Path) | Multiple published reviews |
-| WHOOP MG (Life membership) | Strain coaching plus ECG | Life membership at $359 a year adds the FDA-cleared ECG feature on the MG band; the highest recurring cost in the comparison. (MoveWell) | One published review (MoveWell) |
-| Garmin Forerunner 570 | GPS training plus recovery, watch form | Mid-range Garmin at $549.99 with Training Readiness, Body Battery and HRV Status; no subscription needed for the core features. (MoveWell; RunnersPicks) | Multiple published reviews |
-| Garmin fenix 9 | Flagship GPS watch plus recovery | Flagship at $999.99 to $1,099.99; the tested Garmin was the older fenix 6, which trailed the rings on overnight HRV (concordance 0.87). (MoveWell; Sterling Confidential) | Multiple published reviews |
-| Garmin Venu 4 | Lifestyle watch with recovery | Current Venu at the lifestyle end of Garmin's range; no subscription required for core recovery features, but the current model is untested. (Sterling Confidential; FitFixLife) | Multiple published reviews |
-| Amazfit Helio Ring | Ring readiness without a subscription | Ring-based readiness scoring at $199.99 with no subscription — the budget ring pick in the triathlete comparison. (247Endurance; RecoveryStack) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| The only device still on sale that was directly tested in the 536-night study: closest overnight HRV agreement with an ECG strap (concordance 0.99 for Gen4), from $349 plus membership. | Oura Ring 4 — Sleep and overnight HRV, ring form | MoveWell; Pulse & Path; Sterling Confidential | Multiple published reviews. Includes study findings, as reported by the cited sources. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Launched June 2026 at $399 to $499, smaller and lighter than the Ring 4, but no independent validation yet; the new metabolic features also run on older rings. | Oura Ring 5 — Sleep and recovery, newest ring | MoveWell; Sterling Confidential | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | Launched June 2026 at $399 to $499, smaller and lighter than the Ring 4, but no independent validation yet; the new metabolic features also run on older rings. |
+| Screenless band with 14-day battery; WHOOP 4.0 came second in the 536-night HRV study (concordance 0.94). Membership required: One $199, Peak $239 a year. | WHOOP 5.0 — Daily strain and recovery coaching, band form | MoveWell; Pulse & Path | Multiple published reviews. Includes study findings, as reported by the cited sources. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Life membership at $359 a year adds the FDA-cleared ECG feature on the MG band; the highest recurring cost in the comparison. | WHOOP MG (Life membership) — Strain coaching plus ECG | MoveWell | One published review (MoveWell). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Mid-range Garmin at $549.99 with Training Readiness, Body Battery and HRV Status; no subscription needed for the core features. | Garmin Forerunner 570 — GPS training plus recovery, watch form | MoveWell; RunnersPicks | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Flagship at $999.99 to $1,099.99; the tested Garmin was the older fenix 6, which trailed the rings on overnight HRV (concordance 0.87). | Garmin fenix 9 — Flagship GPS watch plus recovery | MoveWell; Sterling Confidential | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Current Venu at the lifestyle end of Garmin's range; no subscription required for core recovery features, but the current model is untested. | Garmin Venu 4 — Lifestyle watch with recovery | Sterling Confidential; FitFixLife | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | Current Venu at the lifestyle end of Garmin's range; no subscription required for core recovery features, but the current model is untested. |
+| Ring-based readiness scoring at $199.99 with no subscription — the budget ring pick in the triathlete comparison. | Amazfit Helio Ring — Ring readiness without a subscription | 247Endurance; RecoveryStack | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -65,7 +65,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

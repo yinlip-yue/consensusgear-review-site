@@ -42,7 +42,7 @@ For athletes, one honest limit applies to the whole category: a ring is a recove
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 26, 2026.
 
 Sources consulted:
 

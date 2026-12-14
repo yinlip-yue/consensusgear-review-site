@@ -38,15 +38,15 @@ Three disagreements are worth stating plainly. First, the best overall: BikeRada
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Favero Assioma PRO RS-2 | Best overall pedal meter | The default recommendation across the guides: dual-sided SPD-SL pedals claiming ±1% accuracy with up to 160 hours of rechargeable battery life after a February 2026 firmware update, at roughly $814 dual. (Paincave; CyclistsHub; Roadman Cycling) | Multiple published reviews |
-| Garmin Rally RS210 | Best for Garmin users and multi-bike riders | Dual-sided SPD-SL pedals claiming ±1% with up to 90 hours of battery life; the sensor moves between RS, RK and XC pedal bodies, and Garmin cut the price in May 2026 to roughly $899 dual. (The 5K Runner; Paincave) | Multiple published reviews |
-| 4iiii Precision 3+ Pro | Best budget crank meter | Dual-sided crank meter claiming ±1% with a 550-hour CR2032 battery, at roughly $530 dual and $335 single; Paincave names it the best budget pick. (Paincave; Push Bicycle) | Multiple published reviews |
-| Stages Power L / Gen 3 | Best crank alternative, with a caveat | Single-sided left-crank meter claiming ±1.5% with about 200 hours on a CR2032; Stages filed for bankruptcy in April 2024 and was acquired by the Giant Group, relaunching its Gen 3 line in mid-2025. (The 5K Runner; Paincave) | Multiple published reviews |
-| Quarq DFour DUB | Best spider-based meter | Spider-based meter claiming ±1.5% with a 200-hour CR2032 battery, at roughly $470 to $700; BikeRadar names it the best power meter crankset. (Paincave; BikeRadar) | Multiple published reviews |
-| Wahoo POWRLINK Zero | Best for Speedplay riders | The only power meter for Wahoo's Speedplay pedals, with dual-sided entry and wide adjustable float; the natural pick for riders already on Speedplay. (Pro Cycling Coaching) | One published review (Pro Cycling Coaching) |
-| Magene P715 | Best budget dual pedals | Dual-sided pedal meter claiming ±1% at a much lower price than Favero or Garmin, with a thinner record of independent testing and a single Bluetooth connection. (Push Bicycle) | One published review (Push Bicycle) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| The default recommendation across the guides: dual-sided SPD-SL pedals claiming ±1% accuracy with up to 160 hours of rechargeable battery life after a February 2026 firmware update, at roughly $814 dual. | Favero Assioma PRO RS-2 — Best overall pedal meter | Paincave; CyclistsHub; Roadman Cycling | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Dual-sided SPD-SL pedals claiming ±1% with up to 90 hours of battery life; the sensor moves between RS, RK and XC pedal bodies, and Garmin cut the price in May 2026 to roughly $899 dual. | Garmin Rally RS210 — Best for Garmin users and multi-bike riders | The 5K Runner; Paincave | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Dual-sided crank meter claiming ±1% with a 550-hour CR2032 battery, at roughly $530 dual and $335 single; Paincave names it the best budget pick. | 4iiii Precision 3+ Pro — Best budget crank meter | Paincave; Push Bicycle | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Single-sided left-crank meter claiming ±1.5% with about 200 hours on a CR2032; Stages filed for bankruptcy in April 2024 and was acquired by the Giant Group, relaunching its Gen 3 line in mid-2025. | Stages Power L / Gen 3 — Best crank alternative, with a caveat | The 5K Runner; Paincave | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Spider-based meter claiming ±1.5% with a 200-hour CR2032 battery, at roughly $470 to $700; BikeRadar names it the best power meter crankset. | Quarq DFour DUB — Best spider-based meter | Paincave; BikeRadar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| The only power meter for Wahoo's Speedplay pedals, with dual-sided entry and wide adjustable float; the natural pick for riders already on Speedplay. | Wahoo POWRLINK Zero — Best for Speedplay riders | Pro Cycling Coaching | One published review (Pro Cycling Coaching). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Dual-sided pedal meter claiming ±1% at a much lower price than Favero or Garmin, with a thinner record of independent testing and a single Bluetooth connection. | Magene P715 — Best budget dual pedals | Push Bicycle | One published review (Push Bicycle). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -54,7 +54,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

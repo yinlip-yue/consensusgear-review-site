@@ -38,7 +38,7 @@ Finally, the first-pair question. Beginners most often err by buying what elites
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 18, 2026.
 
 Sources consulted:
 

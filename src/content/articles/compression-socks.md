@@ -42,7 +42,7 @@ By scenario: serious training and racing — CEP Core Run. Everyday training com
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 8, 2026.
 
 Sources consulted:
 

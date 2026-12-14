@@ -49,18 +49,18 @@ The sequence the sources converge on is: decide the longest night you will run, 
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Petzl Swift RL | Technical night terrain | 900 to 1200 lumens peak (version-dependent) with reactive lighting that adjusts brightness to the terrain; rated IPX4, which several guides flag as a liability in rain. (TrailVerdict; EnduranceGearGuide; NextGait) | Multiple published reviews |
-| Black Diamond Storm 500-R | Wet or variable conditions | 500 lumens, USB-C rechargeable, IPX8 waterproof at about $80; TrailVerdict's pick for most trail runners and fastpackers. (TrailVerdict) | One published review (TrailVerdict) |
-| Black Diamond Distance LT 1100 | Fast, technical singletrack | 1100-lumen PowerTap boost with a usable 600-lumen high mode for a claimed 4.25 hours, 108 grams, IP67; iRunFar and NextGait's best for technical trails. (EnduranceGearGuide; NextGait; iRunFar) | Multiple published reviews |
-| Black Diamond Spot 400-R | Budget rechargeable | 400 lumens for 4 hours on high, 200 lumens for 8 hours, 86 grams, IP67; the budget rechargeable pick across several guides. (EnduranceGearGuide; OutdoorGearScout) | Multiple published reviews |
-| Nitecore NU25 MCT | Ultralight backup or first night race | 400 lumens maximum at 50 grams, IP66; the ultralight budget pick in several guides. (EnduranceGearGuide; iRunFar) | Multiple published reviews |
-| Nitecore UT27 MCT Pro | Daily trail running | 800-lumen maximum with warm, neutral and cool white options; iRunFar's best trail running headlamp for its warm light in fog and rain. (NextGait; iRunFar) | Multiple published reviews |
-| Petzl NAO RL | Overnight ultras | Up to 1500 lumens with reactive lighting and a rear battery that is replaceable; iRunFar's best for ultrarunning. (NextGait; iRunFar; RunningGearLab) | Multiple published reviews |
-| Fenix HM65R-T V2.0 | Long dark runs, maximum runtime | 1600 lumens maximum, 140 grams, rated 12 hours at 400 lumens and 24 hours at 130 lumens; RunningGearLab's best overall. (RunningGearLab) | One published review (RunningGearLab) |
-| Petzl Actik Core 600 | Everyday running, hybrid power | 600 lumens with a rechargeable CORE pack plus AAA fallback; the hybrid-power pick for runners who hate buying batteries. (TrailVerdict; OutdoorGearScout) | Multiple published reviews |
-| Black Diamond Sprinter 500 | Road running, visibility | iRunFar's best road running headlamp, with a rear blinking red light for visibility on roads. (iRunFar) | One published review (iRunFar) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| 900 to 1200 lumens peak (version-dependent) with reactive lighting that adjusts brightness to the terrain; rated IPX4, which several guides flag as a liability in rain. | Petzl Swift RL — Technical night terrain | TrailVerdict; EnduranceGearGuide; NextGait | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 500 lumens, USB-C rechargeable, IPX8 waterproof at about $80; TrailVerdict's pick for most trail runners and fastpackers. | Black Diamond Storm 500-R — Wet or variable conditions | TrailVerdict | One published review (TrailVerdict). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 1100-lumen PowerTap boost with a usable 600-lumen high mode for a claimed 4.25 hours, 108 grams, IP67; iRunFar and NextGait's best for technical trails. | Black Diamond Distance LT 1100 — Fast, technical singletrack | EnduranceGearGuide; NextGait; iRunFar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 400 lumens for 4 hours on high, 200 lumens for 8 hours, 86 grams, IP67; the budget rechargeable pick across several guides. | Black Diamond Spot 400-R — Budget rechargeable | EnduranceGearGuide; OutdoorGearScout | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 400 lumens maximum at 50 grams, IP66; the ultralight budget pick in several guides. | Nitecore NU25 MCT — Ultralight backup or first night race | EnduranceGearGuide; iRunFar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 800-lumen maximum with warm, neutral and cool white options; iRunFar's best trail running headlamp for its warm light in fog and rain. | Nitecore UT27 MCT Pro — Daily trail running | NextGait; iRunFar | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Up to 1500 lumens with reactive lighting and a rear battery that is replaceable; iRunFar's best for ultrarunning. | Petzl NAO RL — Overnight ultras | NextGait; iRunFar; RunningGearLab | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 1600 lumens maximum, 140 grams, rated 12 hours at 400 lumens and 24 hours at 130 lumens; RunningGearLab's best overall. | Fenix HM65R-T V2.0 — Long dark runs, maximum runtime | RunningGearLab | One published review (RunningGearLab). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 600 lumens with a rechargeable CORE pack plus AAA fallback; the hybrid-power pick for runners who hate buying batteries. | Petzl Actik Core 600 — Everyday running, hybrid power | TrailVerdict; OutdoorGearScout | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best road running headlamp, with a rear blinking red light for visibility on roads. | Black Diamond Sprinter 500 — Road running, visibility | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

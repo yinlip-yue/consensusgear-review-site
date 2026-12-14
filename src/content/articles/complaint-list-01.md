@@ -98,7 +98,7 @@ Five complaints, each worth checking against what current products already do. S
 
 ## Method & Sources
 
-Synthesis of 11 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 11 published reviews. Not hands-on tested. Data as of December 10, 2026.
 
 This list compiles complaints documented in published reviews, user reviews, forums and advice guides. It is not a statistical market survey, and the titles are edited for readability rather than verbatim user quotes.
 

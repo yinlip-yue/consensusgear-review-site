@@ -38,7 +38,7 @@ To close: D cup and up — start with encapsulation (Panache, Shefit). Mid-sized
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 20, 2026.
 
 Sources consulted:
 

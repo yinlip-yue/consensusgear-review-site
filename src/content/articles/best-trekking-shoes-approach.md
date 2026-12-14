@@ -51,16 +51,16 @@ For one shoe that does everything, the sources point to the TX4 Evo. For technic
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| La Sportiva TX4 Evo | Best all-rounder | Switchback Travel's best overall, GearJunkie's top spot and REI's pick: stiffer and narrower than the old TX4, nubuck leather, Vibram Megagrip, resoleable, around $189 and about 1 lb 8 oz per pair. (Switchback Travel; GearJunkie; REI) | Multiple published reviews |
-| La Sportiva TX Guide | Best for technical scrambling | OutdoorGearLab's best overall: to-the-toe lacing and a precise edge for climbing moderate rock pitches, at around $199; best for narrow or low-volume feet. (OutdoorGearLab; Switchback Travel) | Multiple published reviews |
-| La Sportiva TX2 Evo | Best lightweight | The lightest model in Switchback Travel's lineup and OutdoorGearLab's best lightweight pick; Treeline Review names the leather version its best overall at around $159–169. (Switchback Travel; OutdoorGearLab; Treeline Review) | Multiple published reviews |
-| Scarpa Rapid XT | Best approach/hiking hybrid | Switchback Travel's hybrid pick and GearJunkie's best for hiking: deep lugs, roomier fit than the La Sportiva models, Vibram Megagrip, around $179. (Switchback Travel; GearJunkie; Chalk and Crag) | Multiple published reviews |
-| Black Diamond Technician Pro | Best for rugged terrain and big days | Suede upper, full rubber rand, Vibram Megagrip, around $229–230; GearJunkie and Treeline Review both rate it the most technical and durable option in the group. (GearJunkie; Treeline Review; Switchback Travel) | Multiple published reviews |
-| Scarpa Crux | Best value | OutdoorGearLab's best bang for your buck at around $159: nearly matches the top scorers for most days out, though not the best for long hikes or hard multi-pitch climbs. (OutdoorGearLab; REI) | Multiple published reviews |
-| Arc'teryx Konseal | Best waterproof | Treeline Review's best waterproof pick at around $190: Gore-Tex waterproofing, Vibram XS Flash 2 rubber, and the vegan option in the group. (Treeline Review; GearJunkie) | Multiple published reviews |
-| Adidas Five Ten Guide Tennie | Best budget rock grip | Stealth Phantom rubber at around $165; GearJunkie's budget pick for technical approaches and REI's list includes it for climbers who want climbing-shoe grip at a lower price. (GearJunkie; REI) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Switchback Travel's best overall, GearJunkie's top spot and REI's pick: stiffer and narrower than the old TX4, nubuck leather, Vibram Megagrip, resoleable, around $189 and about 1 lb 8 oz per pair. | La Sportiva TX4 Evo — Best all-rounder | Switchback Travel; GearJunkie; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| OutdoorGearLab's best overall: to-the-toe lacing and a precise edge for climbing moderate rock pitches, at around $199; best for narrow or low-volume feet. | La Sportiva TX Guide — Best for technical scrambling | OutdoorGearLab; Switchback Travel | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| The lightest model in Switchback Travel's lineup and OutdoorGearLab's best lightweight pick; Treeline Review names the leather version its best overall at around $159–169. | La Sportiva TX2 Evo — Best lightweight | Switchback Travel; OutdoorGearLab; Treeline Review | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Switchback Travel's hybrid pick and GearJunkie's best for hiking: deep lugs, roomier fit than the La Sportiva models, Vibram Megagrip, around $179. | Scarpa Rapid XT — Best approach/hiking hybrid | Switchback Travel; GearJunkie; Chalk and Crag | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Suede upper, full rubber rand, Vibram Megagrip, around $229–230; GearJunkie and Treeline Review both rate it the most technical and durable option in the group. | Black Diamond Technician Pro — Best for rugged terrain and big days | GearJunkie; Treeline Review; Switchback Travel | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| OutdoorGearLab's best bang for your buck at around $159: nearly matches the top scorers for most days out, though not the best for long hikes or hard multi-pitch climbs. | Scarpa Crux — Best value | OutdoorGearLab; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | OutdoorGearLab's best bang for your buck at around $159: nearly matches the top scorers for most days out, though not the best for long hikes or hard multi-pitch climbs. |
+| Treeline Review's best waterproof pick at around $190: Gore-Tex waterproofing, Vibram XS Flash 2 rubber, and the vegan option in the group. | Arc'teryx Konseal — Best waterproof | Treeline Review; GearJunkie | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Stealth Phantom rubber at around $165; GearJunkie's budget pick for technical approaches and REI's list includes it for climbers who want climbing-shoe grip at a lower price. | Adidas Five Ten Guide Tennie — Best budget rock grip | GearJunkie; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

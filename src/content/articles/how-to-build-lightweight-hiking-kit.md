@@ -56,14 +56,14 @@ The sequence the sources converge on is: weigh and list everything first; replac
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Trekking-pole single-wall tent | Three-season solo shelter | A 16 to 24 ounce single-wall tent beats most freestanding double-wall designs by 8 ounces to a full pound; solo shelters should stay under 2 pounds. (Sitpack; REI) | Multiple published reviews |
-| Down quilt, 20°F | Three-season sleep | A 20 to 30 degree down quilt at 1 to 1.5 pounds with 850+ fill power; quilts save typically 4 to 8 ounces over a comparable bag. (Sitpack; The Smarter Play) | Multiple published reviews |
-| Inflatable sleeping pad, R-value around 4 | Three-season sleep | An inflatable pad at 10 to 13 ounces with an R-value around 3 to 4; Change Gear's example kit uses a 13-ounce pad rated R-4.5. (Sitpack; Change Gear) | Multiple published reviews |
-| Frameless or minimal-frame pack, 40–55 L | After shelter and sleep are fixed | A pack at 1.5 to 2.5 pounds with a 30 to 35 pound load limit; buying it last avoids buying twice. (Sitpack; REI) | Multiple published reviews |
-| Squeeze water filter | Water treatment | A squeeze filter at 2 to 3 ounces plus chemical tablets as backup, instead of a second filter. (Sitpack; REI) | Multiple published reviews |
-| Canister stove and titanium pot | Cook kit | A canister stove at 1 to 3 ounces with a 3 to 4 ounce titanium pot; about 2 ounces of fuel per day for two hot meals. (Sitpack; REI) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| A 16 to 24 ounce single-wall tent beats most freestanding double-wall designs by 8 ounces to a full pound; solo shelters should stay under 2 pounds. | Trekking-pole single-wall tent — Three-season solo shelter | Sitpack; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| A 20 to 30 degree down quilt at 1 to 1.5 pounds with 850+ fill power; quilts save typically 4 to 8 ounces over a comparable bag. | Down quilt, 20°F — Three-season sleep | Sitpack; The Smarter Play | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| An inflatable pad at 10 to 13 ounces with an R-value around 3 to 4; Change Gear's example kit uses a 13-ounce pad rated R-4.5. | Inflatable sleeping pad, R-value around 4 — Three-season sleep | Sitpack; Change Gear | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| A pack at 1.5 to 2.5 pounds with a 30 to 35 pound load limit; buying it last avoids buying twice. | Frameless or minimal-frame pack, 40–55 L — After shelter and sleep are fixed | Sitpack; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| A squeeze filter at 2 to 3 ounces plus chemical tablets as backup, instead of a second filter. | Squeeze water filter — Water treatment | Sitpack; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| A canister stove at 1 to 3 ounces with a 3 to 4 ounce titanium pot; about 2 ounces of fuel per day for two hot meals. | Canister stove and titanium pot — Cook kit | Sitpack; REI | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -71,7 +71,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

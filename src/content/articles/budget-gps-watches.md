@@ -38,7 +38,7 @@ By scenario: tracks and battery first, running only — COROS PACE. Lightest and
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 11, 2026.
 
 Sources consulted:
 

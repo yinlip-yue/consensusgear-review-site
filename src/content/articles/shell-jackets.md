@@ -56,7 +56,7 @@ Serious hikers usually end with two shells: a hardshell or rain jacket for weath
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 21, 2026.
 
 Sources consulted:
 

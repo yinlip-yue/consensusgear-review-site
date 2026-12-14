@@ -38,7 +38,7 @@ Finally, the caveat the clinical source insists on and we will not soften: the c
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Sep 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of September 28, 2026.
 
 Sources consulted:
 

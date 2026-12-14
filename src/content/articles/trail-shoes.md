@@ -42,7 +42,7 @@ Finally, road-to-trail: if home is pavement and the park is dirt, you don't need
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 17, 2026.
 
 Sources consulted:
 

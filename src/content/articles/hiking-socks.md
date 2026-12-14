@@ -52,7 +52,7 @@ Closing advice: don't agonise over brand for a first pair — choose by trip. Th
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 12, 2026.
 
 Sources consulted:
 

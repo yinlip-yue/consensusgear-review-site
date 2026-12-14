@@ -42,15 +42,15 @@ Three disagreements are worth stating plainly. First, the tub rankings: Garage G
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Sun Home Cold Plunge Pro | Best overall chiller tub | Garage Gym Reviews' gold pick, reported at 4.2 out of 5, and BarBend's best overall cold plunge; Men's Fitness also names it the best cold plunge tub. (Garage Gym Reviews; BarBend; Men's Fitness) | Multiple published reviews |
-| The Plunge (Original) | Best for most people, indoor use | BarBend's best indoor cold plunge and Garage Gym Reviews' best outdoor cold plunge; its testers rate it 5 out of 5 for ease of use. (BarBend; Garage Gym Reviews) | Multiple published reviews |
-| The Cold Pod | Best budget ice-only tub | An insulated portable tub that works with bagged ice and no power; Garage Gym Reviews' testers rate it 5 out of 5 for footprint and portability. (Garage Gym Reviews) | One published review (Garage Gym Reviews) |
-| Ice Barrel 300 | Best budget vertical tub | Men's Fitness' best budget cold plunge tub — a vertical, ice-only barrel with a small footprint. (Men's Fitness) | One published review (Men's Fitness) |
-| Nordic Wave Viking Gen 2 | Best vertical tub | Men's Fitness' best vertical cold plunge tub and Garage Gym Reviews' best vertical pick; vertical tubs suit small spaces and taller users. (Men's Fitness; Garage Gym Reviews) | Multiple published reviews |
-| Renu Therapy Cold Stoic 3.0 | Best hot-and-cold tub | Garage Gym Reviews' best hot-and-cold plunge and BarBend's best customisable plunge, with a temperature range from 37 to 104 degrees Fahrenheit. (Garage Gym Reviews; BarBend) | Multiple published reviews |
-| Plunge All-In | Best smart tub | Garage Gym Reviews' best smart cold plunge, with a built-in chiller and app control; Cold Plunge Lab also names it its best overall. (Garage Gym Reviews; Cold Plunge Lab) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Garage Gym Reviews' gold pick, reported at 4.2 out of 5, and BarBend's best overall cold plunge; Men's Fitness also names it the best cold plunge tub. | Sun Home Cold Plunge Pro — Best overall chiller tub | Garage Gym Reviews; BarBend; Men's Fitness | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| BarBend's best indoor cold plunge and Garage Gym Reviews' best outdoor cold plunge; its testers rate it 5 out of 5 for ease of use. | The Plunge (Original) — Best for most people, indoor use | BarBend; Garage Gym Reviews | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| An insulated portable tub that works with bagged ice and no power; Garage Gym Reviews' testers rate it 5 out of 5 for footprint and portability. | The Cold Pod — Best budget ice-only tub | Garage Gym Reviews | One published review (Garage Gym Reviews). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Men's Fitness' best budget cold plunge tub — a vertical, ice-only barrel with a small footprint. | Ice Barrel 300 — Best budget vertical tub | Men's Fitness | One published review (Men's Fitness). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Men's Fitness' best vertical cold plunge tub and Garage Gym Reviews' best vertical pick; vertical tubs suit small spaces and taller users. | Nordic Wave Viking Gen 2 — Best vertical tub | Men's Fitness; Garage Gym Reviews | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Garage Gym Reviews' best hot-and-cold plunge and BarBend's best customisable plunge, with a temperature range from 37 to 104 degrees Fahrenheit. | Renu Therapy Cold Stoic 3.0 — Best hot-and-cold tub | Garage Gym Reviews; BarBend | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Garage Gym Reviews' best smart cold plunge, with a built-in chiller and app control; Cold Plunge Lab also names it its best overall. | Plunge All-In — Best smart tub | Garage Gym Reviews; Cold Plunge Lab | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -58,7 +58,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

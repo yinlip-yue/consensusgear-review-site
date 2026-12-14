@@ -36,7 +36,7 @@ The closing consensus is about trajectory, not product: every one of these lists
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Oct 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 12, 2026.
 
 Sources consulted:
 

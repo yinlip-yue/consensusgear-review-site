@@ -38,7 +38,7 @@ To close: if you run 90 minutes or longer once a week, compression tights deserv
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Nov 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 6, 2026.
 
 Sources consulted:
 

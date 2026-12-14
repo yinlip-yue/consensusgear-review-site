@@ -43,16 +43,16 @@ Three disagreements are worth stating plainly. First, the dress-warmer rule: The
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Patagonia Nano-Air Light Hoody | Best winter running jacket | iRunFar's best winter running jacket at roughly $300, an updated version of a longtime team favourite; full testing of the new lighter version was still to come at publication. (iRunFar) | One published review (iRunFar) |
-| Patagonia Houdini Jacket | Best windbreaker | iRunFar's best windbreaker at roughly $120; wind is often the most severe source of cold when running in winter, and the Houdini is the team's long-used answer. (iRunFar) | One published review (iRunFar) |
-| Tracksmith Brighton Base Layer | Best base layer, splurge | Run to the Finish's best splurge base layer at roughly $100, a soft merino blend that wicks moisture while insulating. (Run to the Finish) | One published review (Run to the Finish) |
-| Rabbit EZ Tee Long-Sleeve | Best base layer, overall | Run to the Finish's best overall base layer at roughly $55; Believe in the Run's tester calls the same shirt one of the softest fabrics known to man. (Run to the Finish; Believe in the Run) | Multiple published reviews |
-| Patagonia Endless Run Tights | Best winter running tights | iRunFar's best winter running tights; for deeper cold the same guide picks the Janji Aurora and Boreal fleece tights as the insulated option. (iRunFar) | One published review (iRunFar) |
-| Trailheads Convertible Zip Mitts | Best gloves for very cold conditions | iRunFar's pick for the coldest conditions, with a zip so a hand can come out for a phone; Pace & Pavement notes the same mitts were tested to -15°F. (iRunFar; Pace & Pavement) | Multiple published reviews |
-| Salomon Speedcross 6 / Speedgoat 7 | Best winter running shoes | iRunFar's winter shoe picks: the Speedcross 6 for all conditions and the Hoka Speedgoat 7 for packed snow, both also available in waterproof Gore-Tex versions. (iRunFar) | One published review (iRunFar) |
-| Kahtoola Exospikes | Best traction for mixed conditions | iRunFar's best traction device for mixed conditions, against the Black Diamond Distance Spike for off-road running. (iRunFar) | One published review (iRunFar) |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| iRunFar's best winter running jacket at roughly $300, an updated version of a longtime team favourite; full testing of the new lighter version was still to come at publication. | Patagonia Nano-Air Light Hoody — Best winter running jacket | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best windbreaker at roughly $120; wind is often the most severe source of cold when running in winter, and the Houdini is the team's long-used answer. | Patagonia Houdini Jacket — Best windbreaker | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Run to the Finish's best splurge base layer at roughly $100, a soft merino blend that wicks moisture while insulating. | Tracksmith Brighton Base Layer — Best base layer, splurge | Run to the Finish | One published review (Run to the Finish). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Run to the Finish's best overall base layer at roughly $55; Believe in the Run's tester calls the same shirt one of the softest fabrics known to man. | Rabbit EZ Tee Long-Sleeve — Best base layer, overall | Run to the Finish; Believe in the Run | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best winter running tights; for deeper cold the same guide picks the Janji Aurora and Boreal fleece tights as the insulated option. | Patagonia Endless Run Tights — Best winter running tights | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's pick for the coldest conditions, with a zip so a hand can come out for a phone; Pace & Pavement notes the same mitts were tested to -15°F. | Trailheads Convertible Zip Mitts — Best gloves for very cold conditions | iRunFar; Pace & Pavement | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's winter shoe picks: the Speedcross 6 for all conditions and the Hoka Speedgoat 7 for packed snow, both also available in waterproof Gore-Tex versions. | Salomon Speedcross 6 / Speedgoat 7 — Best winter running shoes | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best traction device for mixed conditions, against the Black Diamond Distance Spike for off-road running. | Kahtoola Exospikes — Best traction for mixed conditions | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -60,7 +60,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:

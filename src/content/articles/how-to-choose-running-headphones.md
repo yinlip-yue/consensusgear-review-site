@@ -70,7 +70,7 @@ Four disagreements are worth stating plainly. First, which design is best for ru
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of December 14, 2026.
 
 
 Sources consulted:

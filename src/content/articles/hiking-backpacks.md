@@ -38,7 +38,7 @@ By scenario: base weight already under 8 kg and long trails ahead — Zpacks Arc
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of Sep 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of September 24, 2026.
 
 Sources consulted:
 

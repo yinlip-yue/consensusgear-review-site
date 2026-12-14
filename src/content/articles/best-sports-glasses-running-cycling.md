@@ -1,7 +1,7 @@
 ---
 title: "Best Sports Glasses for Running and Cycling"
 description: "Fit comes before optics: glasses that slip when you sweat, fog on a climb or bounce fail whatever the lens. Then match the lens to your light."
-category: "sport"
+category: "tech"
 type: "scenario-ranking"
 author: "Sarah Mitchell"
 date: 2026-12-11T09:30
@@ -53,18 +53,18 @@ The sequence the sources converge on is: decide the light you actually run or ri
 
 ## Evidence table
 
-| Product | Scenario | What reviewers agree on | Evidence |
-| --- | --- | --- | --- |
-| Tifosi Swank Polarized | Bright sun, best value | Treeline Review's best overall: 23 grams, hydrophilic nose pad that grips better as you sweat, polarisation embedded in the lens, and an RX lens option at about $50 to $60. (Treeline Review; The Outdoor Stores) | Multiple published reviews |
-| Tifosi Veloce Fototec | Trail running, changeable light | Treeline Review's best for trail running: 29 grams, TR-90 nylon frame, photochromic polycarbonate lens that adapts to light. (Treeline Review; Shade and Temple) | Multiple published reviews |
-| Oakley Sutro | Multi-sport, full shield | Full-shield coverage at 32 grams with proprietary Prizm lens technology; about $190 to $220 depending on the lens. (Treeline Review; HeWore) | Multiple published reviews |
-| ROKA Oslo | Lightweight, long runs | At 19 grams the lightest on Treeline Review's list, with anti-scratch, hydrophobic and anti-fog coatings; about $220. (Treeline Review) | One published review (Treeline Review) |
-| Smith Wildcat | Running and biking, premium | Treeline Review's best for running and biking: 30 grams, ChromaPop polycarbonate lens, hybrid TR90 and TPU frame; about $217. (Treeline Review; HeWore) | Multiple published reviews |
-| goodr OG | Budget, everyday running | 22 grams, polarised lenses and a no-slip frame coating for about $30; the budget pick across several guides. (Treeline Review; HeWore; OutdoorGearLab) | Multiple published reviews |
-| 100% HyperCraft | Racing, light and secure | OutdoorGearLab's Editors' Choice for running: grippy nose piece, low weight and balance that keep it from bouncing; about $139. (OutdoorGearLab) | One published review (OutdoorGearLab) |
-| Zeal Boone | Best overall, all-round running | iRunFar's best overall running sunglasses at about $160, the testing panel's favourite all-rounder. (iRunFar) | One published review (iRunFar) |
-| Smith Shift Split Mag | Photochromic, premium | iRunFar's best photochromic sunglasses at about $337; also praised by 220 Triathlon's testers. (iRunFar; 220 Triathlon) | Multiple published reviews |
-| Knockaround Fast Lanes | Budget running | iRunFar's best budget running sunglasses; Treeline Review lists the Knockaround Premium Sport at 25 grams for about $38. (iRunFar; Treeline Review) | Multiple published reviews |
+| Conclusion | Model and scenario | Direct supporting sources | Evidence type | Disagreement or limit |
+| --- | --- | --- | --- | --- |
+| Treeline Review's best overall: 23 grams, hydrophilic nose pad that grips better as you sweat, polarisation embedded in the lens, and an RX lens option at about $50 to $60. | Tifosi Swank Polarized — Bright sun, best value | Treeline Review; The Outdoor Stores | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Treeline Review's best for trail running: 29 grams, TR-90 nylon frame, photochromic polycarbonate lens that adapts to light. | Tifosi Veloce Fototec — Trail running, changeable light | Treeline Review; Shade and Temple | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Full-shield coverage at 32 grams with proprietary Prizm lens technology; about $190 to $220 depending on the lens. | Oakley Sutro — Multi-sport, full shield | Treeline Review; HeWore | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| At 19 grams the lightest on Treeline Review's list, with anti-scratch, hydrophobic and anti-fog coatings; about $220. | ROKA Oslo — Lightweight, long runs | Treeline Review | One published review (Treeline Review). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| Treeline Review's best for running and biking: 30 grams, ChromaPop polycarbonate lens, hybrid TR90 and TPU frame; about $217. | Smith Wildcat — Running and biking, premium | Treeline Review; HeWore | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| 22 grams, polarised lenses and a no-slip frame coating for about $30; the budget pick across several guides. | goodr OG — Budget, everyday running | Treeline Review; HeWore; OutdoorGearLab | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| OutdoorGearLab's Editors' Choice for running: grippy nose piece, low weight and balance that keep it from bouncing; about $139. | 100% HyperCraft — Racing, light and secure | OutdoorGearLab | One published review (OutdoorGearLab). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best overall running sunglasses at about $160, the testing panel's favourite all-rounder. | Zeal Boone — Best overall, all-round running | iRunFar | One published review (iRunFar). Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best photochromic sunglasses at about $337; also praised by 220 Triathlon's testers. | Smith Shift Split Mag — Photochromic, premium | iRunFar; 220 Triathlon | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
+| iRunFar's best budget running sunglasses; Treeline Review lists the Knockaround Premium Sport at 25 grams for about $38. | Knockaround Fast Lanes — Budget running | iRunFar; Treeline Review | Multiple published reviews. Whether these are independent tests, brand specifications or restatements is not stated in this row. | No separate disagreement or limit is recorded for this row; any caveat is in the conclusion cell. |
 
 No absolute winner is named. Where the sources do not share one scoring system, combining their scores into a single number would invent a result nobody published.
 
@@ -72,7 +72,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of Dec 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
 
 
 Sources consulted:
