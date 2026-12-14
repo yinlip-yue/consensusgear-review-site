@@ -1,6 +1,6 @@
 ---
 title: "Best Vibrating Foam Rollers, by Scenario"
-description: "Eight sources compared: five speeds and 3 hours, a firm contoured shell, a narrow targeted roller, or a budget five-speed — by scenario."
+description: "Vibrating rollers cost several times a plain one, and the extra benefit is uncertain. Pick by speeds, battery, diameter and firmness for how you roll."
 category: "sport"
 type: "scenario-ranking"
 author: "Ryan Cooper"

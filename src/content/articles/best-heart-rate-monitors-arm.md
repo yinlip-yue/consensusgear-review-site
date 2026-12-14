@@ -1,6 +1,6 @@
 ---
 title: "Best Arm-Based Heart-Rate Monitors, Compared"
-description: "Five arm-based heart-rate monitors compared across eight published reviews: Polar, COROS and Wahoo on accuracy, battery, swimming and price."
+description: "Arm monitors fit those who won't wear a chest strap: close on steady efforts, seconds behind when intensity jumps. They split on battery, swimming and fit."
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"

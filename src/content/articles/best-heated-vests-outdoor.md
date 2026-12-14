@@ -1,6 +1,6 @@
 ---
 title: "Best Heated Vests for Cold Outdoor Days"
-description: "Eight published reviews agree on one thing: judge a heated vest by its high-setting runtime, not the headline hours. The vests, compared by scenario."
+description: "The hours on a heated vest's box are the lowest setting. Judge runtime on high instead, roughly 3 to 5 hours, and match the vest to your cold day."
 category: "tech"
 type: "scenario-ranking"
 author: "Michael Turner"

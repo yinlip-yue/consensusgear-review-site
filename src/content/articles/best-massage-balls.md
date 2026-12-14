@@ -1,6 +1,6 @@
 ---
 title: "Best Massage Balls for Runners, by Scenario"
-description: "Eight roundups agree on the basics: a firm 2.5-inch ball covers most knots, softer balls suit bony spots, and no lab test ranks them."
+description: "Match the ball to the spot, not to hardness: a firm 2.5-inch ball covers most knots, softer or larger ones suit bony spots. No lab test ranks them."
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"

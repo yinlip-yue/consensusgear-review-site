@@ -1,6 +1,6 @@
 ---
 title: "Blister Prevention and Care: What Actually Works"
-description: "Eight published guides agree: prevention beats treatment, tape the hot spot before it blisters, and a hydrocolloid cover is what heals one that forms."
+description: "Treat the hot spot as the moment that matters: stop and tape it before a blister forms. Once one does, a hydrocolloid cover and an intact roof heal it."
 category: "sport"
 type: "buying-guide"
 author: "Anna Weber"

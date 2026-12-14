@@ -1,6 +1,6 @@
 ---
 title: "Best Running Safety Lights for Night Running"
-description: "Eight published roundups agree: seeing and being seen are two different jobs, 500 lumens is the chest-light standard, and the Tracer2 is the benchmark."
+description: "Night running is two jobs: lighting the ground and being seen from every direction. A chest light handles the first, a light-up vest or bands the second."
 category: "tech"
 type: "scenario-ranking"
 author: "Daniel Brooks"

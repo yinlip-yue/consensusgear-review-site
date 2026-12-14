@@ -1,6 +1,6 @@
 ---
 title: "Best Sunscreen for Outdoor Athletes, by Scenario"
-description: "Eight published roundups agree: 80-minute water resistance beats a bigger SPF number, non-drip formulas save your eyes, and sticks win on the face."
+description: "Read water resistance before the SPF: 80 minutes matters more than SPF 70 on sweaty miles. Non-drip formulas save your eyes; sticks suit the face."
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"

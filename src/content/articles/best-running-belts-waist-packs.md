@@ -1,6 +1,6 @@
 ---
 title: "Best Running Belts and Waist Packs, by Scenario"
-description: "Eight published guides agree: bounce is the deciding test, and fit sets it, not brand. Naked wins on capacity, FlipBelt on simplicity."
+description: "Bounce is the first test, and correct sizing sets it more than the brand. Then match capacity to the run, from phone-only jogs to long runs without a vest."
 category: "sport"
 type: "scenario-ranking"
 author: "David Coleman"

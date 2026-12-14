@@ -1,6 +1,6 @@
 ---
 title: "Best Resistance Bands for Runners' Strength Work, by Scenario"
-description: "Eight published guides agree on the shape of a good band kit: loops for hips and glutes, tubes for rows, and ratings you cannot compare across brands."
+description: "Start with the moves: mini loops for hips and glutes, long loops for pull-ups, tubes for rows. Pound ratings are each maker's own and not comparable."
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"

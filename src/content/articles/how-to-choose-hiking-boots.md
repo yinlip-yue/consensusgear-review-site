@@ -1,6 +1,6 @@
 ---
 title: "How to Choose Hiking Boots"
-description: "Eight guides agree on the order: terrain and load first, then leather vs synthetic, waterproofing, fit and break-in. The numbers and the disagreements."
+description: "Name the terrain and load before the boot. Then choose leather or synthetic and waterproofing; fit and break-in come last, and the guides disagree there."
 category: "outdoor"
 type: "buying-guide"
 author: "Anna Weber"

@@ -1,6 +1,6 @@
 ---
 title: "Best Winter Running Gloves, by Scenario"
-description: "Ten published reviews agree: mittens beat gloves in deep cold, windproofing matters more than insulation, and touchscreen fingers are now standard."
+description: "Mittens or gloves first: mittens keep fingers warmer because they share heat. Windproofing beats insulation on most runs; convertibles keep dexterity."
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"

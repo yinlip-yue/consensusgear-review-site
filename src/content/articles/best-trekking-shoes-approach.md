@@ -1,6 +1,6 @@
 ---
 title: "Best Approach Shoes for Hiking and Scrambling"
-description: "Eight published reviews on approach shoes: the La Sportiva TX4 Evo leads for all-round use, the TX Guide for technical rock, and fit decides the rest."
+description: "Approach shoes split hiking comfort and climbing grip. Scrambling favours sticky rubber and edging; long walk-ins with a pack favour comfort. Fit decides."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Laura Bennett"

@@ -1,6 +1,6 @@
 ---
 title: "Best Sports Bands for Recovery Tracking, Compared"
-description: "Eight published comparisons agree: Oura leads on overnight HRV evidence, WHOOP on coaching, Garmin on owning the device outright. The costs, compared."
+description: "WHOOP, Oura and Garmin promise the same recovery number from secret formulas. They split on overnight HRV evidence, coaching, and renting versus owning."
 category: "tech"
 type: "comparison"
 author: "Michael Turner"

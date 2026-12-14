@@ -1,6 +1,6 @@
 ---
 title: "Best Electrolyte Drinks for Running, Compared"
-description: "Eight published comparisons agree: choose by sodium per serving, not by flavour. LMNT leads on sodium, Nuun on value, Skratch on fuel-plus-sodium."
+description: "Runs under about an hour rarely need a mix. For long or hot runs, compare sodium per serving, which spans 55 mg to 1,000 mg, and whether you need fuel too."
 category: "sport"
 type: "comparison"
 author: "Ryan Cooper"

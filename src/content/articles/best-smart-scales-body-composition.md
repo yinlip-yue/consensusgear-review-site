@@ -1,6 +1,6 @@
 ---
 title: "Best Smart Scales for Tracking Body Composition, Compared"
-description: "Eight published reviews on smart scales: Withings leads on accuracy and apps, Renpho and Wyze win on price — body fat is a trend, not a lab result."
+description: "Weight accuracy is solved; body fat is not, with scales off from DEXA by 3% to 12%. Read body-fat numbers as a trend over weeks, not a lab result."
 category: "tech"
 type: "comparison"
 author: "Marcus Lee"

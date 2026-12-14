@@ -1,6 +1,6 @@
 ---
 title: "How to Build a Lightweight Hiking Kit Without Buying Everything Twice"
-description: "Nine published guides agree on the order: weigh what you own, fix the Big Three first, and buy the pack last. The weight targets, compared."
+description: "Avoid buying twice: weigh what you already own before shopping. Lighten the Big Three - shelter, sleep system and pack - first, and buy the pack last."
 category: "outdoor"
 type: "buying-guide"
 author: "David Coleman"

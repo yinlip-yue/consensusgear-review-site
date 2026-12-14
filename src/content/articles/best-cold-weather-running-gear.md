@@ -1,6 +1,6 @@
 ---
 title: "Best Cold-Weather Running Gear, by Scenario"
-description: "Nine guides agree on the system: a sweat-wicking base layer, insulation, a wind shell, and warm hands, head and feet — sized by temperature."
+description: "Dress for the temperature you reach once moving, not the one at the door: a wicking base, insulation and a wind shell, plus warm hands, head and feet."
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"

@@ -1,6 +1,6 @@
 ---
 title: "How to Choose Compression Tights: Graduated Compression, Fit, and When They Help"
-description: "Eight published guides agree on the basics: buy by graduated compression in mmHg, measure first, and match the tight to the run. The fit rules, compared."
+description: "Split tights by graduated compression in mmHg first, then measure in the morning: size is the compression. One that slips or chafes won't help."
 category: "sport"
 type: "buying-guide"
 author: "Daniel Brooks"

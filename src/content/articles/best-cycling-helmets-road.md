@@ -1,6 +1,6 @@
 ---
 title: "Best Road Cycling Helmets, by Scenario"
-description: "Eight helmet roundups agree on the essentials: a certified shell, rotational protection, ventilation that suits your riding, and a fit that stays put."
+description: "Treat a road helmet as safety gear first: a certified shell and rotational-impact protection. Then choose ventilation or aero by how and where you ride."
 category: "sport"
 type: "scenario-ranking"
 author: "Daniel Brooks"

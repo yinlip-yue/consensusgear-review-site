@@ -1,6 +1,6 @@
 ---
 title: "Best Sleep Trackers for Recovery, Compared"
-description: "Eight published reviews on sleep trackers: Oura leads on staging accuracy, WHOOP on recovery coaching, and no consumer device matches a sleep lab."
+description: "Wearables track total sleep time well but sleep stages much less well. Rings, watches, bands and mats then split on data, comfort and subscriptions."
 category: "tech"
 type: "comparison"
 author: "Emily Carter"

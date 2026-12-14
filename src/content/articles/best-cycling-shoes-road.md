@@ -1,6 +1,6 @@
 ---
 title: "Best Road Cycling Shoes, by Scenario"
-description: "Eight shoe roundups agree on the trade-off: stiffness for power transfer against comfort and walkability, with fit deciding more than price."
+description: "Stiffness wins races; comfort wins long days. A carbon sole sends more power to the bike, a softer sole spares your feet, and fit decides more than price."
 category: "sport"
 type: "scenario-ranking"
 author: "Michael Turner"

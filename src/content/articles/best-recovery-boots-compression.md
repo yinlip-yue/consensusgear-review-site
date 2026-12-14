@@ -1,6 +1,6 @@
 ---
 title: "Best Recovery Boots (Pneumatic Compression) for Runners, by Scenario"
-description: "Eight published guides agree: Normatec 3 is the benchmark, hose-free boots are the convenience upgrade, and budget boots cover the same job for far less."
+description: "Hosed or hose-free, four chambers or five, about $100 or $1,100: Normatec 3 is the benchmark, and budget boots do the basic job for far less."
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"

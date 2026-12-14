@@ -1,6 +1,6 @@
 ---
 title: "Best Compression Arm Sleeves for Running"
-description: "Eight published roundups agree: UPF 50+ is the baseline, silicone grip stops the slide, and the best sleeve depends on sun, cold or compression."
+description: "Arm sleeves serve sun, cold or light compression differently. Look for UPF 50+ as the baseline, and a silicone grip band if sleeves slide down mid-run."
 category: "sport"
 type: "scenario-ranking"
 author: "Ryan Cooper"

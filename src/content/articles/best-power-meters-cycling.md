@@ -1,6 +1,6 @@
 ---
 title: "Best Cycling Power Meters, Compared"
-description: "Pedals, cranks or spiders? Eight guides agree the right power meter depends on your bikes, your cleats and your budget — not the headline accuracy."
+description: "Pedals move between bikes, a single-sided crank is the cheapest way in, and a spider suits one race bike. Nearly every meter claims +/-1% accuracy."
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"

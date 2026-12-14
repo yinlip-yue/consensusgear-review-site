@@ -1,6 +1,6 @@
 ---
 title: "Best Calf Sleeves for Running, by Scenario"
-description: "Eight roundups agree: 20-30 mmHg graduated compression is the firm standard, CEP sets it, and the right sleeve depends on heat, shin splints or budget."
+description: "Pick the pressure band before the brand: 20-30 mmHg is firm, 15-25 easier all day. Then match the sleeve to heat, shin splints or budget, and measure."
 category: "sport"
 type: "scenario-ranking"
 author: "David Coleman"

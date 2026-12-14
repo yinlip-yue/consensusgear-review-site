@@ -1,6 +1,6 @@
 ---
 title: "How to Choose Running Headphones"
-description: "Nine published guides compare in-ear, open-ear and bone-conduction running headphones on awareness, fit and sweat resistance, and where they disagree."
+description: "Decide how much of the outside you need to hear: sealed in-ear buds for the gym, open-ear or bone conduction outdoors. Fit and sweat resistance follow."
 category: "tech"
 type: "buying-guide"
 author: "Chris Donovan"

@@ -1,6 +1,6 @@
 ---
 title: "Best Massage Sticks (Roller Sticks) for Runners"
-description: "Eight published roundups agree: foam beats beads for comfort, a rigid core beats a bendy one for pressure, and length decides where a stick works."
+description: "Surface first: a foam tube is the comfort pick, beads go deeper. A rigid core lets you lean in, and length decides whether it reaches your back."
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
