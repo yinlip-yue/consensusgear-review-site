@@ -1,33 +1,24 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
-import authorsData from '../../data/author-bios.json';
-
-const articles = await getCollection('articles');
-const counts = {};
-for (const a of articles) counts[a.data.author] = (counts[a.data.author] ?? 0) + 1;
-const slug = (name) => name.toLowerCase().replace(/\s+/g, '-');
+import { SITE } from '../../config';
 ---
 <BaseLayout
-  title="Editors"
-  description="The ten editors at ConsensusGear. Each synthesis names the editor who prepared it."
+  title="ConsensusGear Research Desk"
+  description="ConsensusGear articles are written by the ConsensusGear Research Desk as syntheses of published reviews, not hands-on tests."
 >
-  <h1>Editors</h1>
+  <h1>ConsensusGear Research Desk</h1>
   <p class="lede">
-    Ten editors prepare the syntheses on this site. Each article names the
-    editor who read the published reviews, compared them, and wrote the
-    summary. Nothing here is a hands-on test by us.
+    Articles on this site are credited to the ConsensusGear Research Desk.
+    They are syntheses of published reviews, not hands-on tests.
   </p>
-  <ul>
-    {authorsData.authors.map((a) => (
-      <li>
-        <p>
-          <strong><a href={`/authors/${slug(a.name)}/`}>{a.name}</a></strong>
-          {' '}· {counts[a.name] ?? 0} {counts[a.name] === 1 ? 'synthesis' : 'syntheses'}
-        </p>
-        <p>{a.bio}</p>
-      </li>
-    ))}
-  </ul>
+  <p>
+    The desk reads published reviews, compares where they agree and disagree,
+    and writes one summary for a given situation. It does not claim personal
+    testing, and it does not present individual editor personas.
+  </p>
+  <p>
+    Questions and corrections: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+    or the <a href="/contact/">contact page</a>.
+  </p>
   <p><a href="/method/">Our method →</a></p>
 </BaseLayout>

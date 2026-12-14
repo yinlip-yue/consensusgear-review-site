@@ -18,7 +18,8 @@ const catLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
 const typeLabel = ARTICLE_TYPES.find((t) => t.slug === type)?.label ?? type;
 const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 const timeLabel = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
-const authorSlug = author.toLowerCase().replace(/\s+/g, '-');
+// 2026-12-11 09:30 was a same-day batch. Do not show a shared clock time.
+const batchDay = date.getFullYear() === 2026 && date.getMonth() === 11 && date.getDate() === 11 && date.getHours() === 9 && date.getMinutes() === 30;
 ---
 <article class="card" data-category={category}>
   {heroImage && (
@@ -30,7 +31,7 @@ const authorSlug = author.toLowerCase().replace(/\s+/g, '-');
   <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
   <p>{description}</p>
   <div class="meta">
-    By <a href={`/authors/${authorSlug}/`}>{author}</a> · {dateLabel} · {timeLabel}
+    By <a href="/authors/">ConsensusGear Research Desk</a> · {dateLabel}{batchDay ? '' : ` · ${timeLabel}`}
   </div>
   <div>
     {ownBrand && <span class="badge">Own / related product</span>}

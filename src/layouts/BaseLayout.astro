@@ -34,7 +34,7 @@ const jsonLd = {
   description,
   url: canonical,
   inLanguage: SITE.locale,
-  ...(author ? { author: { '@type': 'Person', name: author } } : {}),
+  ...(author ? { author: { '@type': 'Organization', name: author } } : {}),
   publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
   ...(datePublished ? { datePublished } : {}),
   ...(dateModified ? { dateModified } : {}),
@@ -91,7 +91,7 @@ const pageKey = (() => {
       <p>
         Contact: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
         &nbsp;·&nbsp; <a href="/contact/">Contact page</a>
-        &nbsp;·&nbsp; <a href="/authors/">Editors</a>
+        &nbsp;·&nbsp; <a href="/authors/">Research Desk</a>
         &nbsp;·&nbsp; <a href="/method/#corrections">Corrections log</a>
       </p>
       <p>© 2026 {SITE.name}. Sources are credited with links in each article.</p>
