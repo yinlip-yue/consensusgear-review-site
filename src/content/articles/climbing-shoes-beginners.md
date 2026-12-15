@@ -4,7 +4,7 @@ description: "Rental shoes survive beginners; they don't serve them. Your first 
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-10-12T15:26
+date: 2026-12-01T15:35
 sourcesCount: 3
 heroImage: "/images/climbing-shoes.jpg"
 heroAlt: "Pair of beginner climbing shoes resting on a gym mat in front of a bouldering wall"
@@ -36,7 +36,7 @@ The closing consensus is about trajectory, not product: every one of these lists
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 12, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of December 1, 2026.
 
 Sources consulted:
 

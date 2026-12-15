@@ -4,7 +4,7 @@ description: "Vibrating rollers cost several times a plain one, and the extra be
 category: "sport"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-12-12T09:30
+date: 2026-12-02T09:10
 heroImage: "/images/best-foam-rollers-vibration.jpg"
 heroAlt: "Bare feet and calves resting on a black foam roller on an orange mat"
 scenario: "Best for deep-tissue work"
@@ -56,7 +56,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 12, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 2, 2026.
 
 
 Sources consulted:

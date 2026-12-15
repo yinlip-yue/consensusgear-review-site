@@ -4,7 +4,7 @@ description: "Arm monitors fit those who won't wear a chest strap: close on stea
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"
-date: 2026-12-11T09:30
+date: 2026-10-27T11:02
 sourcesCount: 8
 heroImage: "/images/best-heart-rate-monitors-arm.jpg"
 heroAlt: "A smartwatch on a wrist showing fitness data during an outdoor workout, running shoes visible on grass"
@@ -61,7 +61,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 27, 2026.
 
 
 Sources consulted:

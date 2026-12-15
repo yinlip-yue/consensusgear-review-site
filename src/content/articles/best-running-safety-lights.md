@@ -4,7 +4,7 @@ description: "Night running is two jobs: lighting the ground and being seen from
 category: "tech"
 type: "scenario-ranking"
 author: "Daniel Brooks"
-date: 2026-12-11T09:30
+date: 2026-11-20T19:52
 scenario: "Best for unlit roads"
 sourcesCount: 8
 heroImage: "/images/best-running-safety-lights.jpg"
@@ -69,7 +69,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 20, 2026.
 
 
 Sources consulted:

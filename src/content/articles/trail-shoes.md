@@ -4,7 +4,7 @@ description: "The same trail shoe can be brilliant on dry dirt and a skating rin
 category: "outdoor"
 type: "scenario-ranking"
 author: "Michael Turner"
-date: 2026-11-17T14:08
+date: 2026-11-09T08:42
 sourcesCount: 3
 heroImage: "/images/trail-shoes.jpg"
 heroAlt: "Trail running shoes on a rocky mountain path with peaks behind"
@@ -42,7 +42,7 @@ Finally, road-to-trail: if home is pavement and the park is dirt, you don't need
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 17, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 9, 2026.
 
 Sources consulted:
 

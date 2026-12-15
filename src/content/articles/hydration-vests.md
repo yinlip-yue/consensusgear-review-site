@@ -4,7 +4,7 @@ description: "Never size up and grow into a hydration vest: too big bounces, too
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-11-18T17:22
+date: 2026-10-22T12:14
 sourcesCount: 3
 heroImage: "/images/hydration-vest.jpg"
 heroAlt: "Trail runner wearing a hydration vest with front soft flasks"
@@ -36,7 +36,7 @@ By distance to close: under 15K with support, a belt or 5L vest suffices. 15–5
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 18, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 22, 2026.
 
 Sources consulted:
 

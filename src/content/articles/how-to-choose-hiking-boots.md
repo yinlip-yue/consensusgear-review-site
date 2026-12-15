@@ -4,7 +4,7 @@ description: "Name the terrain and load before the boot. Then choose leather or 
 category: "outdoor"
 type: "buying-guide"
 author: "Anna Weber"
-date: 2026-12-14T09:30
+date: 2026-10-12T13:24
 heroImage: "/images/how-to-choose-hiking-boots.jpg"
 heroAlt: "A hiking boot stepping over a fallen log on a forest trail"
 sourcesCount: 8
@@ -50,7 +50,7 @@ Three disagreements are worth stating plainly. First, ankle support: REI, Switch
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 14, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 12, 2026.
 
 
 Sources consulted:

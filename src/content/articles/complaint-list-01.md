@@ -4,7 +4,7 @@ description: "Five complaints athletes and hikers keep repeating — braces that
 category: "complaint-list"
 type: "complaint-list"
 author: "Michael Turner"
-date: 2026-12-10T16:35
+date: 2026-10-05T17:37
 sourcesCount: 11
 heroImage: "/images/complaint-list-01.jpg"
 heroAlt: "Exhausted athlete bent over with both hands gripping his knees after a run"
@@ -98,7 +98,7 @@ Five complaints, each worth checking against what current products already do. S
 
 ## Method & Sources
 
-Synthesis of 11 published reviews. Not hands-on tested. Data as of December 10, 2026.
+Synthesis of 11 published reviews. Not hands-on tested. Data as of October 5, 2026.
 
 This list compiles complaints documented in published reviews, user reviews, forums and advice guides. It is not a statistical market survey, and the titles are edited for readability rather than verbatim user quotes.
 

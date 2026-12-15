@@ -4,7 +4,7 @@ description: "Mittens or gloves first: mittens keep fingers warmer because they 
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-12-11T09:30
+date: 2026-10-25T09:36
 scenario: "Best for sub-zero runs"
 sourcesCount: 10
 heroImage: "/images/best-running-gloves-winter.jpg"
@@ -65,7 +65,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 10 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 10 published reviews. Not hands-on tested. Data as of October 25, 2026.
 
 
 Sources consulted:

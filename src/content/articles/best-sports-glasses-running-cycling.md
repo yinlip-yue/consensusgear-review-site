@@ -4,7 +4,7 @@ description: "Fit comes before optics: glasses that slip when you sweat, fog on 
 category: "tech"
 type: "scenario-ranking"
 author: "Sarah Mitchell"
-date: 2026-12-11T09:30
+date: 2026-11-19T12:07
 heroImage: "/images/best-sports-glasses-running-cycling.jpg"
 heroAlt: "Modern sports sunglasses with blue lenses resting on a dark surface"
 scenario: "Best for bright sun and trail running"
@@ -72,7 +72,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 19, 2026.
 
 
 Sources consulted:

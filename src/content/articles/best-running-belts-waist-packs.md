@@ -4,7 +4,7 @@ description: "Bounce is the first test, and correct sizing sets it more than the
 category: "sport"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-12-11T09:30
+date: 2026-10-30T18:09
 heroImage: "/images/best-running-belts-waist-packs.jpg"
 heroAlt: "Runner holding a phone and a water bottle after crossing a finish line"
 scenario: "Best for long runs without a vest"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 30, 2026.
 
 
 Sources consulted:

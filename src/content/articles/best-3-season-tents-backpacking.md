@@ -4,7 +4,7 @@ description: "Three-season backpacking tents ranked by trip type — ultralight 
 category: "outdoor"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-12-09T14:30
+date: 2026-11-07T15:08
 scenario: "Best for two-person backpacking"
 sourcesCount: 8
 heroImage: "/images/hero-outdoor.jpg"
@@ -67,7 +67,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 9, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 7, 2026.
 
 
 Sources consulted:

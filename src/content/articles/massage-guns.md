@@ -4,7 +4,7 @@ description: "Massage guns are the easiest recovery purchase to get wrong: pages
 category: "tech"
 type: "scenario-ranking"
 author: "Chris Donovan"
-date: 2026-10-28T14:23
+date: 2026-11-08T09:55
 sourcesCount: 5
 heroImage: "/images/massage-gun.webp"
 heroAlt: "Athlete using a percussion massage gun on his thigh"
@@ -56,7 +56,7 @@ So the conclusion returns to scenario, as it should. Everyday relaxation: Prime.
 
 ## Method & Sources
 
-Synthesis of 5 published reviews. Not hands-on tested. Data as of October 28, 2026.
+Synthesis of 5 published reviews. Not hands-on tested. Data as of November 8, 2026.
 
 Sources consulted:
 

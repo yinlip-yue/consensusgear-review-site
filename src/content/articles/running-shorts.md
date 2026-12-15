@@ -4,7 +4,7 @@ description: "Chafed thighs and a phone somersaulting in a pocket ruin long runs
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
-date: 2026-11-16T10:21
+date: 2026-11-21T19:42
 sourcesCount: 3
 heroImage: "/images/running-shorts.jpg"
 heroAlt: "Marathon runner in 2-in-1 shorts at race pace"
@@ -40,7 +40,7 @@ By scenario: long runs with phone and fuel — Janji or a belt-style short. Ever
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 16, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 21, 2026.
 
 Sources consulted:
 

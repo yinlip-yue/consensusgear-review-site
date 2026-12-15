@@ -4,7 +4,7 @@ description: "Match the ball to the spot, not to hardness: a firm 2.5-inch ball 
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
-date: 2026-12-11T09:30
+date: 2026-10-29T14:28
 heroImage: "/images/best-massage-balls.jpg"
 heroAlt: "A bare foot rolling over a small massage roller on rocks"
 scenario: "Best for targeted knots"
@@ -56,7 +56,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 29, 2026.
 
 
 Sources consulted:

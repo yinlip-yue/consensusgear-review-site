@@ -4,7 +4,7 @@ description: "Split tights by graduated compression in mmHg first, then measure 
 category: "sport"
 type: "buying-guide"
 author: "Daniel Brooks"
-date: 2026-12-11T09:30
+date: 2026-11-18T08:53
 heroImage: "/images/how-to-choose-compression-tights.jpg"
 heroAlt: "Woman in brown leggings mid-stride while running outdoors under a blue sky"
 sourcesCount: 8
@@ -65,7 +65,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 18, 2026.
 
 
 Sources consulted:

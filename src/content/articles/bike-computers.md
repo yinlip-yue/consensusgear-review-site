@@ -4,7 +4,7 @@ description: "A bike computer is really an ecosystem purchase: Garmin sells dept
 category: "tech"
 type: "comparison"
 author: "Ryan Cooper"
-date: 2026-11-16T09:41
+date: 2026-11-04T18:14
 sourcesCount: 3
 heroImage: "/images/bike-computer.jpg"
 heroAlt: "Cyclist tapping a GPS bike computer mounted on road bike handlebars"
@@ -42,7 +42,7 @@ By scenario, then: already living in Garmin Connect — an Edge, sized by screen
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 16, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 4, 2026.
 
 Sources consulted:
 

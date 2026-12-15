@@ -4,7 +4,7 @@ description: "Product pages speak a special language of numbers and units. This 
 category: "tech"
 type: "explainer"
 author: "David Coleman"
-date: 2026-09-03T10:27
+date: 2026-11-03T11:02
 sourcesCount: 11
 heroImage: "/images/boa-dial.jpg"
 heroAlt: "Close-up of two BOA dials on a white cycling shoe"
@@ -48,7 +48,7 @@ To close the five: mmHg is a tier plus a profile, BOA is a closure not a perform
 
 ## Method & Sources
 
-Synthesis of 11 published reviews. Not hands-on tested. Data as of September 3, 2026.
+Synthesis of 11 published reviews. Not hands-on tested. Data as of November 3, 2026.
 
 Sources consulted:
 

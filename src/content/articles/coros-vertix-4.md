@@ -4,7 +4,7 @@ description: "The COROS Vertix 4 has a 3,500-nit AMOLED display, free satellite 
 category: "tech"
 type: "new-product-intro"
 author: "David Coleman"
-date: 2026-12-10T17:01
+date: 2026-10-28T18:31
 sourcesCount: 7
 heroImage: "/images/coros-vertix-4.jpg"
 heroAlt: "Trail runner competing in a mountain marathon, the kind of long day in the hills the COROS Vertix 4 is built for"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 7 published reviews. Not hands-on tested. Data as of December 10, 2026.
+Synthesis of 7 published reviews. Not hands-on tested. Data as of October 28, 2026.
 
 Two of the seven are COROS's official product page and launch announcement; the other five are independent sources (1 in-depth review, 4 launch coverage / early reviews). Manufacturer claims are labelled as such in the text; prices are as stated by the sources at the time of writing and vary by region and season.
 

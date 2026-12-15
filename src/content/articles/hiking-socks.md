@@ -4,7 +4,7 @@ description: "Darn Tough or Smartwool? The two were never competing at the same 
 category: "outdoor"
 type: "comparison"
 author: "David Coleman"
-date: 2026-11-12T10:03
+date: 2026-11-22T17:06
 sourcesCount: 3
 heroImage: "/images/hiking-socks.jpg"
 heroAlt: "Merino hiking socks laid out with boots before a trek"
@@ -52,7 +52,7 @@ Closing advice: don't agonise over brand for a first pair — choose by trip. Th
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 12, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 22, 2026.
 
 Sources consulted:
 

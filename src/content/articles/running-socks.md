@@ -4,7 +4,7 @@ description: "When a long run ends in blisters, most people blame the shoes. The
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-11-09T13:24
+date: 2026-10-15T17:47
 sourcesCount: 3
 heroImage: "/images/running-socks.jpg"
 heroAlt: "Runner's feet in technical running socks and shoes, close up"
@@ -48,7 +48,7 @@ One premise every reviewer shares to close: socks cannot rescue a bad fit. If yo
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 9, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 15, 2026.
 
 Sources consulted:
 

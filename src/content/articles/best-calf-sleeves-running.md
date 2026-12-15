@@ -4,7 +4,7 @@ description: "Narrow by preferred squeeze, weather and size, then compare labell
 category: "sport"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-12-11T09:30
+date: 2026-10-03T18:40
 scenario: "Best for long runs"
 sourcesCount: 9
 heroImage: "/images/best-calf-sleeves-running.jpg"
@@ -75,7 +75,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of October 3, 2026.
 
 
 Sources consulted:

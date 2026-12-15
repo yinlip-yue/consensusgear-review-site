@@ -4,7 +4,7 @@ description: "Hosed or hose-free, four chambers or five, about $100 or $1,100: N
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-12-11T09:30
+date: 2026-10-20T10:18
 heroImage: "/images/best-recovery-boots-compression.jpg"
 heroAlt: "Close-up of a leg resting on a black foam roller for muscle recovery"
 scenario: "Best for post-race recovery at home"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 20, 2026.
 
 
 Sources consulted:

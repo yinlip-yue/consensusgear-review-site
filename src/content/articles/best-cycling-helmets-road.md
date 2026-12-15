@@ -4,7 +4,7 @@ description: "Treat a road helmet as safety gear first: a certified shell and ro
 category: "sport"
 type: "scenario-ranking"
 author: "Daniel Brooks"
-date: 2026-12-11T09:30
+date: 2026-10-06T15:06
 heroImage: "/images/best-cycling-helmets-road.jpg"
 heroAlt: "A road cyclist in an orange helmet riding a road bike on a sunny country road"
 scenario: "Best for hot-weather road rides"
@@ -58,7 +58,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 6, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "Smart-ring sensors have largely converged, so the real choice is w
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"
-date: 2026-10-26T11:18
+date: 2026-10-08T19:55
 sourcesCount: 3
 heroImage: "/images/smart-ring.jpg"
 heroAlt: "Close-up of a black smart ring worn on a finger outdoors"
@@ -42,7 +42,7 @@ For athletes, one honest limit applies to the whole category: a ring is a recove
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 26, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 8, 2026.
 
 Sources consulted:
 

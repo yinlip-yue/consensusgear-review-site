@@ -4,7 +4,7 @@ description: "Cold hands end more ski days than tired legs. Heated gloves fix th
 category: "outdoor"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-11-17T09:31
+date: 2026-11-11T09:23
 sourcesCount: 3
 heroImage: "/images/heated-gloves.jpg"
 heroAlt: "Skier gripping poles wearing black heated gloves, snowy peaks behind"
@@ -38,7 +38,7 @@ Practical closing notes the roundups share: batteries are proprietary, so a spar
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 17, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 11, 2026.
 
 Sources consulted:
 

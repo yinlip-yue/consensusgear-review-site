@@ -4,7 +4,7 @@ description: "Lightweight boots now look and feel like running shoes and weigh h
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-10-09T11:26
+date: 2026-11-16T14:00
 sourcesCount: 3
 heroImage: "/images/hiking-boots.jpg"
 heroAlt: "Lightweight hiking boots on a mountain trail"
@@ -36,7 +36,7 @@ By scenario: day hikes and light loads — Moab Speed 2. Sensitive soles wanting
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 9, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 16, 2026.
 
 Sources consulted:
 

@@ -4,7 +4,7 @@ description: "Many races ban in-ear headphones, so you can hear marshals and tra
 category: "tech"
 type: "scenario-ranking"
 author: "Sarah Mitchell"
-date: 2026-10-22T15:07
+date: 2026-10-16T09:08
 sourcesCount: 3
 heroImage: "/images/headphones.jpg"
 heroAlt: "Bone-conduction headphones worn by a runner"
@@ -40,7 +40,7 @@ By scenario: road running and racing — the OpenRun Pro 2 by default, the OpenR
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 22, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 16, 2026.
 
 Sources consulted:
 

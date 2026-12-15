@@ -4,7 +4,7 @@ description: "Over-marketed and lab-tested to death, compression tights won't ma
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"
-date: 2026-11-06T09:17
+date: 2026-10-07T13:32
 sourcesCount: 3
 heroImage: "/images/compression-tights-run.jpg"
 heroAlt: "Runner in full-length compression tights on a track"
@@ -38,7 +38,7 @@ To close: if you run 90 minutes or longer once a week, compression tights deserv
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 6, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 7, 2026.
 
 Sources consulted:
 

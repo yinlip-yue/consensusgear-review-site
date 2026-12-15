@@ -4,7 +4,7 @@ description: "Ignore the headline lumens: usually a short boost, not a running m
 category: "outdoor"
 type: "scenario-ranking"
 author: "Marcus Lee"
-date: 2026-12-11T09:30
+date: 2026-11-25T12:39
 heroImage: "/images/best-headlamps-trail-running.jpg"
 heroAlt: "Hiker illuminating a dark trail with a headlamp at night"
 scenario: "Best for night trail running"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 25, 2026.
 
 
 Sources consulted:

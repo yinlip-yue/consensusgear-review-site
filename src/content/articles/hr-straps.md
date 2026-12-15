@@ -4,7 +4,7 @@ description: "Wrist heart rate is “accurate enough now” — until interval d
 category: "tech"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-10-19T14:27
+date: 2026-11-01T16:03
 sourcesCount: 3
 heroImage: "/images/hr-strap.jpg"
 heroAlt: "Athlete wearing a heart-rate chest strap during training"
@@ -38,7 +38,7 @@ By scenario: accuracy-first and ecosystem-neutral — Polar H10. Garmin owner wa
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 19, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 1, 2026.
 
 Sources consulted:
 

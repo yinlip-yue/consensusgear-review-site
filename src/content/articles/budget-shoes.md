@@ -4,7 +4,7 @@ description: "Under $100 still buys a shoe you can run in — if you know the tw
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
-date: 2026-11-14T11:47
+date: 2026-10-21T08:17
 sourcesCount: 3
 heroImage: "/images/budget-shoes.jpg"
 heroAlt: "A pair of affordable everyday running shoes"
@@ -36,7 +36,7 @@ By scenario, then: a first real running shoe on a hard budget — the 680 or Coh
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 14, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 21, 2026.
 
 Sources consulted:
 

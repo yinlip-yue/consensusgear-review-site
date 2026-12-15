@@ -4,7 +4,7 @@ description: "Your stock insole is a sock with delusions of grandeur. For runner
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-09-28T14:44
+date: 2026-11-30T12:25
 sourcesCount: 3
 heroImage: "/images/insoles.jpg"
 heroAlt: "Runner sliding a blue aftermarket insole into a white running shoe"
@@ -38,7 +38,7 @@ Finally, the caveat the clinical source insists on and we will not soften: the c
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of September 28, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 30, 2026.
 
 Sources consulted:
 

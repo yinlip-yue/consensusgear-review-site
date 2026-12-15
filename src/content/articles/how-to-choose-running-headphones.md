@@ -4,7 +4,7 @@ description: "Decide how much of the outside you need to hear: sealed in-ear bud
 category: "tech"
 type: "buying-guide"
 author: "Chris Donovan"
-date: 2026-12-14T11:00
+date: 2026-10-09T14:37
 heroImage: "/images/how-to-choose-running-headphones.jpg"
 heroAlt: "A woman running along a city street with wired earphones, with parked cars and scooters beside her"
 sourcesCount: 9
@@ -70,7 +70,7 @@ Four disagreements are worth stating plainly. First, which design is best for ru
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 14, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of October 9, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "Brands say compression socks make you faster; labs say essentially
 category: "sport"
 type: "scenario-ranking"
 author: "Anna Weber"
-date: 2026-11-08T15:41
+date: 2026-10-14T12:25
 sourcesCount: 3
 heroImage: "/images/compression-socks.jpg"
 heroAlt: "Runner's calves in tall compression socks during a run"
@@ -42,7 +42,7 @@ By scenario: serious training and racing — CEP Core Run. Everyday training com
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 8, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 14, 2026.
 
 Sources consulted:
 

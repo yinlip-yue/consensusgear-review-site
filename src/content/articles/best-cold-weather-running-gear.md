@@ -4,7 +4,7 @@ description: "Dress for the temperature you reach once moving, not the one at th
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"
-date: 2026-12-11T09:30
+date: 2026-11-28T15:20
 heroImage: "/images/best-cold-weather-running-gear.jpg"
 heroAlt: "Two runners in winter layers jogging on a snow-covered road"
 scenario: "Best for sub-zero road running"
@@ -60,7 +60,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of November 28, 2026.
 
 
 Sources consulted:

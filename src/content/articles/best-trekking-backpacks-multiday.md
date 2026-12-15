@@ -4,7 +4,7 @@ description: "Size and load come before brand: 50 to 60 litres for two or three 
 category: "outdoor"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-12-11T09:30
+date: 2026-10-26T09:33
 scenario: "Best for 4+ day trips"
 sourcesCount: 8
 heroImage: "/images/best-trekking-backpacks-multiday.jpg"
@@ -64,7 +64,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 26, 2026.
 
 
 Sources consulted:

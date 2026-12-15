@@ -4,7 +4,7 @@ description: "The hours on a heated vest's box are the lowest setting. Judge run
 category: "tech"
 type: "scenario-ranking"
 author: "Michael Turner"
-date: 2026-12-11T09:30
+date: 2026-12-03T13:36
 scenario: "Best for cold hikes"
 sourcesCount: 8
 heroImage: "/images/best-heated-vests-outdoor.jpg"
@@ -59,7 +59,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of December 3, 2026.
 
 
 Sources consulted:

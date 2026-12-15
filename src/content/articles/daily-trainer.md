@@ -4,7 +4,7 @@ description: "If you could keep one pair of shoes, it would be the daily trainer
 category: "sport"
 type: "scenario-ranking"
 author: "Sarah Mitchell"
-date: 2026-11-18T09:26
+date: 2026-12-05T10:01
 sourcesCount: 3
 heroImage: "/images/daily-trainer.jpg"
 heroAlt: "Runner lacing up a cushioned daily trainer on a morning road run"
@@ -38,7 +38,7 @@ Finally, the first-pair question. Beginners most often err by buying what elites
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 18, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of December 5, 2026.
 
 Sources consulted:
 

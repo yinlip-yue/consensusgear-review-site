@@ -4,7 +4,7 @@ description: "Poles take impact off your knees downhill and recruit the upper bo
 category: "outdoor"
 type: "scenario-ranking"
 author: "Anna Weber"
-date: 2026-11-03T08:58
+date: 2026-10-18T15:48
 sourcesCount: 3
 heroImage: "/images/trekking-poles.jpg"
 heroAlt: "Hiker using trekking poles on a mountain path"
@@ -38,7 +38,7 @@ Usage notes to close: set length for roughly a 90-degree elbow, lengthen slightl
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 3, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 18, 2026.
 
 Sources consulted:
 

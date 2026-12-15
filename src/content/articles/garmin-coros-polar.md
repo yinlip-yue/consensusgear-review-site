@@ -4,7 +4,7 @@ description: "Garmin or COROS — with Polar perpetually underestimated. The fla
 category: "tech"
 type: "comparison"
 author: "Ryan Cooper"
-date: 2026-11-10T10:52
+date: 2026-11-26T18:58
 sourcesCount: 3
 heroImage: "/images/watch-compare.jpg"
 heroAlt: "Trail runner pausing to check a training watch in the mountains"
@@ -46,7 +46,7 @@ A simple decision rule to finish: if your history already lives in one app, migr
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 10, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 26, 2026.
 
 Sources consulted:
 

@@ -4,7 +4,7 @@ description: "Approach shoes split hiking comfort and climbing grip. Scrambling 
 category: "outdoor"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-12-11T09:30
+date: 2026-10-31T10:04
 scenario: "Best for rocky approaches"
 sourcesCount: 8
 heroImage: "/images/best-trekking-shoes-approach.jpg"
@@ -68,7 +68,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 31, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "Confirm SPF 30+ and broad spectrum first, then read the labelled w
 category: "sport"
 type: "scenario-ranking"
 author: "Chris Donovan"
-date: 2026-12-11T09:30
+date: 2026-10-24T13:00
 scenario: "Best for long sweaty runs"
 sourcesCount: 11
 heroImage: "/images/best-sports-sunscreen.jpg"
@@ -71,7 +71,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 11 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 11 published reviews. Not hands-on tested. Data as of October 24, 2026.
 
 
 Sources consulted:

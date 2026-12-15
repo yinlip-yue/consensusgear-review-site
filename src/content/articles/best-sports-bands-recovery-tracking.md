@@ -4,7 +4,7 @@ description: "WHOOP, Oura and Garmin promise the same recovery number from secre
 category: "tech"
 type: "comparison"
 author: "Michael Turner"
-date: 2026-12-11T09:30
+date: 2026-10-11T17:11
 heroImage: "/images/best-sports-bands-recovery-tracking.jpg"
 heroAlt: "Close-up of a smartwatch on a person's wrist outdoors"
 sourcesCount: 8
@@ -65,7 +65,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 11, 2026.
 
 
 Sources consulted:

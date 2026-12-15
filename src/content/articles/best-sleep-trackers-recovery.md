@@ -4,7 +4,7 @@ description: "Wearables track total sleep time well but sleep stages much less w
 category: "tech"
 type: "comparison"
 author: "Emily Carter"
-date: 2026-12-11T09:30
+date: 2026-10-05T13:22
 sourcesCount: 8
 heroImage: "/images/best-sleep-trackers-recovery.jpg"
 heroAlt: "A woman sleeps calmly on a bed by a window"
@@ -80,7 +80,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 5, 2026.
 
 
 Sources consulted:

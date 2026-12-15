@@ -4,7 +4,7 @@ description: "The evidence on ice baths is mixed: soreness eases for days, but r
 category: "sport"
 type: "trend-analysis"
 author: "Anna Weber"
-date: 2026-12-11T09:30
+date: 2026-11-29T15:12
 heroImage: "/images/best-ice-baths-recovery.jpg"
 heroAlt: "A shirtless man climbing out of a frozen lake after a winter swim"
 sourcesCount: 8
@@ -58,7 +58,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 29, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "What kinesiology tape is, what the evidence actually shows, and ho
 category: "sport"
 type: "explainer"
 author: "Emily Carter"
-date: 2026-12-09T19:30
+date: 2026-10-19T09:46
 sourcesCount: 9
 heroImage: "/images/kinesiology-tape.jpg"
 heroAlt: "Overhead view of a person applying kinesiology tape to a knee"
@@ -50,7 +50,7 @@ Treat kinesiology tape as a low-risk, short-term aid to use alongside exercise a
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 9, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of October 19, 2026.
 
 
 Sources consulted:

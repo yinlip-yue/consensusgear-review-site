@@ -4,7 +4,7 @@ description: "Rain jackets ranked by the situation you will actually hike in —
 category: "outdoor"
 type: "scenario-ranking"
 author: "Sarah Mitchell"
-date: 2026-12-09T09:30
+date: 2026-11-08T15:23
 scenario: "Best for wet-weather hiking"
 sourcesCount: 8
 heroImage: "/images/shell-jacket-rain.jpg"
@@ -70,7 +70,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 9, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 8, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "A foam roller is the best-value recovery item there is: tens of do
 category: "sport"
 type: "scenario-ranking"
 author: "Marcus Lee"
-date: 2026-10-29T11:31
+date: 2026-10-13T16:58
 sourcesCount: 3
 heroImage: "/images/foam-roller.jpg"
 heroAlt: "Athlete rolling out a thigh on a foam roller after training"
@@ -48,7 +48,7 @@ By scenario: a first roller — medium-density textured, or a soft long one; bui
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 29, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of October 13, 2026.
 
 Sources consulted:
 

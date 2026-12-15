@@ -4,7 +4,7 @@ description: "Pedals move between bikes, a single-sided crank is the cheapest wa
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"
-date: 2026-12-11T09:30
+date: 2026-10-17T17:47
 heroImage: "/images/best-power-meters-cycling.jpg"
 heroAlt: "A cyclist climbing a hill on a road bike"
 sourcesCount: 8
@@ -54,7 +54,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 17, 2026.
 
 
 Sources consulted:

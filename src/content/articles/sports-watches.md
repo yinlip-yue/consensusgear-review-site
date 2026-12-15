@@ -4,7 +4,7 @@ description: "Garmin and Polar can advise opposite things on the same morning. T
 category: "tech"
 type: "comparison"
 author: "Sarah Mitchell"
-date: 2026-11-05T09:48
+date: 2026-11-27T13:31
 sourcesCount: 8
 heroImage: "/images/watch.jpg"
 heroAlt: "Runner checking a GPS sports watch on his wrist"
@@ -54,7 +54,7 @@ Spec sheets will not decide this for you — all three brands' hardware is suffi
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of November 5, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 27, 2026.
 
 Sources consulted:
 

@@ -4,7 +4,7 @@ description: "Start from the surface you actually run: it sets lug depth and rub
 category: "outdoor"
 type: "buying-guide"
 author: "Emily Carter"
-date: 2026-12-13T09:30
+date: 2026-11-24T19:06
 heroImage: "/images/how-to-choose-trail-running-shoes.jpg"
 heroAlt: "A trail runner climbing a steep forest dirt path"
 sourcesCount: 8
@@ -54,7 +54,7 @@ Four disagreements are worth stating plainly. First, the band boundaries: Gavler
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 13, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 24, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "Rucking turned the weighted vest into everyday gear. One rule surv
 category: "sport"
 type: "scenario-ranking"
 author: "Michael Turner"
-date: 2026-11-04T10:05
+date: 2026-11-10T10:43
 sourcesCount: 3
 heroImage: "/images/weighted-vest.jpg"
 heroAlt: "Man walking a forest trail wearing a plate weighted vest"
@@ -36,7 +36,7 @@ And a note on that rule: GymScored is candid that the familiar five-to-ten-perce
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 4, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 10, 2026.
 
 Sources consulted:
 

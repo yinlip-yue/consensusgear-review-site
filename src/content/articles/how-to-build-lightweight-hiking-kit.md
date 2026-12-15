@@ -4,7 +4,7 @@ description: "Avoid buying twice: weigh what you already own before shopping. Li
 category: "outdoor"
 type: "buying-guide"
 author: "David Coleman"
-date: 2026-12-11T09:30
+date: 2026-10-04T11:47
 sourcesCount: 9
 heroImage: "/images/how-to-build-lightweight-hiking-kit.jpg"
 heroAlt: "Hiker with a red backpack and trekking poles walking a rocky mountain trail under a blue sky"
@@ -71,7 +71,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of October 4, 2026.
 
 
 Sources consulted:

@@ -4,7 +4,7 @@ description: "Under $300, the watch market flipped: COROS packs dual-band GPS an
 category: "tech"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-11-11T16:19
+date: 2026-11-29T18:11
 sourcesCount: 3
 heroImage: "/images/budget-watch.jpg"
 heroAlt: "Affordable GPS running watch on a runner's wrist"
@@ -38,7 +38,7 @@ By scenario: tracks and battery first, running only — COROS PACE. Lightest and
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 11, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 29, 2026.
 
 Sources consulted:
 

@@ -4,7 +4,7 @@ description: "Runs under about an hour rarely need a mix. For long or hot runs, 
 category: "sport"
 type: "comparison"
 author: "Ryan Cooper"
-date: 2026-12-11T09:30
+date: 2026-11-23T13:24
 heroImage: "/images/best-electrolyte-drinks-running.jpg"
 heroAlt: "Young woman drinking from a water bottle while exercising outdoors"
 sourcesCount: 9
@@ -75,7 +75,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 9 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 9 published reviews. Not hands-on tested. Data as of November 23, 2026.
 
 
 Sources consulted:

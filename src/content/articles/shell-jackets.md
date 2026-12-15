@@ -4,7 +4,7 @@ description: "The most waterproof jacket breathes the worst; the most breathable
 category: "outdoor"
 type: "scenario-ranking"
 author: "Michael Turner"
-date: 2026-10-21T11:06
+date: 2026-11-14T16:20
 sourcesCount: 8
 heroImage: "/images/shell-jacket.jpg"
 heroAlt: "Hiker in a blue hooded shell jacket facing rainy mountains"
@@ -56,7 +56,7 @@ Serious hikers usually end with two shells: a hardshell or rain jacket for weath
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of October 21, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 14, 2026.
 
 Sources consulted:
 

@@ -4,7 +4,7 @@ description: "Start with the moves: mini loops for hips and glutes, long loops f
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-12-11T09:30
+date: 2026-11-05T10:59
 heroImage: "/images/best-resistance-bands-strength.jpg"
 heroAlt: "Woman doing squats with a resistance band around her thighs on a yoga mat"
 scenario: "Best for runners' strength work at home"
@@ -60,7 +60,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 5, 2026.
 
 
 Sources consulted:

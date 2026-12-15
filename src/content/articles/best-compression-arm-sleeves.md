@@ -4,7 +4,7 @@ description: "Arm sleeves serve sun, cold or light compression differently. Look
 category: "sport"
 type: "scenario-ranking"
 author: "Ryan Cooper"
-date: 2026-12-11T09:30
+date: 2026-10-23T11:14
 scenario: "Best for sun + cool-weather running"
 sourcesCount: 8
 heroImage: "/images/best-compression-arm-sleeves.jpg"
@@ -64,7 +64,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of October 23, 2026.
 
 
 Sources consulted:

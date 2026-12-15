@@ -4,7 +4,7 @@ description: "Weight accuracy is solved; body fat is not, with scales off from D
 category: "tech"
 type: "comparison"
 author: "Marcus Lee"
-date: 2026-12-11T09:30
+date: 2026-11-02T14:19
 sourcesCount: 8
 heroImage: "/images/best-smart-scales-body-composition.jpg"
 heroAlt: "Overhead view of bare feet standing on a white smart scale on a patterned rug"
@@ -59,7 +59,7 @@ No absolute winner is named. Where the sources do not share one scoring system, 
 
 ## Method & Sources
 
-Synthesis of 8 published reviews. Not hands-on tested. Data as of December 11, 2026.
+Synthesis of 8 published reviews. Not hands-on tested. Data as of November 2, 2026.
 
 
 Sources consulted:

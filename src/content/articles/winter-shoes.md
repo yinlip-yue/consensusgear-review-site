@@ -4,7 +4,7 @@ description: "Winter shoe shopping goes wrong on “is it warm?” Careful revie
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-11-13T08:35
+date: 2026-11-15T16:24
 sourcesCount: 3
 heroImage: "/images/winter-shoes.jpg"
 heroAlt: "Runner training on a snowy winter road at dawn"
@@ -36,7 +36,7 @@ By scenario: city winter commuting runs — the GTX version of your daily traine
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 13, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 15, 2026.
 
 Sources consulted:
 

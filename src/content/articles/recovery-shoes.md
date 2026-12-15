@@ -4,7 +4,7 @@ description: "Recovery shoes can't speed up physiological recovery — but they 
 category: "sport"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-11-15T13:18
+date: 2026-12-04T09:53
 sourcesCount: 3
 heroImage: "/images/recovery-shoes.jpg"
 heroAlt: "Runner slipping into cushioned recovery slides after a race"
@@ -40,7 +40,7 @@ By scenario: at home and straight after the race — OOFOS. Walking out and abou
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of November 15, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of December 4, 2026.
 
 Sources consulted:
 

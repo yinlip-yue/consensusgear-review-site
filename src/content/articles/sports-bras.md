@@ -4,7 +4,7 @@ description: "Most buy a running bra by clothing size when it should be bra size
 category: "sport"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-10-20T10:38
+date: 2026-11-06T16:04
 sourcesCount: 3
 heroImage: "/images/sports-bra.jpg"
 heroAlt: "Runner training outdoors in a high-support sports bra"
@@ -38,7 +38,7 @@ To close: D cup and up — start with encapsulation (Panache, Shefit). Mid-sized
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of October 20, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 6, 2026.
 
 Sources consulted:
 

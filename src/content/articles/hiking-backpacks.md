@@ -4,7 +4,7 @@ description: "Buy the pack last: its volume and suspension are dictated by every
 category: "outdoor"
 type: "scenario-ranking"
 author: "Michael Turner"
-date: 2026-09-24T09:51
+date: 2026-11-17T16:59
 sourcesCount: 3
 heroImage: "/images/backpack.jpg"
 heroAlt: "Ultralight backpacking pack ready for a long trail"
@@ -38,7 +38,7 @@ By scenario: base weight already under 8 kg and long trails ahead — Zpacks Arc
 
 ## Method & Sources
 
-Synthesis of 3 published reviews. Not hands-on tested. Data as of September 24, 2026.
+Synthesis of 3 published reviews. Not hands-on tested. Data as of November 17, 2026.
 
 Sources consulted:
 
