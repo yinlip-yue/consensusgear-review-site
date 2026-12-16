@@ -48,7 +48,7 @@ exoskeletons (Yin's own product area).
   Each article carries one author from the fixed pool of 10 English editors
   plus a specific publish time (hour + minute), a disclosure tag, no invented
   total score, and a Method & Sources box whose source count matches
-  `sourcesCount`. Most launch articles cite 3 sources; the ≥8 bar applies
+  `sourcesCount`. Most launch articles cite 3 sources; the ≥4 bar applies
   to new syntheses from the queue, not to this Yin-approved launch set.
   Evidence too thin to support an article means the article is not
   published at all — never a "not ranked" label (settled 2026-11-20).

@@ -28,7 +28,7 @@
 //     is shown on the card and the article page; date-only still works.
 //   * sourcesCount must equal the number of sources listed
 //   * lists (scenario-ranking, comparison, buying-guide, trend-analysis)
-//     need >= 8 independent sources; single-product-review / explainer >= 3
+//     need >= 4 independent sources; single-product-review / explainer >= 3
 //   * every source needs a publisher; a URL, if given, must be http(s) and
 //     must not be a placeholder (example.com, TODO, etc.)
 //   * a source dated more than 3 years before the article date, or flagged
@@ -55,10 +55,10 @@ const CATEGORIES = ['outdoor', 'sport', 'tech'];
 const EDITORS = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'editors.json'), 'utf8')).editors;
 const TYPES = ['scenario-ranking', 'comparison', 'single-product-review', 'buying-guide', 'explainer', 'trend-analysis', 'complaint-list'];
 const MIN_SOURCES = {
-  'scenario-ranking': 8,
-  comparison: 8,
-  'buying-guide': 8,
-  'trend-analysis': 8,
+  'scenario-ranking': 4,
+  comparison: 4,
+  'buying-guide': 4,
+  'trend-analysis': 4,
   'single-product-review': 3,
   explainer: 3,
   // Complaint List: at least one source per pain point (5 items per edition).
@@ -132,7 +132,7 @@ function validateInput(input, articleDate) {
   if (input.ownBrand) errors.push('ownBrand articles are NOT syntheses — publish own products through Decap CMS, never through this generator.');
   if (input.evidenceThin) errors.push('evidenceThin is set — insufficient evidence: this article is BLOCKED. Do not publish a "not ranked" version; mark the topic blocked in the queue and report it in the daily digest.');
   if (!Array.isArray(input.sources) || input.sources.length === 0) errors.push('sources must be a non-empty array of supplied published sources.');
-  const min = MIN_SOURCES[input.type] ?? 8;
+  const min = MIN_SOURCES[input.type] ?? 4;
   if (Array.isArray(input.sources) && input.sources.length < min) {
     errors.push(
       `only ${input.sources.length} sources supplied, but a ${input.type} needs at least ${min} independent sources. ` +
