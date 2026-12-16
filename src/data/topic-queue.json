@@ -625,10 +625,11 @@
           "notes": "Winter running socks — distinct from the published running-socks article (blister focus).",
           "slug": "best-running-socks-winter",
           "sourcesTarget": 4,
-          "status": "queued",
+          "status": "published",
           "title": "Best Winter Running Socks",
           "type": "scenario-ranking",
-          "scenario": "Best for cold wet runs"
+          "scenario": "Best for cold wet runs",
+          "publishedDate": "2026-12-16"
         }
       ]
     },
