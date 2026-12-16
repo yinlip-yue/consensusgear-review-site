@@ -7,7 +7,7 @@ author: "Michael Turner"
 date: 2026-12-16T11:09
 sourcesCount: 5
 heroImage: "/images/running-shoe-midsole-durability.jpg"
-heroAlt: "Muddy Nike Invincible Run 3 showing a heavily used orange foam midsole and outsole"
+heroAlt: "Worn running shoe cut open to reveal layered foam midsole and cushioning channels"
 ---
 
 Runners often retire a shoe because the midsole feels dead while the rubber outsole still looks usable. The complaint is not that shoes wear out — everyone expects that — but that cushioning fades on a schedule that is hard to see, uneven under one footstrike pattern, and poorly captured by a single mileage number on the box.

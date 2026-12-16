@@ -30,7 +30,7 @@ Brand and retailer care pages already treat wet-out as a maintenance problem wit
 - **Reapply when reactivation fails.** Arc'teryx's [Durable Water Repellent](https://arcteryx.com/us/en/rebird/wash/durable-water-repellent) page says contaminated DWR is often fixed by washing, drying completely, and heating; when water still will not bead after that, it is time to re-apply a spray-on treatment, with high-wear areas such as the back, shoulders and cuffs called out as the usual failure zones. Patagonia likewise says that if water still does not bead after a wash and dry, re-proof with a PFAS-free waterproofing product, wash-in or spray-on.
 - **Technical detergents.** REI and Patagonia both warn that everyday detergents and additives can interfere with the finish; they point users toward cleaners made for technical outerwear or mild, additive-light liquid detergents.
 
-![Misty forest trail under tall evergreens where damp air saturates outdoor gear](/images/rain-jacket-dwr-wet-out-3.jpg)
+![Water droplets beading on the gray fabric of a waterproof shell jacket](/images/rain-jacket-dwr-wet-out-3.jpg)
 
 ## Where the problem remains
 
