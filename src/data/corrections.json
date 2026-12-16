@@ -26,7 +26,13 @@
   {
     "date": "2026-12-14",
     "slug": "complaint-list-01",
-    "article": "The Complaint List #1",
-    "correction": "Removed the knee-brace Amazon comment counts and the \"most common complaint\" ranking, which could not be documented. Added case details for the merino item, with unknown details marked \"not stated\". The GPS watch item no longer presents per-mode battery labelling as a market gap, since Garmin's fēnix 8 manual lists battery life by mode."
+    "article": "5 Sports-Gear Complaints Worth Investigating (removed 2026-12-16)",
+    "correction": "Removed the knee-brace Amazon comment counts and the \"most common complaint\" ranking, which could not be documented. Added case details for the merino item, with unknown details marked \"not stated\". The GPS watch item no longer presents per-mode battery labelling as a market gap, since Garmin's fēnix 8 manual lists battery life by mode. Article later removed on 2026-12-16 and replaced by single-problem complaint-list pieces."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "complaint-list-01",
+    "article": "5 Sports-Gear Complaints Worth Investigating (removed)",
+    "correction": "Removed the multi-item roundup. Complaint-list articles now cover one problem each; see rain-jacket-dwr-wet-out and running-shoe-midsole-durability."
   }
 ]

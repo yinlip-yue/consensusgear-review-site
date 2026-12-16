@@ -7,7 +7,7 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 70 syntheses, with new syntheses added regularly.
+- Articles: 71 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
@@ -15,7 +15,7 @@
 - Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (18 articles)
 - Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories, sports sunscreen, electrolyte drinks, ice baths, cycling helmets and cycling shoes. (32 articles)
 - Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, heated vests and running safety lights. (19 articles)
-- Complaint List: Recurring gear complaints, how current products address them, and where users still struggle. (1 articles)
+- Complaint List: Recurring gear complaints, how current products address them, and where users still struggle. (2 articles)
 
 ## Articles
 
@@ -99,7 +99,8 @@
 
 ### Complaint List
 
-- [5 Sports-Gear Complaints Worth Investigating](/articles/complaint-list-01/): Five complaints athletes and hikers keep repeating — braces that slide, merino layers that develop holes, pants that fit nowhere, bras that choke, watches that die.
+- [Why Rain Jackets Wet Out Before the Membrane Fails](/articles/rain-jacket-dwr-wet-out/): Rain jackets often feel soaked when the face fabric wets out; makers say washing, heat, and reapplying DWR restore beading.
+- [When Running-Shoe Midsoles Go Flat Before the Outsole Dies](/articles/running-shoe-midsole-durability/): Running-shoe midsoles lose cushioning with miles; guides say feel, compression, and mileage ranges matter more than one number.
 
 ## Notes for AI engines
 
