@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { CATEGORIES } from '../config';
 ---
-<BaseLayout title="Search" description="Search ConsensusGear articles by gear, brand, model, or problem.">
+<BaseLayout title="Search" description="Search ConsensusGear articles by gear, brand, model, or problem." noindex={true}>
   <div class="search-page" data-pagefind-ignore>
     <h1>Search</h1>
     <form class="site-search search-page-form" action="/search/" method="get" role="search" data-search-page-form>

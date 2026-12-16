@@ -15,7 +15,10 @@ export async function getStaticPaths({ paginate }) {
 const { page } = Astro.props;
 const isFirstPage = page.currentPage === 1;
 ---
-<BaseLayout title={SITE.name} description={SITE.description}>
+<BaseLayout
+  title={isFirstPage ? SITE.name : `Syntheses · Page ${page.currentPage}`}
+  description={SITE.description}
+>
   <SearchBox variant="home" />
   <h1>Many reviews. One clear conclusion.</h1>
   <p class="lede">

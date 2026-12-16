@@ -9,8 +9,14 @@ export default defineConfig({
   site: process.env.SITE_URL || SITE.url,
   integrations: [
     sitemap({
-      // Exclude the CMS admin pages from the sitemap.
-      filter: (page) => !page.includes('/admin/'),
+      // Exclude CMS admin, on-site search UI, and thin individual author stubs.
+      // Keep /authors/ (Research Desk). Pagination pages stay listed.
+      filter: (page) => {
+        if (page.includes('/admin/')) return false;
+        if (page.includes('/search')) return false;
+        if (/\/authors\/.+/.test(page)) return false;
+        return true;
+      },
     }),
   ],
   // i18n placeholder for later multi-country sites.

@@ -24,7 +24,7 @@ const dateLabel = new Date(iso).toLocaleDateString('en-US', { year: 'numeric', m
 <article class="card" data-category={category}>
   {heroImage && (
     <a class="card-thumb" href={`/articles/${slug}/`} tabindex="-1" aria-hidden="true">
-      <img src={heroImage} alt="" loading="lazy" />
+      <img src={heroImage} alt={heroAlt ?? ""} loading="lazy" />
     </a>
   )}
   <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>

@@ -33,7 +33,7 @@ const pageLede = isComplaintList
   : `Syntheses of published reviews for ${category.label.toLowerCase()}. No hands-on testing claimed; every conclusion traces back to its sources.`;
 ---
 <BaseLayout
-  title={pageTitle}
+  title={page.currentPage === 1 ? pageTitle : `${pageTitle} · Page ${page.currentPage}`}
   description={pageDescription}
 >
   <h1>{category.label}</h1>

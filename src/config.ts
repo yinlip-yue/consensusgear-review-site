@@ -21,7 +21,7 @@ export const SITE = {
   url: 'https://consensusgear-review-site.yinlip.workers.dev',
   tagline: 'Many reviews. One clear conclusion.',
   description:
-    'ConsensusGear reads the published reviews for you and turns them into one clear, sourced synthesis — outdoor gear and sports hard tech with protection. No hands-on testing claimed. Every conclusion traces back to its sources.',
+    'ConsensusGear synthesizes published outdoor and sports-gear reviews into one clear, sourced conclusion per topic. No hands-on testing claimed.',
   contactEmail: 'yinlip@tutamail.com',
   businessEmail: 'yinlip@tutamail.com',
   submissionsEmail: 'yinlip@tutamail.com',
