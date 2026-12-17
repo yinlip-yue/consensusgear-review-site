@@ -642,10 +642,11 @@
           "notes": "Thermal tights — distinct from compression tights (warmth, not graduated compression).",
           "slug": "best-thermal-running-tights",
           "sourcesTarget": 4,
-          "status": "queued",
+          "status": "published",
           "title": "Best Thermal Running Tights for Winter",
           "type": "scenario-ranking",
-          "scenario": "Best for sub-zero runs"
+          "scenario": "Best for sub-zero runs",
+          "publishedDate": "2026-12-17"
         }
       ]
     },
@@ -710,6 +711,53 @@
           "title": "Best Water Filters for Backpacking",
           "type": "scenario-ranking",
           "scenario": "Best for solo lightweight trips"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "day": 44,
+      "topics": [
+        {
+          "category": "tech",
+          "notes": "Promoted from the backlog. PLBs and satellite communicators — subscription costs and coverage must be traced to sources.",
+          "slug": "best-emergency-beacons-hiking",
+          "sourcesTarget": 4,
+          "status": "queued",
+          "title": "Best Emergency Beacons for Hiking, Compared",
+          "type": "comparison"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "day": 45,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Winter boots — distinct from the published hiking-boots article (three-season focus).",
+          "scenario": "Best for snow-covered trails",
+          "slug": "best-winter-hiking-boots",
+          "sourcesTarget": 4,
+          "status": "queued",
+          "title": "Best Winter Hiking Boots",
+          "type": "scenario-ranking"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "day": 46,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Chamois quality and fit are what reviewers actually compare.",
+          "scenario": "Best for long road rides",
+          "slug": "best-cycling-bib-shorts",
+          "sourcesTarget": 4,
+          "status": "queued",
+          "title": "Best Cycling Bib Shorts",
+          "type": "scenario-ranking"
         }
       ]
     }

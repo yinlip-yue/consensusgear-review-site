@@ -7,13 +7,13 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 71 syntheses, with new syntheses added regularly.
+- Articles: 72 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
 
 - Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (18 articles)
-- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories, sports sunscreen, electrolyte drinks, ice baths, cycling helmets and cycling shoes. (32 articles)
+- Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories, sports sunscreen, electrolyte drinks, ice baths, cycling helmets and cycling shoes. (33 articles)
 - Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones, heated vests and running safety lights. (19 articles)
 - Complaint List: Recurring gear complaints, how current products address them, and where users still struggle. (2 articles)
 
@@ -42,6 +42,7 @@
 
 ### Sport
 
+- [Best Thermal Running Tights for Winter](/articles/best-thermal-running-tights/): Brushed tights suit everyday winter training, fleece-lined pairs suit single-digit cold, and windproof panels help on exposed routes.
 - [Best Winter Running Socks](/articles/best-running-socks-winter/): Warmth without bulk for cold dry runs; waterproof specialists for slush. Fit the sock to the shoe, then pick by wet vs dry.
 - [Best Daily Trainer Running Shoes 2026](/articles/daily-trainer/): If you could keep one pair of shoes, it would be the daily trainer. The roundups overlap more than you'd think — the question is which runs fill your week.
 - [Best Recovery Shoes and Slides After a Long Run](/articles/recovery-shoes/): Recovery shoes can't speed up physiological recovery — but they can cut the load and discomfort of the hours after a long run. Choose by scenario.
