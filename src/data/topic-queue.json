@@ -659,10 +659,11 @@
           "notes": "Open-water vs pool goggles — fit, fogging and sighting are what reviewers compare.",
           "slug": "best-swim-goggles-triathlon",
           "sourcesTarget": 4,
-          "status": "queued",
+          "status": "published",
           "title": "Best Swim Goggles for Triathlon",
           "type": "scenario-ranking",
-          "scenario": "Best for open-water racing"
+          "scenario": "Best for open-water racing",
+          "publishedDate": "2026-12-18"
         }
       ]
     },
@@ -757,6 +758,22 @@
           "sourcesTarget": 4,
           "status": "queued",
           "title": "Best Cycling Bib Shorts",
+          "type": "scenario-ranking"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "day": 47,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Companion to the climbing-shoes-beginners article — fit, gear loops, weight.",
+          "scenario": "Best for first gym-to-crag season",
+          "slug": "best-climbing-harnesses-beginners",
+          "sourcesTarget": 4,
+          "status": "queued",
+          "title": "Best Climbing Harnesses for Beginners",
           "type": "scenario-ranking"
         }
       ]
