@@ -676,10 +676,11 @@
           "notes": "Buoyancy vs flexibility is the trade-off reviewers compare; neoprene thickness rules matter.",
           "slug": "best-triathlon-wetsuits",
           "sourcesTarget": 4,
-          "status": "queued",
+          "status": "published",
           "title": "Best Triathlon Wetsuits for Beginners",
           "type": "scenario-ranking",
-          "scenario": "Best for first open-water races"
+          "scenario": "Best for first open-water races",
+          "publishedDate": "2026-12-19"
         }
       ]
     },
@@ -774,6 +775,22 @@
           "sourcesTarget": 4,
           "status": "queued",
           "title": "Best Climbing Harnesses for Beginners",
+          "type": "scenario-ranking"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "day": 48,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Court shoes — distinct from running shoes. Lateral support and outsole durability matter.",
+          "scenario": "Best for hard courts",
+          "slug": "best-tennis-shoes-court",
+          "sourcesTarget": 4,
+          "status": "queued",
+          "title": "Best Court Shoes for Tennis",
           "type": "scenario-ranking"
         }
       ]
