@@ -693,10 +693,11 @@
           "notes": "Promoted from the backlog. Brightness (lumens), runtime and mounting — safety gear, distinct from bike computers.",
           "slug": "best-bike-lights-commuting",
           "sourcesTarget": 4,
-          "status": "queued",
+          "status": "published",
           "title": "Best Bike Lights for Commuting and Night Riding",
           "type": "scenario-ranking",
-          "scenario": "Best for unlit roads"
+          "scenario": "Best for unlit roads",
+          "publishedDate": "2026-12-22"
         }
       ]
     },
@@ -792,6 +793,22 @@
           "status": "queued",
           "title": "Best Court Shoes for Tennis",
           "type": "scenario-ranking"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "day": 49,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Distinct discipline from the climbing-shoes-beginners article — downturn, rubber, fit.",
+          "slug": "best-bouldering-shoes",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Bouldering Shoes",
+          "type": "scenario-ranking",
+          "scenario": "Best for indoor bouldering"
         }
       ]
     }
