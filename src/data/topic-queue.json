@@ -709,11 +709,12 @@
           "category": "outdoor",
           "notes": "Promoted from the backlog. Filter weight, flow rate and field maintenance are the spec-conflict points.",
           "slug": "best-water-filters-backpacking",
-          "sourcesTarget": 4,
-          "status": "queued",
+          "sourcesTarget": 8,
+          "status": "published",
           "title": "Best Water Filters for Backpacking",
           "type": "scenario-ranking",
-          "scenario": "Best for solo lightweight trips"
+          "scenario": "Best for solo lightweight trips",
+          "publishedDate": "2026-12-23"
         }
       ]
     },
@@ -809,6 +810,22 @@
           "title": "Best Bouldering Shoes",
           "type": "scenario-ranking",
           "scenario": "Best for indoor bouldering"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "day": 50,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Guard shoes — distinct from running shoes. Cushioning vs court feel is the trade-off.",
+          "slug": "best-basketball-shoes-guards",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Basketball Shoes for Guards",
+          "type": "scenario-ranking",
+          "scenario": "Best for quick guards"
         }
       ]
     }
