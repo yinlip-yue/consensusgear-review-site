@@ -19,6 +19,7 @@ const pubDate = article.data.date;
 const pad = (n: number) => String(n).padStart(2, '0');
 const pubIso = `${pubDate.getFullYear()}-${pad(pubDate.getMonth() + 1)}-${pad(pubDate.getDate())}T${pad(pubDate.getHours())}:${pad(pubDate.getMinutes())}:00+08:00`;
 const pubLabel = new Date(pubIso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Shanghai' });
+const authorSlug = article.data.author.toLowerCase().replace(/\s+/g, '-');
 const medicalSlugs = new Set([
   'best-ice-baths-recovery',
   'best-sports-sunscreen',
@@ -51,13 +52,15 @@ const related = pickRelated(
   datePublished={pubIso}
   dateModified={pubIso}
   image={article.data.heroImage}
+  author={article.data.author}
 >
   <div data-pagefind-body data-pagefind-meta={`category:${catLabel}`}>
   <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
   <h1>{article.data.title}</h1>
   <p hidden>{article.data.description}</p>
   <p class="meta">
-    <time datetime={pubIso} data-local-date>{pubLabel}</time>
+    By <a href={`/authors/${authorSlug}/`}>{article.data.author}</a>
+    {' · '}<time datetime={pubIso} data-local-date>{pubLabel}</time>
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>
