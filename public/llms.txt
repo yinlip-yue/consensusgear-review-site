@@ -7,14 +7,14 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 76 syntheses, with new syntheses added regularly.
+- Articles: 77 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
 
 - Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (18 articles)
 - Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (37 articles)
-- Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones. (19 articles)
+- Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones. (20 articles)
 - Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (2 articles)
 
 ## Articles
@@ -82,6 +82,7 @@
 
 ### Hardcore Tech
 
+- [Best Emergency Beacons for Hiking, Compared](/articles/best-emergency-beacons-hiking/): Nine guides compare satellite messengers and PLBs for hiking: two-way texting vs SOS-only, Iridium vs Globalstar, and the real subscription cost.
 - [Best Bike Lights for Commuting and Night Riding](/articles/best-bike-lights-commuting/): Eight 2026 guides agree on the basics but name five different best front lights. Grouped by commuting, unlit roads, rear lights and radar.
 - [How to Choose Running Headphones](/articles/how-to-choose-running-headphones/): Decide how much of the outside you need to hear: sealed in-ear buds for the gym, open-ear or bone conduction outdoors. Fit and sweat resistance follow.
 - [Best Arm-Based Heart-Rate Monitors, Compared](/articles/best-heart-rate-monitors-arm/): Five arm-based heart-rate monitors compared across eight published reviews: Polar, COROS and Wahoo on accuracy, battery, swimming and price.
