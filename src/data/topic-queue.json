@@ -726,10 +726,11 @@
           "category": "tech",
           "notes": "Promoted from the backlog. PLBs and satellite communicators — subscription costs and coverage must be traced to sources.",
           "slug": "best-emergency-beacons-hiking",
-          "sourcesTarget": 4,
-          "status": "queued",
+          "sourcesTarget": 8,
+          "status": "published",
           "title": "Best Emergency Beacons for Hiking, Compared",
-          "type": "comparison"
+          "type": "comparison",
+          "publishedDate": "2026-12-24"
         }
       ]
     },
@@ -826,6 +827,22 @@
           "title": "Best Basketball Shoes for Guards",
           "type": "scenario-ranking",
           "scenario": "Best for quick guards"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "day": 51,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Canister vs alcohol vs wood — boil time and fuel weight are what reviewers compare.",
+          "slug": "best-camping-stoves-backpacking",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Backpacking Stoves",
+          "type": "scenario-ranking",
+          "scenario": "Best for solo lightweight trips"
         }
       ]
     }
