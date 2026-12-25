@@ -743,10 +743,11 @@
           "notes": "Promoted from the backlog. Winter boots — distinct from the published hiking-boots article (three-season focus).",
           "scenario": "Best for snow-covered trails",
           "slug": "best-winter-hiking-boots",
-          "sourcesTarget": 4,
-          "status": "queued",
+          "sourcesTarget": 8,
+          "status": "published",
           "title": "Best Winter Hiking Boots",
-          "type": "scenario-ranking"
+          "type": "scenario-ranking",
+          "publishedDate": "2026-12-25"
         }
       ]
     },
@@ -843,6 +844,22 @@
           "title": "Best Backpacking Stoves",
           "type": "scenario-ranking",
           "scenario": "Best for solo lightweight trips"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "day": 52,
+      "topics": [
+        {
+          "category": "outdoor",
+          "notes": "Promoted from the backlog. Traction devices — microspikes vs light crampons, fit with different boots.",
+          "scenario": "Best for icy trails",
+          "slug": "best-crampons-microspikes",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Microspikes and Crampons for Winter Hiking",
+          "type": "scenario-ranking"
         }
       ]
     }
