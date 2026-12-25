@@ -1,10 +1,10 @@
 ---
-title: "Best Water Filters for Backpacking"
-description: "Eight 2026 guides agree the Sawyer Squeeze is the default, but name three different best filters. Grouped by solo, group and virus-risk trips."
+title: "Backpacking Water Filters: Squeeze, Gravity and Purifier Options"
+description: "Five of eight guides make the Sawyer Squeeze the solo default, but they name three different best filters overall. Squeeze, gravity and purifier picks."
 category: "outdoor"
 type: "scenario-ranking"
 author: "David Coleman"
-date: 2026-12-23T09:30
+date: 2026-12-23T11:42
 scenario: "Best for solo lightweight trips"
 sourcesCount: 8
 heroImage: "/images/best-water-filters-backpacking.jpg"

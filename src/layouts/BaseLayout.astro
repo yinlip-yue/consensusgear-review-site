@@ -10,6 +10,8 @@ interface Props {
   datePublished?: string;
   dateModified?: string;
   author?: string;
+  // Optional BreadcrumbList (article pages): Home > category > article.
+  breadcrumbs?: { name: string; path: string }[];
   // hreflang / i18n placeholder: add alternate locales here when a
   // second country/language site launches. English is primary today.
   alternates?: { lang: string; href: string }[];
@@ -25,6 +27,7 @@ const {
   datePublished,
   dateModified,
   author,
+  breadcrumbs,
   alternates = [],
   image,
   noindex = false,
@@ -84,6 +87,21 @@ const pageKey = (() => {
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {breadcrumbs && breadcrumbs.length > 0 && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: breadcrumbs.map((b, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: b.name,
+            item: new URL(b.path, SITE.url).href,
+          })),
+        })}
+      />
+    )}
   </head>
   <body>
     <header class="site">

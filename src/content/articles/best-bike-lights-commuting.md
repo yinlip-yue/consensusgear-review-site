@@ -1,10 +1,10 @@
 ---
-title: "Best Bike Lights for Commuting and Night Riding"
-description: "Eight 2026 guides agree on the basics but name five different best front lights. Grouped by commuting, unlit roads, rear lights and radar."
+title: "Bike Lights for Commuting and Night Riding, Compared"
+description: "Beam shape and runtime over the whole ride matter more than headline lumens, yet eight 2026 guides name five different best front lights."
 category: "tech"
 type: "scenario-ranking"
 author: "Laura Bennett"
-date: 2026-12-22T09:30
+date: 2026-12-22T14:18
 scenario: "Best for unlit roads"
 sourcesCount: 8
 heroImage: "/images/best-bike-lights-commuting.jpg"

@@ -21,8 +21,8 @@
 
 ### Outdoor
 
-- [Best Winter Hiking Boots](/articles/best-winter-hiking-boots/): Eight guides compare insulated winter hiking boots for snow-covered trails: 200g vs 400g insulation, ice grip, and the weight you actually carry.
-- [Best Water Filters for Backpacking](/articles/best-water-filters-backpacking/): Eight 2026 guides agree the Sawyer Squeeze is the default, but name three different best filters. Grouped by solo, group and virus-risk trips.
+- [How Much Insulation Do Winter Hiking Boots Need?](/articles/best-winter-hiking-boots/): Eight guides compare insulated winter hiking boots for snow-covered trails: 200g vs 400g insulation, ice grip, and the weight you actually carry.
+- [Backpacking Water Filters: Squeeze, Gravity and Purifier Options](/articles/best-water-filters-backpacking/): Five of eight guides make the Sawyer Squeeze the solo default, but they name three different best filters overall. Squeeze, gravity and purifier picks.
 - [How to Choose Hiking Boots](/articles/how-to-choose-hiking-boots/): Eight guides agree on the order: terrain and load first, then leather vs synthetic, waterproofing, fit and break-in. The numbers and the disagreements.
 - [Best Headlamps for Trail Running, by Scenario](/articles/best-headlamps-trail-running/): Eight published guides agree: the box lumen number is the least useful figure. Usable lumens, burn time and waterproofing decide a trail headlamp.
 - [Best Trail Running Gaiters, by Scenario](/articles/best-trail-running-gaiters/): Eight published guides on trail running gaiters: Dirty Girl for dry dust, Kahtoola for mixed ground, Altra for Altra shoes — and why fit beats brand.
@@ -43,10 +43,10 @@
 
 ### Sport
 
-- [Best Triathlon Wetsuits for Beginners](/articles/best-triathlon-wetsuits/): For first open-water races, reviewers favour buoyant, well-fitting entry-level suits for beginners whose legs sink, flexible suits for stronger swimmers.
-- [Best Swim Goggles for Triathlon](/articles/best-swim-goggles-triathlon/): For open-water racing, wide lenses help with sighting, mirrored or polarised lenses cut glare, and photochromic lenses suit changing light.
-- [Best Thermal Running Tights for Winter](/articles/best-thermal-running-tights/): Brushed tights suit everyday winter training, fleece-lined pairs suit single-digit cold, and windproof panels help on exposed routes.
-- [Best Winter Running Socks](/articles/best-running-socks-winter/): Warmth without bulk for cold dry runs; waterproof specialists for slush. Fit the sock to the shoe, then pick by wet vs dry.
+- [Choosing a First Triathlon Wetsuit: Buoyancy, Flexibility and Fit](/articles/best-triathlon-wetsuits/): For first open-water races, reviewers favour buoyant, well-fitting entry-level suits for beginners whose legs sink, flexible suits for stronger swimmers.
+- [Triathlon Swim Goggles for Open Water: Sighting, Glare and Changing Light](/articles/best-swim-goggles-triathlon/): For open-water racing, wide lenses help with sighting, mirrored or polarised lenses cut glare, and photochromic lenses suit changing light.
+- [Thermal Running Tights for Winter: Brushed, Fleece-Lined or Windproof](/articles/best-thermal-running-tights/): Brushed tights suit everyday winter training, fleece-lined pairs suit single-digit cold, and windproof panels help on exposed routes.
+- [Which Winter Running Socks Suit Dry Cold, Snug Shoes or Slush?](/articles/best-running-socks-winter/): Warmth without bulk for cold dry runs; waterproof specialists for slush. Fit the sock to the shoe, then pick by wet vs dry.
 - [How to Choose Trail Running Shoes](/articles/how-to-choose-trail-running-shoes/): Eight guides agree: terrain first, fit second, then stack, drop and lugs. The numbers, the disagreements, and what to pay.
 - [Best Vibrating Foam Rollers, by Scenario](/articles/best-foam-rollers-vibration/): Eight sources compared: five speeds and 3 hours, a firm contoured shell, a narrow targeted roller, or a budget five-speed — by scenario.
 - [Blister Prevention and Care: What Actually Works](/articles/best-blister-care-kits/): Eight published guides agree: prevention beats treatment, tape the hot spot before it blisters, and a hydrocolloid cover is what heals one that forms.
@@ -83,8 +83,8 @@
 
 ### Hardcore Tech
 
-- [Best Emergency Beacons for Hiking, Compared](/articles/best-emergency-beacons-hiking/): Nine guides compare satellite messengers and PLBs for hiking: two-way texting vs SOS-only, Iridium vs Globalstar, and the real subscription cost.
-- [Best Bike Lights for Commuting and Night Riding](/articles/best-bike-lights-commuting/): Eight 2026 guides agree on the basics but name five different best front lights. Grouped by commuting, unlit roads, rear lights and radar.
+- [Satellite Messengers vs PLBs: Emergency Beacons for Hiking](/articles/best-emergency-beacons-hiking/): Nine guides compare satellite messengers and PLBs for hiking: two-way texting vs SOS-only, Iridium vs Globalstar, and the real subscription cost.
+- [Bike Lights for Commuting and Night Riding, Compared](/articles/best-bike-lights-commuting/): Beam shape and runtime over the whole ride matter more than headline lumens, yet eight 2026 guides name five different best front lights.
 - [How to Choose Running Headphones](/articles/how-to-choose-running-headphones/): Decide how much of the outside you need to hear: sealed in-ear buds for the gym, open-ear or bone conduction outdoors. Fit and sweat resistance follow.
 - [Best Arm-Based Heart-Rate Monitors, Compared](/articles/best-heart-rate-monitors-arm/): Five arm-based heart-rate monitors compared across eight published reviews: Polar, COROS and Wahoo on accuracy, battery, swimming and price.
 - [Best Heated Vests for Cold Outdoor Days](/articles/best-heated-vests-outdoor/): Eight published reviews agree on one thing: judge a heated vest by its high-setting runtime, not the headline hours. The vests, compared by scenario.

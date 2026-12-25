@@ -1,10 +1,10 @@
 ---
-title: "Best Emergency Beacons for Hiking, Compared"
+title: "Satellite Messengers vs PLBs: Emergency Beacons for Hiking"
 description: "Nine guides compare satellite messengers and PLBs for hiking: two-way texting vs SOS-only, Iridium vs Globalstar, and the real subscription cost."
 category: "tech"
 type: "comparison"
 author: "Ryan Cooper"
-date: 2026-12-24T09:30
+date: 2026-12-24T16:07
 sourcesCount: 9
 heroImage: "/images/best-emergency-beacons-hiking.jpg"
 heroAlt: "A solo hiker with a backpack and trekking pole stands on a mountain ridge above a sea of clouds"

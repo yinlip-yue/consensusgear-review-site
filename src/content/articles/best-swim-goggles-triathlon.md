@@ -1,5 +1,5 @@
 ---
-title: "Best Swim Goggles for Triathlon"
+title: "Triathlon Swim Goggles for Open Water: Sighting, Glare and Changing Light"
 description: "For open-water racing, wide lenses help with sighting, mirrored or polarised lenses cut glare, and photochromic lenses suit changing light."
 category: "sport"
 type: "scenario-ranking"

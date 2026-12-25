@@ -1,5 +1,5 @@
 ---
-title: "Best Thermal Running Tights for Winter"
+title: "Thermal Running Tights for Winter: Brushed, Fleece-Lined or Windproof"
 description: "Brushed tights suit everyday winter training, fleece-lined pairs suit single-digit cold, and windproof panels help on exposed routes."
 category: "sport"
 type: "scenario-ranking"

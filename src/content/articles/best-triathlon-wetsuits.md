@@ -1,5 +1,5 @@
 ---
-title: "Best Triathlon Wetsuits for Beginners"
+title: "Choosing a First Triathlon Wetsuit: Buoyancy, Flexibility and Fit"
 description: "For first open-water races, reviewers favour buoyant, well-fitting entry-level suits for beginners whose legs sink, flexible suits for stronger swimmers."
 category: "sport"
 type: "scenario-ranking"

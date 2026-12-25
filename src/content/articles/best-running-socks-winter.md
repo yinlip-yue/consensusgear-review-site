@@ -1,5 +1,5 @@
 ---
-title: "Best Winter Running Socks"
+title: "Which Winter Running Socks Suit Dry Cold, Snug Shoes or Slush?"
 description: "Warmth without bulk for cold dry runs; waterproof specialists for slush. Fit the sock to the shoe, then pick by wet vs dry."
 category: "sport"
 type: "scenario-ranking"

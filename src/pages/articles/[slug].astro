@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Disclosure from '../../components/Disclosure.astro';
-import { CATEGORIES, ARTICLE_TYPES } from '../../config';
+import { CATEGORIES, ARTICLE_TYPES, SITE } from '../../config';
 import { pickRelated, internalLinks } from '../../lib/related';
 
 export async function getStaticPaths() {
@@ -19,7 +19,6 @@ const pubDate = article.data.date;
 const pad = (n: number) => String(n).padStart(2, '0');
 const pubIso = `${pubDate.getFullYear()}-${pad(pubDate.getMonth() + 1)}-${pad(pubDate.getDate())}T${pad(pubDate.getHours())}:${pad(pubDate.getMinutes())}:00+08:00`;
 const pubLabel = new Date(pubIso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Shanghai' });
-const authorSlug = article.data.author.toLowerCase().replace(/\s+/g, '-');
 const medicalSlugs = new Set([
   'best-ice-baths-recovery',
   'best-sports-sunscreen',
@@ -52,15 +51,19 @@ const related = pickRelated(
   datePublished={pubIso}
   dateModified={pubIso}
   image={article.data.heroImage}
-  author={article.data.author}
+  author={SITE.name}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: catLabel, path: `/categories/${article.data.category}/` },
+    { name: article.data.title, path: `/articles/${article.slug}/` },
+  ]}
 >
   <div data-pagefind-body data-pagefind-meta={`category:${catLabel}`}>
   <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
   <h1>{article.data.title}</h1>
   <p hidden>{article.data.description}</p>
   <p class="meta">
-    By <a href={`/authors/${authorSlug}/`}>{article.data.author}</a>
-    {' · '}<time datetime={pubIso} data-local-date>{pubLabel}</time>
+    <time datetime={pubIso} data-local-date>{pubLabel}</time>
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>

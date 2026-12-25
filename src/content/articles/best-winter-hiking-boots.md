@@ -1,10 +1,10 @@
 ---
-title: "Best Winter Hiking Boots"
+title: "How Much Insulation Do Winter Hiking Boots Need?"
 description: "Eight guides compare insulated winter hiking boots for snow-covered trails: 200g vs 400g insulation, ice grip, and the weight you actually carry."
 category: "outdoor"
 type: "scenario-ranking"
 author: "Emily Carter"
-date: 2026-12-25T09:30
+date: 2026-12-25T10:26
 scenario: "Best for snow-covered trails"
 sourcesCount: 8
 heroImage: "/images/best-winter-hiking-boots.jpg"
