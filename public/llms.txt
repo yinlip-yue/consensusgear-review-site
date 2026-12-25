@@ -7,12 +7,12 @@
 - Positioning: many reviews, one clear conclusion — only for better sports performance.
 - Method: each article synthesises already-published reviews (never hands-on tests). New scenario rankings, comparisons, buying guides and trend analyses use 8+ independent sources; single-product reviews, explainers and new-product intros use 3+; the first articles, migrated from the preview version, mostly cite 3 sources — every article shows its actual count. The site states 0 of its own hands-on tests. Full method: /method/
 - Categories: four — Outdoor, Sport, Hardcore Tech, Complaint List. Each article belongs to exactly one.
-- Articles: 77 syntheses, with new syntheses added regularly.
+- Articles: 78 syntheses, with new syntheses added regularly.
 - Contact: see /contact/
 
 ## Categories
 
-- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (18 articles)
+- Outdoor: Outdoor gear, broadly: hiking and lightweight gear, shell jackets, tents, backpacks, hiking boots and socks, trekking poles. (19 articles)
 - Sport: Sports performance gear: running shoes, compression clothing and socks, recovery gear, sports bras, running shorts and accessories. (37 articles)
 - Hardcore Tech: Hardcore tech: sports glasses, sports watches, GPS watches, bike computers, heart-rate straps, smart rings, sports bands, running headphones. (20 articles)
 - Complaint List: Complaint List: user pain points and unmet needs in sports gear — max 5 per edition — for athletes and for founders looking for startup opportunities. (2 articles)
@@ -21,6 +21,7 @@
 
 ### Outdoor
 
+- [Best Winter Hiking Boots](/articles/best-winter-hiking-boots/): Eight guides compare insulated winter hiking boots for snow-covered trails: 200g vs 400g insulation, ice grip, and the weight you actually carry.
 - [Best Water Filters for Backpacking](/articles/best-water-filters-backpacking/): Eight 2026 guides agree the Sawyer Squeeze is the default, but name three different best filters. Grouped by solo, group and virus-risk trips.
 - [How to Choose Hiking Boots](/articles/how-to-choose-hiking-boots/): Eight guides agree on the order: terrain and load first, then leather vs synthetic, waterproofing, fit and break-in. The numbers and the disagreements.
 - [Best Headlamps for Trail Running, by Scenario](/articles/best-headlamps-trail-running/): Eight published guides agree: the box lumen number is the least useful figure. Usable lumens, burn time and waterproofing decide a trail headlamp.
