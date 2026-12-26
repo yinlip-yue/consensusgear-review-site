@@ -760,10 +760,11 @@
           "notes": "Promoted from the backlog. Chamois quality and fit are what reviewers actually compare.",
           "scenario": "Best for long road rides",
           "slug": "best-cycling-bib-shorts",
-          "sourcesTarget": 4,
-          "status": "queued",
+          "sourcesTarget": 8,
+          "status": "published",
           "title": "Best Cycling Bib Shorts",
-          "type": "scenario-ranking"
+          "type": "scenario-ranking",
+          "publishedDate": "2026-12-26"
         }
       ]
     },
@@ -859,6 +860,22 @@
           "sourcesTarget": 8,
           "status": "queued",
           "title": "Best Microspikes and Crampons for Winter Hiking",
+          "type": "scenario-ranking"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "day": 53,
+      "topics": [
+        {
+          "category": "sport",
+          "notes": "Promoted from the backlog. Cleats by surface (firm ground, artificial turf, soft ground) — a scenario split.",
+          "scenario": "Best for firm ground",
+          "slug": "best-soccer-cleats",
+          "sourcesTarget": 8,
+          "status": "queued",
+          "title": "Best Soccer Cleats",
           "type": "scenario-ranking"
         }
       ]
