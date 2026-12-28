@@ -795,9 +795,10 @@
      "scenario": "Best for hard courts",
      "slug": "best-tennis-shoes-court",
      "sourcesTarget": 4,
-     "status": "queued",
+     "status": "published",
      "title": "Best Court Shoes for Tennis",
-     "type": "scenario-ranking"
+     "type": "scenario-ranking",
+     "publishedDate": "2026-12-28"
     }
    ]
   },
@@ -894,6 +895,22 @@
      "title": "Best Pickleball Paddles for Beginners",
      "type": "scenario-ranking",
      "scenario": "Best for first season"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "day": 55,
+   "topics": [
+    {
+     "category": "outdoor",
+     "notes": "Promoted from the backlog. Temperature ratings are not standardised across brands — flag the spec conflict.",
+     "slug": "best-sleeping-bags-backpacking",
+     "sourcesTarget": 4,
+     "status": "queued",
+     "title": "Best Sleeping Bags for Backpacking",
+     "type": "scenario-ranking",
+     "scenario": "Best for three-season use"
     }
    ]
   }
