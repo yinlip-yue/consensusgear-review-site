@@ -16,22 +16,21 @@ interface Props {
 const { slug, title, description, category, type, author, date, sourcesCount, ownBrand = false, heroImage, heroAlt } = Astro.props;
 const catLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
 const typeLabel = ARTICLE_TYPES.find((t) => t.slug === type)?.label ?? type;
-// Frontmatter times are China Standard Time, written without an offset.
-const pad = (n: number) => String(n).padStart(2, '0');
-const iso = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T${pad(date.getHours())}:${pad(date.getMinutes())}:00+08:00`;
-const dateLabel = new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'Asia/Shanghai' });
+const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+const timeLabel = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+const authorSlug = author.toLowerCase().replace(/\s+/g, '-');
 ---
 <article class="card" data-category={category}>
   {heroImage && (
     <a class="card-thumb" href={`/articles/${slug}/`} tabindex="-1" aria-hidden="true">
-      <img src={heroImage} alt={heroAlt ?? ""} loading="lazy" />
+      <img src={heroImage} alt="" loading="lazy" />
     </a>
   )}
-  <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
+  <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h3><a href={`/articles/${slug}/`}>{title}</a></h3>
   <p>{description}</p>
   <div class="meta">
-    <time datetime={iso} data-local-date>{dateLabel}</time>
+    By <a href={`/authors/${authorSlug}/`}>{author}</a> · {dateLabel} · {timeLabel}
   </div>
   <div>
     {ownBrand && <span class="badge">Own / related product</span>}
