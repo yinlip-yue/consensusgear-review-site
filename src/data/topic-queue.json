@@ -794,7 +794,7 @@
      "notes": "Promoted from the backlog. Court shoes — distinct from running shoes. Lateral support and outsole durability matter.",
      "scenario": "Best for hard courts",
      "slug": "best-tennis-shoes-court",
-     "sourcesTarget": 4,
+     "sourcesTarget": 8,
      "status": "published",
      "title": "Best Court Shoes for Tennis",
      "type": "scenario-ranking",
@@ -904,13 +904,13 @@
    "topics": [
     {
      "category": "outdoor",
-     "notes": "Promoted from the backlog. Temperature ratings are not standardised across brands — flag the spec conflict.",
+     "notes": "Temperature ratings are not standardised across brands — flag the spec conflict.",
+     "scenario": "Best for three-season use",
      "slug": "best-sleeping-bags-backpacking",
-     "sourcesTarget": 4,
+     "sourcesTarget": 8,
      "status": "queued",
      "title": "Best Sleeping Bags for Backpacking",
-     "type": "scenario-ranking",
-     "scenario": "Best for three-season use"
+     "type": "scenario-ranking"
     }
    ]
   }
