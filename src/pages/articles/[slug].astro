@@ -2,8 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Disclosure from '../../components/Disclosure.astro';
-import { CATEGORIES, ARTICLE_TYPES, SITE } from '../../config';
-import { pickRelated, internalLinks } from '../../lib/related';
+import { CATEGORIES, ARTICLE_TYPES } from '../../config';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -15,55 +14,33 @@ const { Content } = await render(article);
 const catLabel = CATEGORIES.find((c) => c.slug === article.data.category)?.label ?? article.data.category;
 const typeLabel = ARTICLE_TYPES.find((t) => t.slug === article.data.type)?.label ?? article.data.type;
 const pubDate = article.data.date;
-// Frontmatter times are China Standard Time, written without an offset.
-const pad = (n: number) => String(n).padStart(2, '0');
-const pubIso = `${pubDate.getFullYear()}-${pad(pubDate.getMonth() + 1)}-${pad(pubDate.getDate())}T${pad(pubDate.getHours())}:${pad(pubDate.getMinutes())}:00+08:00`;
-const pubLabel = new Date(pubIso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Shanghai' });
-const medicalSlugs = new Set([
-  'best-ice-baths-recovery',
-  'best-sports-sunscreen',
-  'best-blister-care-kits',
-  'running-socks',
-  'best-electrolyte-drinks-running',
-  'compression-socks',
-  'compression-tights',
-  'how-to-choose-compression-tights',
-  'best-calf-sleeves-running',
-  'best-compression-arm-sleeves',
-  'best-recovery-boots-compression',
-]);
-// "Data as of" = the date this synthesis was prepared, taken from the
-// article's own frontmatter date (see the Method page).
-const dataAsOfLabel = pubLabel;
-const showMedicalNote = medicalSlugs.has(article.slug);
-// Related syntheses: articles that share a topic or product type, or that
-// are joined by an explicit internal link (see src/lib/related.ts).
+const pubLabel = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const pubTime = pubDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false });
+const authorSlug = article.data.author.toLowerCase().replace(/\s+/g, '-');
+// Related syntheses (internal linking for readers + SEO): same category
+// first (newest first), then fill from other categories, always 3.
 const allArticles = await getCollection('articles');
-const related = pickRelated(
-  article.slug,
-  allArticles.map((a) => ({ slug: a.slug, title: a.data.title, date: a.data.date, links: internalLinks(a.body ?? '') })),
-);
+const sameCat = allArticles
+  .filter((a) => a.slug !== article.slug && a.data.category === article.data.category)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const others = allArticles
+  .filter((a) => a.slug !== article.slug && a.data.category !== article.data.category)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const related = [...sameCat, ...others].slice(0, 3);
 ---
 <BaseLayout
   title={article.data.title}
   description={article.data.description}
   type="article"
-  datePublished={pubIso}
-  dateModified={pubIso}
+  author={article.data.author}
+  datePublished={article.data.date.toISOString()}
+  dateModified={(article.data.updated ?? article.data.date).toISOString()}
   image={article.data.heroImage}
-  author={SITE.name}
-  breadcrumbs={[
-    { name: 'Home', path: '/' },
-    { name: catLabel, path: `/categories/${article.data.category}/` },
-    { name: article.data.title, path: `/articles/${article.slug}/` },
-  ]}
 >
-  <div data-pagefind-body data-pagefind-meta={`category:${catLabel}`}>
-  <div class="eyebrow">{catLabel === typeLabel ? catLabel : `${catLabel} · ${typeLabel}`}</div>
+  <div class="eyebrow">{catLabel} · {typeLabel}</div>
   <h1>{article.data.title}</h1>
-  <p hidden>{article.data.description}</p>
   <p class="meta">
-    <time datetime={pubIso} data-local-date>{pubLabel}</time>
+    By <a href={`/authors/${authorSlug}/`}>{article.data.author}</a> · {pubLabel} · {pubTime}
     {' · '}Based on {article.data.sourcesCount} published reviews
     {article.data.ownBrand && ' · Own / related product'}
   </p>
@@ -72,25 +49,17 @@ const related = pickRelated(
       <img src={article.data.heroImage} alt={article.data.heroAlt ?? article.data.title} loading="eager" />
     </figure>
   )}
-  {showMedicalNote && (
-    <p class="medical-note" role="note">
-      This article is a synthesis of publicly available sources and is not medical advice. If you have an injury or a health concern, consult a qualified professional.
-    </p>
-  )}
-  <Disclosure sourcesCount={article.data.sourcesCount} dataAsOf={dataAsOfLabel} />
+  <Disclosure sourcesCount={article.data.sourcesCount} />
   <div class="article-body">
     <Content />
   </div>
-  </div>
-  {related.length > 0 && (
-    <section class="related" aria-label="Related syntheses">
-      <h2>Related syntheses</h2>
-      <ul>
-        {related.map((r) => (
-          <li><a href={`/articles/${r.slug}/`}>{r.title}</a></li>
-        ))}
-      </ul>
-    </section>
-  )}
+  <section class="related" aria-label="Related syntheses">
+    <h2>Related syntheses</h2>
+    <ul>
+      {related.map((r) => (
+        <li><a href={`/articles/${r.slug}/`}>{r.data.title}</a></li>
+      ))}
+    </ul>
+  </section>
   <p><a href="/">← Back to all syntheses</a> · <a href="/method/">Our method</a></p>
 </BaseLayout>
